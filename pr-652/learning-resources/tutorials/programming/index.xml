@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Programming on Neurodesk</title><link>https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/</link><description>Recent content in Programming on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/index.xml" rel="self" type="application/rss+xml"/><item><title>Conda environments</title><link>https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/conda/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/conda/</guid><description>&lt;blockquote>
+&lt;p>&lt;em>This tutorial was created by Fernanda L. Ribeiro.&lt;/em>&lt;/p>
+&lt;p>Email: &lt;a href="mailto:fernanda.ribeiro@uq.edu.au">fernanda.ribeiro@uq.edu.au&lt;/a>&lt;/p>
+&lt;p>Github: @felenitaribeiro&lt;/p>
+&lt;p>Twitter: @NandaRibeiro93&lt;/p>&lt;/blockquote>
+&lt;!-- Fill in your personal details above so that we can credit the tutorial to you. Feel free to add any additional contact details i.e. website, or remove those that are irrelevant -->
+&lt;!-- Following line adds a link to getting set up with Neurodesk -->
+
+&lt;div class="alert alert-info" role="alert">
+ &lt;h4 class="alert-heading">Getting Setup with Neurodesk&lt;/h4>
+ &lt;i>For more information on getting set up with a Neurodesk environment, see &lt;a href="https://neurodesk.github.io/pr-652/tutorials-examples">here&lt;/a>&lt;/i>
+&lt;/div>
+&lt;!-- -->
+&lt;p>This tutorial documents how to create conda environments on Neurodesk.&lt;/p></description></item><item><title>Matlab</title><link>https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/matlab/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-652/learning-resources/tutorials/programming/matlab/</guid><description>&lt;blockquote>
+&lt;p>&lt;em>This tutorial was created by Fernanda L. Ribeiro.&lt;/em>&lt;/p>
+&lt;p>Email: &lt;a href="mailto:fernanda.ribeiro@uq.edu.au">fernanda.ribeiro@uq.edu.au&lt;/a>&lt;/p>
+&lt;p>Github: @felenitaribeiro&lt;/p>
+&lt;p>Twitter: @NandaRibeiro93&lt;/p>&lt;/blockquote>
+&lt;!-- Fill in your personal details above so that we can credit the tutorial to you. Feel free to add any additional contact details i.e. website, or remove those that are irrelevant -->
+&lt;!-- Following line adds a link to getting set up with Neurodesk -->
+
+&lt;div class="alert alert-info" role="alert">
+ &lt;h4 class="alert-heading">Getting Setup with Neurodesk&lt;/h4>
+ &lt;i>For more information on getting set up with a Neurodesk environment, see &lt;a href="https://neurodesk.github.io/pr-652/tutorials-examples">here&lt;/a>&lt;/i>
+&lt;/div>
+&lt;!-- -->
+&lt;p>This tutorial documents how to set up your matlab license on Neurodesk.&lt;/p></description></item></channel></rss>

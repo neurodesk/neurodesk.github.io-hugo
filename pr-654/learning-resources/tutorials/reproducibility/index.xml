@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Reproducibility on Neurodesk</title><link>https://neurodesk.github.io/pr-654/learning-resources/tutorials/reproducibility/</link><description>Recent content in Reproducibility on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-654/learning-resources/tutorials/reproducibility/index.xml" rel="self" type="application/rss+xml"/><item><title>Reproducible script execution with DataLad</title><link>https://neurodesk.github.io/pr-654/learning-resources/tutorials/reproducibility/datalad-run/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-654/learning-resources/tutorials/reproducibility/datalad-run/</guid><description>&lt;blockquote>
+&lt;p>&lt;em>This tutorial was created by Sin Kim.&lt;/em>&lt;/p>
+&lt;p>Github: @kimsin98&lt;/p>
+&lt;p>Twitter: @SinKim98&lt;/p>&lt;/blockquote>
+&lt;!-- Following line adds a link to getting set up with Neurodesk -->
+
+&lt;div class="alert alert-info" role="alert">
+ &lt;h4 class="alert-heading">Getting Setup with Neurodesk&lt;/h4>
+ &lt;i>For more information on getting set up with a Neurodesk environment, see &lt;a href="https://neurodesk.github.io/pr-654/tutorials-examples">here&lt;/a>&lt;/i>
+&lt;/div>
+&lt;!-- -->
+&lt;p>In addition to being a convenient method of sharing data, DataLad can also help
+you create reproducible analyses by recording how certain result files were
+produced (i.e. &lt;em>provenance&lt;/em>). This helps others (and you!) easily keep track of
+analyses and rerun them.&lt;/p></description></item></channel></rss>

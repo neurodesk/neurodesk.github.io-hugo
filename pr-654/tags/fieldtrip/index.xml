@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Fieldtrip on Neurodesk</title><link>https://neurodesk.github.io/pr-654/tags/fieldtrip/</link><description>Recent content in Fieldtrip on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-654/tags/fieldtrip/index.xml" rel="self" type="application/rss+xml"/><item><title>Analysing M/EEG Data with FieldTrip</title><link>https://neurodesk.github.io/pr-654/learning-resources/tutorials/electrophysiology/fieldtrip/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-654/learning-resources/tutorials/electrophysiology/fieldtrip/</guid><description>&lt;blockquote>
+&lt;p>&lt;em>This tutorial was created by Judy D Zhu.&lt;/em>&lt;/p>
+&lt;p>Email: &lt;a href="mailto:judyzhud@gmail.com">judyzhud@gmail.com&lt;/a>&lt;/p>
+&lt;p>Github: @JD-Zhu&lt;/p>
+&lt;p>Twitter: @JudyDZhu&lt;/p>&lt;/blockquote>
+&lt;hr>
+&lt;!-- Following line adds a link to getting set up with Neurodesk -->
+
+&lt;div class="alert alert-info" role="alert">
+ &lt;h4 class="alert-heading">Getting Setup with Neurodesk&lt;/h4>
+ &lt;i>For more information on getting set up with a Neurodesk environment, see &lt;a href="https://neurodesk.github.io/pr-654/tutorials-examples">here&lt;/a>&lt;/i>
+&lt;/div>
+&lt;!-- -->
+&lt;p>Please note that this container uses a compiled version of FieldTrip to run scripts (without needing a Matlab license). Code development is not currently supported within the container and needs to be carried out separately in Matlab.&lt;br>
+&lt;br/>&lt;/p></description></item></channel></rss>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Lcmodel on Neurodesk</title><link>https://neurodesk.github.io/pr-654/tags/lcmodel/</link><description>Recent content in Lcmodel on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-654/tags/lcmodel/index.xml" rel="self" type="application/rss+xml"/><item><title>Spectroscopy with lcmodel</title><link>https://neurodesk.github.io/pr-654/learning-resources/tutorials/spectroscopy/lcmodel/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-654/learning-resources/tutorials/spectroscopy/lcmodel/</guid><description>&lt;blockquote>
+&lt;p>&lt;em>This tutorial was created by Steffen Bollmann.&lt;/em>&lt;/p>
+&lt;p>Github: &lt;a href="https://github.com/stebo85" target="_blank" rel="noopener">@stebo85&lt;/a>
+Web: &lt;a href="https://mri.sbollmann.net/" target="_blank" rel="noopener">mri.sbollmann.net&lt;/a>
+Twitter: &lt;a href="https://twitter.com/sbollmann_MRI" target="_blank" rel="noopener">@sbollmann_MRI&lt;/a>&lt;/p>&lt;/blockquote>
+&lt;!-- Following line adds a link to getting set up with Neurodesk -->
+
+&lt;div class="alert alert-info" role="alert">
+ &lt;h4 class="alert-heading">Getting Setup with Neurodesk&lt;/h4>
+ &lt;i>For more information on getting set up with a Neurodesk environment, see &lt;a href="https://neurodesk.github.io/pr-654/tutorials-examples">here&lt;/a>&lt;/i>
+&lt;/div>
+&lt;!-- -->
+&lt;p>&lt;em>There is also an interactive example of this tool. You can visit the example notebook &lt;a href="https://neurodesk.org/example-notebooks/spectroscopy/lcmodel.html" target="_blank" rel="noopener">here&lt;/a>.&lt;/em>&lt;/p>
+&lt;hr>
+&lt;p>Open lcmodel from the menu: Applications -&amp;gt; Spectroscopy -&amp;gt; lcmodel -&amp;gt; lcmodel 6.3&lt;/p></description></item></channel></rss>

@@ -21,6 +21,7 @@
  &lt;li>&lt;a href="#using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-neurodesk-for-a-lab">Installing Neurodesk for a lab&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#updating-neurodesk-for-a-lab">Updating Neurodesk for a lab&lt;/a>&lt;/li>
  &lt;/ul>
 &lt;/nav>
 &lt;/div>
@@ -28,14 +29,7 @@
 &lt;!-- markdown-link-check-disable -->
 &lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p>
 &lt;!-- markdown-link-check-enable -->
-&lt;p>You can module use the neurodesk modules (if they have been installed before - see instructions for installing and updating below):&lt;/p>
-
-
-
-&lt;div class="highlight">
- &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-bash" data-lang="bash">&lt;span style="display:flex;">&lt;span>module use ...
-&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#6639ba">export&lt;/span> &lt;span style="color:#953800">APPTAINER_BINDPATH&lt;/span>&lt;span style="color:#0550ae">=&lt;/span>/scratch,/tmp&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
-&lt;/div>&lt;p>Now you can list all modules (Neurodesk modules are the first ones in the list):&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
+&lt;p>You can module use the neurodesk modules (if they have been installed before - see instructions for installing and updating below):&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
 
 &lt;div class="alert alert-info" role="alert">
 &lt;h4 class="alert-heading">Note&lt;/h4>

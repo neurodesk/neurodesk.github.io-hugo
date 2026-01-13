@@ -662,6 +662,7 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;li>&lt;a href="#using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-gui-applications">Using GUI applications&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#gpu-support">GPU support&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#visualization-in-the-file-browser-and-notebooks-of-jupyter-lab">Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-neurodesk-for-a-lab">Installing Neurodesk for a lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-additional-containers">Installing additional containers&lt;/a>&lt;/li>

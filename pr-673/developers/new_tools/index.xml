@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>How to add new tools on Neurodesk</title><link>https://neurodesk.github.io/pr-673/developers/new_tools/</link><description>Recent content in How to add new tools on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-673/developers/new_tools/index.xml" rel="self" type="application/rss+xml"/><item><title>New tool</title><link>https://neurodesk.github.io/pr-673/developers/new_tools/new_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-673/developers/new_tools/new_tool/</guid><description>&lt;p>We have launched our new container build system. Some documentation can already be found here: &lt;a href="https://github.com/neurodesk/neurocontainers/tree/main/builder" target="_blank" rel="noopener">https://github.com/neurodesk/neurocontainers/tree/main/builder&lt;/a>&lt;/p>
+&lt;p>We have also released a web browser UI to create your own Neurocontainer: &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener">https://neurodesk.org/neurocontainers-ui/&lt;/a>&lt;/p>
+&lt;p>We are currently building the detailed documentation for this, but documenttaion is also embedded in the UI. If you have any issues, please&lt;/p>
+&lt;h2 id="need-help">Need Help?&lt;/h2>
+&lt;p>If you have questions or would like feedback before submitting:&lt;/p>
+&lt;ul>
+&lt;li>Open a &lt;a href="https://github.com/neurodesk/neurodesk.github.io/discussions" target="_blank" rel="noopener">discussion&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;p>We appreciate your contribution to the Neurodesk community and reproducible science.&lt;/p></description></item><item><title>Update tool in Neurodesk</title><link>https://neurodesk.github.io/pr-673/developers/new_tools/update_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-673/developers/new_tools/update_tool/</guid><description>&lt;p>Updating an existing container is quite easy with this new build system.&lt;/p>
+&lt;p>Here is a step-by-step on how to procede by modifying the .yaml file. It is also possible to edit the containers by using our newly released web browser UI : &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener">https://neurodesk.org/neurocontainers-ui/&lt;/a>&lt;/p>
+&lt;p>&lt;em>There&amp;rsquo;s a &lt;a href="#detailled-version">detailled version&lt;/a> below including screenshots and an example.&lt;/em>
+&lt;br>&lt;/br>&lt;/p>
+&lt;hr>
+&lt;h2 id="condensed-version">Condensed version&lt;/h2>
+&lt;ol>
+&lt;li>Access the &lt;a href="https://github.com/neurodesk/neurocontainers" target="_blank" rel="noopener">Neurodesk Containers repository&lt;/a>&lt;/li>
+&lt;li>Fork the repository&lt;/li>
+&lt;li>Using your preferred development environment (such as VS Code locally or GitHub Codespaces), make changes to the desired container.&lt;/li>
+&lt;/ol>
+&lt;div style="margin-left: 2em;">
+&lt;p>Each tool has its own folder inside the &lt;code>recipes/&lt;/code> directory, and inside that folder, you will find the corresponding &lt;code>build.yaml&lt;/code> file.&lt;/p></description></item></channel></rss>

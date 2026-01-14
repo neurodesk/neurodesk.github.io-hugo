@@ -15,7 +15,38 @@
 &lt;div class="highlight">
  &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-bash" data-lang="bash">&lt;span style="display:flex;">&lt;span>module use /sw/local/rocky8/noarch/neuro/software/neurocommand/local/containers/modules/
 &lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#6639ba">export&lt;/span> &lt;span style="color:#953800">APPTAINER_BINDPATH&lt;/span>&lt;span style="color:#0550ae">=&lt;/span>/scratch,/QRISdata&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
-&lt;/div>&lt;p>Now you can list all modules (Neurodesk modules are the first ones in the list):&lt;/p></description></item><item><title>Sherlock</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</guid><description>&lt;div>
+&lt;/div>&lt;p>Now you can list all modules (Neurodesk modules are the first ones in the list):&lt;/p></description></item><item><title>Greatlakes</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/greatlakes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/greatlakes/</guid><description>&lt;div>
+ &lt;nav id="TableOfContents">
+ &lt;ul>
+ &lt;li>
+ &lt;ul>
+ &lt;li>&lt;a href="#setup-on-a-desktop">Setup on a desktop&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#setup-on-with-a-jupyter-notebook">Setup on with a jupyter notebook&lt;/a>&lt;/li>
+ &lt;/ul>
+ &lt;/li>
+ &lt;/ul>
+&lt;/nav>
+&lt;/div>
+&lt;h3 id="setup-on-a-desktop">Setup on a desktop&lt;/h3>
+
+
+
+&lt;div class="highlight">
+ &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span style="display:flex;">&lt;span>module &lt;span style="color:#6639ba">load&lt;/span> singularity
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#57606a"># now change to a directory with enough storage, e.g. /nfs/turbo/username&lt;/span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>git clone https&lt;span style="color:#1f2328">:&lt;/span>&lt;span style="color:#0550ae">//&lt;/span>github&lt;span style="color:#0550ae">.&lt;/span>com&lt;span style="color:#0550ae">/&lt;/span>neurodesk&lt;span style="color:#0550ae">/&lt;/span>neurocommand&lt;span style="color:#0550ae">.&lt;/span>git 
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>cd neurocommand 
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>pip3 install &lt;span style="color:#0550ae">-&lt;/span>r neurodesk&lt;span style="color:#0550ae">/&lt;/span>requirements&lt;span style="color:#0550ae">.&lt;/span>txt &lt;span style="color:#0550ae">--&lt;/span>user 
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>bash build&lt;span style="color:#0550ae">.&lt;/span>sh &lt;span style="color:#0550ae">--&lt;/span>cli
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>bash containers&lt;span style="color:#0550ae">.&lt;/span>sh
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#cf222e">export&lt;/span> SINGULARITY_BINDPATH&lt;span style="color:#0550ae">=&lt;/span>&lt;span style="color:#f6f8fa;background-color:#82071e">`&lt;/span>pwd &lt;span style="color:#0550ae">-&lt;/span>P&lt;span style="color:#f6f8fa;background-color:#82071e">`&lt;/span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>bash containers&lt;span style="color:#0550ae">.&lt;/span>sh itksnap
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#57606a"># now select a version of itksnap to install. For this copy and paste the installation&lt;/span>
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>echo &lt;span style="color:#0a3069">&amp;#34;module load singularity&amp;#34;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>echo &lt;span style="color:#0a3069">&amp;#34;module use $PWD/local/containers/modules/&amp;#34;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc
+&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>echo &lt;span style="color:#0a3069">&amp;#34;export SINGULARITY_BINDPATH=/nfs/,/scratch/&amp;#34;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
+&lt;/div>&lt;h3 id="setup-on-with-a-jupyter-notebook">Setup on with a jupyter notebook&lt;/h3>
+&lt;p>Start new Jupyter notebook by entering &amp;ldquo;load singularity&amp;rdquo; in the Module Commands field:&lt;/p></description></item><item><title>Sherlock</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</guid><description>&lt;div>
  &lt;nav id="TableOfContents">
  &lt;ul>
  &lt;li>&lt;a href="#using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/a>&lt;/li>

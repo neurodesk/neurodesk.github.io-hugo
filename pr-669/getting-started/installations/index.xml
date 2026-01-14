@@ -54,16 +54,24 @@
  &lt;li>&lt;a href="#gpu-support">GPU support&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#visualization-in-the-file-browser-and-notebooks-of-jupyter-lab">Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#misc">Misc&lt;/a>
+ &lt;ul>
+ &lt;li>&lt;a href="#note-on-mriqc">note on MRIQC&lt;/a>&lt;/li>
+ &lt;/ul>
+ &lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
  &lt;li>&lt;a href="#installing-neurodesk-for-a-lab">Installing Neurodesk for a lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-additional-containers">Installing additional containers&lt;/a>&lt;/li>
  &lt;/ul>
 &lt;/nav>
 &lt;/div>
+&lt;h1 id="using-neurodesk-on-sherlock">Using Neurodesk on Sherlock&lt;/h1>
 &lt;h2 id="using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/h2>
 &lt;!-- markdown-link-check-disable -->
-&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p>
-&lt;!-- markdown-link-check-enable -->
-&lt;p>You can module use the neurodesk modules (if they have been installed before - see instructions for installing and updating below):&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
+&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
 
 &lt;div class="alert alert-info" role="alert">
 &lt;h4 class="alert-heading">Note&lt;/h4>

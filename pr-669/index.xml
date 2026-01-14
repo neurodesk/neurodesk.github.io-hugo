@@ -695,16 +695,24 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;li>&lt;a href="#gpu-support">GPU support&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#visualization-in-the-file-browser-and-notebooks-of-jupyter-lab">Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#misc">Misc&lt;/a>
+ &lt;ul>
+ &lt;li>&lt;a href="#note-on-mriqc">note on MRIQC&lt;/a>&lt;/li>
+ &lt;/ul>
+ &lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
  &lt;li>&lt;a href="#installing-neurodesk-for-a-lab">Installing Neurodesk for a lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-additional-containers">Installing additional containers&lt;/a>&lt;/li>
  &lt;/ul>
 &lt;/nav>
 &lt;/div>
+&lt;h1 id="using-neurodesk-on-sherlock">Using Neurodesk on Sherlock&lt;/h1>
 &lt;h2 id="using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/h2>
 &lt;!-- markdown-link-check-disable -->
-&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p>
-&lt;!-- markdown-link-check-enable -->
-&lt;p>You can module use the neurodesk modules (if they have been installed before - see instructions for installing and updating below):&lt;/p></description></item><item><title>Update tool in Neurodesk</title><link>https://neurodesk.github.io/pr-669/developers/new_tools/update_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/developers/new_tools/update_tool/</guid><description>&lt;p>Updating an existing container is quite easy with this new build system.&lt;/p>
+&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p></description></item><item><title>Update tool in Neurodesk</title><link>https://neurodesk.github.io/pr-669/developers/new_tools/update_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/developers/new_tools/update_tool/</guid><description>&lt;p>Updating an existing container is quite easy with this new build system.&lt;/p>
 &lt;p>Here is a step-by-step on how to procede by modifying the .yaml file. It is also possible to edit the containers by using our newly released web browser UI : &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener">https://neurodesk.org/neurocontainers-ui/&lt;/a>&lt;/p>
 &lt;p>&lt;em>There&amp;rsquo;s a &lt;a href="#detailled-version">detailled version&lt;/a> below including screenshots and an example.&lt;/em>
 &lt;br>&lt;/br>&lt;/p>
@@ -1514,7 +1522,7 @@ docker&lt;/p>
 &lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#cf222e">export&lt;/span> PATH&lt;span style="color:#0550ae">=$&lt;/span>PATH&lt;span style="color:#1f2328">:&lt;/span>&lt;span style="color:#0550ae">~/.&lt;/span>local&lt;span style="color:#0550ae">/&lt;/span>lib&lt;span style="color:#0550ae">/&lt;/span>python3&lt;span style="color:#0550ae">.&lt;/span>&lt;span style="color:#0550ae">12&lt;/span>&lt;span style="color:#0550ae">/&lt;/span>site&lt;span style="color:#0550ae">-&lt;/span>packages&lt;span style="color:#0550ae">/&lt;/span>bin
 &lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>&lt;span style="color:#cf222e">export&lt;/span> PATH&lt;span style="color:#0550ae">=$&lt;/span>PATH&lt;span style="color:#1f2328">:&lt;/span>&lt;span style="color:#0550ae">~/.&lt;/span>local&lt;span style="color:#0550ae">/&lt;/span>bin&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
 &lt;/div>&lt;h2 id="1-add-the-installation-of-the-python-mrd-server-to-any-recipe-in-httpsgithubcomneurodeskneurocontainers">1) add the installation of the Python MRD server to any recipe in &lt;a href="https://github.com/neurodesk/neurocontainers/tree/main/recipes" target="_blank" rel="noopener">https://github.com/neurodesk/neurocontainers&lt;/a>&lt;/h2>
-&lt;p>Make sure to adjust invertcontrast.py to your pipeline needs (or replace/rename other files from the &lt;a href="https://github.com/kspaceKelvin/python-ismrmrd-server" target="_blank" rel="noopener">Python MRD server&lt;/a>:&lt;/p></description></item><item><title>Search Results</title><link>https://neurodesk.github.io/pr-669/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/search/</guid><description/></item><item><title>Singularity</title><link>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/singularity/</guid><description>&lt;p>Our docker containers are converted to singularity containers and stored on Object storage.&lt;/p>
+&lt;p>Make sure to adjust invertcontrast.py to your pipeline needs (or replace/rename other files from the &lt;a href="https://github.com/kspaceKelvin/python-ismrmrd-server" target="_blank" rel="noopener">Python MRD server&lt;/a>:&lt;/p></description></item><item><title>Search Results</title><link>https://neurodesk.github.io/pr-669/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/search/</guid><description/></item><item><title>Singularity/Apptainer</title><link>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/singularity/</guid><description>&lt;p>Our docker containers are converted to singularity/apptainer containers and stored on Object storage.&lt;/p>
 &lt;h2 id="download-singularity-containers">Download Singularity Containers&lt;/h2>
 &lt;p>First get an overview of which containers are available as Singularity containers:
 &lt;a href="https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt" target="_blank" rel="noopener">https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt&lt;/a>&lt;/p>
@@ -1534,7 +1542,7 @@ docker&lt;/p>
 
 
 &lt;div class="highlight">
- &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-shell" data-lang="shell">&lt;span style="display:flex;">&lt;span>curl -X GET https://neurocontainers.neurodesk.org/&lt;span style="color:#953800">$container&lt;/span>.simg -O&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
+ &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-shell" data-lang="shell">&lt;span style="display:flex;">&lt;span>curl -X GET https://neurocontainers.s3.us-east-2.amazonaws.com/&lt;span style="color:#953800">$container&lt;/span>.simg -O&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
 &lt;/div>&lt;h2 id="singularity-containers-and-gpus">Singularity Containers and GPUs&lt;/h2>
 &lt;p>Some of our containers contain GPU-accelerated applications. Here is an example that tests the GPU accelerated program eddy in FSL:&lt;/p></description></item><item><title>Windows 11 and Windows Subsystem for Linux</title><link>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/windows11-wsl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/neurocontainers/windows11-wsl/</guid><description>&lt;h2 id="1-install-wsl">1. Install WSL&lt;/h2>
 &lt;p>Follow the instructions to enable Windows Subsystem for Linux 2 in Windows 11: &lt;a href="https://docs.microsoft.com/en-us/windows/wsl/install" target="_blank" rel="noopener">https://docs.microsoft.com/en-us/windows/wsl/install&lt;/a>&lt;/p>

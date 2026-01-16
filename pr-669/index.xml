@@ -699,18 +699,34 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;nav id="TableOfContents">
  &lt;ul>
  &lt;li>&lt;a href="#using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#submitting-a-job">Submitting a job:&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-gui-applications">Using GUI applications&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#gpu-support">GPU support&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#gpu-support-for-guis-needs-testing">GPU support for GUIs (needs testing)&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#neuroimaging-visualization-in-the-file-browser-and-notebooks-of-jupyter-lab">Neuroimaging Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#connecting-with-cursor">connecting with Cursor&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#misc">Misc&lt;/a>
+ &lt;ul>
+ &lt;li>&lt;a href="#note-on-miniconda">note on miniconda&lt;/a>&lt;/li>
+ &lt;/ul>
+ &lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
+ &lt;li>
  &lt;ul>
  &lt;li>&lt;a href="#note-on-mriqc">note on MRIQC&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#note-on-afni">note on AFNI&lt;/a>&lt;/li>
  &lt;/ul>
  &lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
+ &lt;li>&lt;a href="#transfer-files-to-and-from-onedrive">Transfer files to and from Onedrive&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#transfer-files-using-datalad">Transfer files using datalad&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#transfer-files-via-scp">Transfer files via scp&lt;/a>&lt;/li>
  &lt;/ul>
 
  &lt;ul>

@@ -707,6 +707,7 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#connecting-with-cursor">connecting with Cursor&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#using-coding-agents-on-sherlock">using coding agents on sherlock&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#misc">Misc&lt;/a>
  &lt;ul>
  &lt;li>&lt;a href="#note-on-miniconda">note on miniconda&lt;/a>&lt;/li>

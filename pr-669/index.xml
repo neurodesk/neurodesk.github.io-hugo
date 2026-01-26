@@ -714,23 +714,9 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;/ul>
 
  &lt;ul>
- &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
- &lt;li>&lt;a href="#connecting-with-cursor">connecting with Cursor&lt;/a>&lt;/li>
- &lt;li>&lt;a href="#using-coding-agents-on-sherlock">using coding agents on sherlock&lt;/a>&lt;/li>
- &lt;li>&lt;a href="#misc">Misc&lt;/a>
- &lt;ul>
  &lt;li>&lt;a href="#note-on-miniconda">note on miniconda&lt;/a>&lt;/li>
- &lt;/ul>
- &lt;/li>
- &lt;/ul>
-
- &lt;ul>
- &lt;li>
- &lt;ul>
  &lt;li>&lt;a href="#note-on-mriqc">note on MRIQC&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#note-on-afni">note on AFNI&lt;/a>&lt;/li>
- &lt;/ul>
- &lt;/li>
  &lt;/ul>
 
  &lt;ul>
@@ -746,6 +732,7 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;ul>
  &lt;li>&lt;a href="#installing-neurodesk-for-a-lab">Installing Neurodesk for a lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#installing-additional-containers">Installing additional containers&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#updating-neurodesktop-image">Updating Neurodesktop image&lt;/a>&lt;/li>
  &lt;/ul>
 &lt;/nav>
 &lt;/div>

@@ -46,16 +46,25 @@
 &lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>echo &lt;span style="color:#0a3069">&amp;#34;module use $PWD/local/containers/modules/&amp;#34;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc
 &lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>echo &lt;span style="color:#0a3069">&amp;#34;export SINGULARITY_BINDPATH=/nfs/,/scratch/&amp;#34;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
 &lt;/div>&lt;h3 id="setup-on-with-a-jupyter-notebook">Setup on with a jupyter notebook&lt;/h3>
-&lt;p>Start new Jupyter notebook by entering &amp;ldquo;load singularity&amp;rdquo; in the Module Commands field:&lt;/p></description></item><item><title>Sherlock</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</guid><description>&lt;div>
+&lt;p>Start new Jupyter notebook by entering &amp;ldquo;load singularity&amp;rdquo; in the Module Commands field:&lt;/p></description></item><item><title>Sherlock</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/sherlock/</guid><description>&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo; and below are different ways of accessing it.&lt;/p>
+&lt;div>
  &lt;nav id="TableOfContents">
  &lt;ul>
- &lt;li>&lt;a href="#using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#using-neurodesk-containers">Using Neurodesk containers&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#submitting-a-job">Submitting a job:&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-gui-applications">Using GUI applications&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#gpu-support">GPU support&lt;/a>&lt;/li>
- &lt;li>&lt;a href="#gpu-support-for-guis-needs-more-testing">GPU support for GUIs (needs more testing)&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#gpu-support-for-guis-not-yet-working">GPU support for GUIs (not yet working!)&lt;/a>&lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
+ &lt;li>&lt;a href="#installing-jupyterlab-plugins">Installing jupyterlab plugins:&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#neuroimaging-visualization-in-the-file-browser-and-notebooks-of-jupyter-lab">Neuroimaging Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-containers-inside-a-jupyter-notebook">Using containers inside a jupyter notebook&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#using-niivue-inside-a-jupyter-notebook">Using niivue inside a jupyter notebook:&lt;/a>&lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
  &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#connecting-with-cursor">connecting with Cursor&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#using-coding-agents-on-sherlock">using coding agents on sherlock&lt;/a>&lt;/li>
@@ -76,7 +85,11 @@
  &lt;/ul>
 
  &lt;ul>
- &lt;li>&lt;a href="#transfer-files-to-and-from-onedrive">Transfer files to and from Onedrive&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#transfer-files-to-and-from-onedrive">Transfer files to and from Onedrive&lt;/a>
+ &lt;ul>
+ &lt;li>&lt;a href="#setting-up-rclone-for-onedrive-needs-to-be-done-on-a-computer-with-a-browser-so-not-sherlock">setting up rclone for onedrive (needs to be done on a computer with a browser, so not sherlock):&lt;/a>&lt;/li>
+ &lt;/ul>
+ &lt;/li>
  &lt;li>&lt;a href="#transfer-files-using-datalad">Transfer files using datalad&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#transfer-files-via-scp">Transfer files via scp&lt;/a>&lt;/li>
  &lt;/ul>
@@ -87,10 +100,9 @@
  &lt;/ul>
 &lt;/nav>
 &lt;/div>
-&lt;h1 id="using-neurodesk-on-sherlock">Using Neurodesk on Sherlock&lt;/h1>
-&lt;h2 id="using-neurodesk-containers-interactively">Using Neurodesk containers interactively&lt;/h2>
-&lt;!-- markdown-link-check-disable -->
-&lt;p>Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (e.g. via Open On-Demand: &lt;a href="https://ondemand.sherlock.stanford.edu/" target="_blank" rel="noopener">https://ondemand.sherlock.stanford.edu/&lt;/a>)&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
+&lt;h1 id="using-neurodesk-on-sherlock-via-ssh">Using Neurodesk on Sherlock via ssh&lt;/h1>
+&lt;h2 id="using-neurodesk-containers">Using Neurodesk containers&lt;/h2>
+&lt;p>Setup your ~/.ssh/config&lt;/p></description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-669/getting-started/installations/nectar/</guid><description>&lt;p>
 
 &lt;div class="alert alert-info" role="alert">
 &lt;h4 class="alert-heading">Note&lt;/h4>

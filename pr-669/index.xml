@@ -714,6 +714,12 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;/ul>
 
  &lt;ul>
+ &lt;li>&lt;a href="#starting">starting&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#updating-the-desktop-image">updating the desktop image&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#manual-start-in-a-job">manual start in a job&lt;/a>&lt;/li>
+ &lt;/ul>
+
+ &lt;ul>
  &lt;li>&lt;a href="#note-on-miniconda">note on miniconda&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#note-on-mriqc">note on MRIQC&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#note-on-afni">note on AFNI&lt;/a>&lt;/li>

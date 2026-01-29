@@ -4,6 +4,7 @@ ignorePatterns:
   - pattern: '^https://twitter.com'
   - pattern: '^http://localhost'
   - pattern: '^https://www.biorxiv.org/content/'
+  # Temporary: Remove after Installations page and images are deployed to production (PR #669)
   - pattern: '^https://neurodesk.org/getting-started/installations'
   - pattern: '^https://neurodesk.org/docs/getting-started/installations'
   - pattern: '^https://neurodesk.org/static/docs/installations/'

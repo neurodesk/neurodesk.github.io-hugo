@@ -149,7 +149,7 @@ eddy_cuda9.1
 <!-- markdown-link-check-disable -->
 Open a jupyterlab session via Open On-Demand: https://ondemand.sherlock.stanford.edu/
 <!-- markdown-link-check-enable -->
-![Ondemand Jupyterlab](/static/docs/installations/ondemand-jupyterlab.png)
+![Ondemand Jupyterlab]({{< relurl "/static/docs/installations/ondemand-jupyterlab.png" >}})
 
 ### Installing jupyterlab plugins:
 open a terminal in jupyterlab and install:
@@ -160,7 +160,7 @@ After the installation finished restart the jupyterlab session in Ondemand.
 
 ### Neuroimaging Visualization in the File Browser and notebooks of Jupyter Lab
 The `pip install jupyterlab_niivue` added an extension to jupyterlab that visualizes neuroimaging data directly via a double-click in the filebrowser in jupyterlab:
-![jupyter lab screenshot](/static/docs/installations/jupyter-lab-niivue.png)
+![jupyter lab screenshot]({{< relurl "/static/docs/installations/jupyter-lab-niivue.png" >}})
 
 ### Using containers inside a jupyter notebook
 The install of `pip install jupyterlmod` made the following possible inside a jupyter notebook:
@@ -207,10 +207,10 @@ apptainer run \
 
 ## connecting with VScode
 VScode server does not work on he login nodes due to resource restrictions. It might be possible to run it inside a compute job and inside a container. However, it is possible to run vscode server through ondemand:
-![code server](/static/docs/installations/code-server.png)
+![code server]({{< relurl "/static/docs/installations/code-server.png" >}})
 
 A great extension to install is niivue for vscode which allows visualizing neuroimaging data in vscode:
-![niivue vscode screensho](/static/docs/installations/niivuevscode.png)
+![niivue vscode screensho]({{< relurl "/static/docs/installations/niivuevscode.png" >}})
 
 and for AI coding: 
 - claude code

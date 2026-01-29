@@ -2,6 +2,9 @@
 title: "Installation Examples"
 linkTitle: "Installations"
 weight: 6
+aliases:
+- /getting-started/installations/
+- /getting-started/installations
 description: >
   Installation Examples for Neurodesk on various systems
 ---

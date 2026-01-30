@@ -720,7 +720,7 @@ Change &lt;code>port=3389&lt;/code> to &lt;code>port=3390&lt;/code> and save&lt;
  &lt;ul>
  &lt;li>&lt;a href="#downloading-startup-script">downloading startup script&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#starting-session">starting session&lt;/a>&lt;/li>
- &lt;li>&lt;a href="#start-desktop-manually-when-inside-a-job">start desktop manually when inside a job&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#start-desktop-manually-when-already-inside-a-job">start desktop manually when already inside a job&lt;/a>&lt;/li>
  &lt;/ul>
  &lt;/li>
  &lt;li>&lt;a href="#connecting-with-vscode">connecting with VScode&lt;/a>&lt;/li>

@@ -71,6 +71,7 @@
  &lt;ul>
  &lt;li>&lt;a href="#downloading-startup-script">downloading startup script&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#starting-session">starting session&lt;/a>&lt;/li>
+ &lt;li>&lt;a href="#setup-file-access">setup file access&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#start-desktop-manually-when-already-inside-a-job">start desktop manually when already inside a job&lt;/a>&lt;/li>
  &lt;/ul>
  &lt;/li>

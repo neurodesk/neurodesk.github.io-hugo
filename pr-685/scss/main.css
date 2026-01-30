@@ -20800,4 +20800,12 @@ section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:las
   justify-content: center;
   min-height: 250px; }
 
+.td-box.-bg-secondary {
+  padding-top: 4rem !important;
+  padding-bottom: 1.5rem !important; }
+  @media (min-width: 992px) {
+    .td-box.-bg-secondary {
+      padding-top: 5rem !important;
+      padding-bottom: 2rem !important; } }
+
 /*# sourceMappingURL=main.css.map */

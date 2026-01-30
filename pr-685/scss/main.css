@@ -20794,4 +20794,10 @@ section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:las
       transform: translateY(-3px);
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
 
+.component-card.command .image-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 250px; }
+
 /*# sourceMappingURL=main.css.map */

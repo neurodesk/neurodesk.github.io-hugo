@@ -649,7 +649,11 @@ docker</p><div class=highlight><div class=highlight><pre tabindex=0 style=backgr
 </span></span><span style=display:flex><span><span style=color:#57606a># then install the choosen version by copy and pasting the specific command install command displayed</span></span></span></code></pre></div></div><p>If a new container was installed from Neurodesktop, the paths will need to be adjusted to work outside of Neurodesktop for the rest of sherlock:</p><div class=highlight><div class=highlight><pre tabindex=0 style=background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4><code class=language-bash data-lang=bash><span style=display:flex><span>sh_dev
 </span></span><span style=display:flex><span><span style=color:#57606a>#First, test if that happened:</span>
 </span></span><span style=display:flex><span><span style=color:#6639ba>cd</span> <span style=color:#953800>$GROUP_HOME</span>/neurodesk/local/containers/
-</span></span><span style=display:flex><span>find . -maxdepth <span style=color:#0550ae>4</span> -type f -exec grep -l <span style=color:#0a3069>&#39;/home/jovyan/&#39;</span> <span style=color:#0550ae>{}</span> <span style=color:#0a3069>\;</span> 2&gt;/dev/null
+</span></span><span style=display:flex><span>find . -maxdepth <span style=color:#0550ae>2</span> -type f -exec grep -l <span style=color:#0a3069>&#39;/home/jovyan/&#39;</span> <span style=color:#0550ae>{}</span> <span style=color:#0a3069>\;</span> 2&gt;/dev/null
+</span></span><span style=display:flex><span><span style=color:#6639ba>cd</span> <span style=color:#953800>$GROUP_HOME</span>/neurodesk/local/containers/modules
+</span></span><span style=display:flex><span>find . -maxdepth <span style=color:#0550ae>2</span> -type f -exec grep -l <span style=color:#0a3069>&#39;/home/jovyan/&#39;</span> <span style=color:#0550ae>{}</span> <span style=color:#0a3069>\;</span> 2&gt;/dev/null
+</span></span><span style=display:flex><span>
+</span></span><span style=display:flex><span>
 </span></span><span style=display:flex><span>
 </span></span><span style=display:flex><span><span style=color:#57606a>#Then fix for modules:</span>
 </span></span><span style=display:flex><span><span style=color:#6639ba>cd</span> <span style=color:#953800>$GROUP_HOME</span>/neurodesk/local/containers/modules

@@ -20447,8 +20447,8 @@ p.lead.mt-2 {
 
 /* Reduce CTA Section Spacing */
 section.row.-bg-white .container {
-  padding-top: 1.25rem !important;
-  padding-bottom: 0.75rem !important; }
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important; }
 
 /* Video Section Spacing */
 .container-fluid.py-5, .py-5.container-sm, .py-5.container-md, .py-5.container-lg, .py-5.container-xl, .py-5.container-xxl {
@@ -20674,15 +20674,15 @@ h2, .h2 {
   background-color: #f8f9fa !important; }
 
 section.row.-bg-white {
-  padding-top: 1.5rem !important;
-  padding-bottom: 1.5rem !important; }
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important; }
 
 section.row.-bg-white .container {
   padding-top: 0 !important;
   padding-bottom: 0 !important; }
 
 section.row.-bg-white .row.g-3 {
-  row-gap: 0.75rem !important; }
+  row-gap: 0rem !important; }
 
 section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button, section.row.td-box.-bg-white:last-of-type div.drawio button, div.drawio section.row.td-box.-bg-white:last-of-type button {
   transition: all 0.3s ease; }
@@ -20807,5 +20807,56 @@ section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:las
     .td-box.-bg-secondary {
       padding-top: 5rem !important;
       padding-bottom: 2rem !important; } }
+/* Evaluation strip: looks like Docsy content, not a separate component */
+.landing-eval {
+  background: #fff;
+  padding: 0rem 0 0rem; }
+
+.landing-eval-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12); }
+
+.landing-eval-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: #1e2a16;
+  margin-bottom: 0.5rem; }
+
+.landing-eval-quote {
+  margin: 0 0 0.75rem 0;
+  color: #1e2a16;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: #1e2a16;
+  margin-bottom: 0.5rem; }
+
+.landing-eval-quote {
+  margin: 0 0 0.75rem 0;
+  color: #1e2a16;
+  font-size: 1.1rem;
+  /* smaller than your screenshot */
+  line-height: 1.45;
+  max-width: 80ch;
+  /* keeps it readable */ }
+
+.landing-eval-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: baseline;
+  color: #111827; }
+
+.landing-eval-meta a {
+  font-weight: 600;
+  text-decoration: none; }
+
+.landing-eval-meta a:hover {
+  text-decoration: underline; }
 
 /*# sourceMappingURL=main.css.map */

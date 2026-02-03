@@ -20937,10 +20937,12 @@ section.row.td-box.-bg-white:last-of-type {
   gap: 0.75rem;
   margin-top: 2rem;
   margin-bottom: 2rem; }
-  @media (min-width: 768px) {
-    .landing-eval-cards {
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem; } }
+
+@media (min-width: 768px) {
+  .landing-eval-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem; } }
+
 .eval-card-link {
   text-decoration: none;
   color: inherit;
@@ -20953,22 +20955,20 @@ section.row.td-box.-bg-white:last-of-type {
   padding: 1rem 1.25rem;
   border-radius: 12px;
   background: rgba(30, 42, 22, 0.95);
-  /* Dark green background */
   border: 1px solid rgba(211, 231, 182, 0.2);
   transition: all 0.3s ease;
   width: 100%;
   cursor: pointer; }
-  .eval-card:hover {
-    background: #162010;
-    /* Darker on hover */
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
+
+.eval-card:hover {
+  background: #162010;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
 
 .eval-card-icon {
   flex-shrink: 0;
   font-size: 1.75rem;
-  color: #d3e7b6;
-  /* Light green icon */ }
+  color: #d3e7b6; }
 
 .eval-card-content {
   display: flex;
@@ -20979,13 +20979,11 @@ section.row.td-box.-bg-white:last-of-type {
   font-weight: 600;
   font-size: 1rem;
   color: #fff;
-  /* White title */
   line-height: 1.3; }
 
 .eval-card-desc {
   font-size: 0.875rem;
   color: rgba(255, 255, 255, 0.85);
-  /* Light white description */
   line-height: 1.4; }
 
 /*# sourceMappingURL=main.css.map */

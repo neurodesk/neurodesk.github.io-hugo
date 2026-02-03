@@ -20657,8 +20657,12 @@ section.landing-cta {
   border-radius: 12px;
   overflow: hidden;
   transition: all 0.3s ease;
-  border: 1px solid #e0e0e0; }
-
+  border: 1px solid #e0e0e0;
+  /* On mobile, remove height restrictions */ }
+  @media (max-width: 767px) {
+    .component-card {
+      height: auto !important;
+      min-height: auto !important; } }
 .component-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2) !important; }
@@ -20666,8 +20670,12 @@ section.landing-cta {
 .component-click-btn {
   text-decoration: none;
   color: inherit;
-  padding: 1.5rem; }
-
+  padding: 1.5rem;
+  height: 100%;
+  /* Ensure full display on mobile */ }
+  @media (max-width: 767px) {
+    .component-click-btn {
+      height: auto !important; } }
 .component-icon-large {
   font-size: 3.5rem;
   color: #4A90E2;
@@ -20688,7 +20696,11 @@ section.landing-cta {
   list-style: none;
   padding-left: 0;
   margin-top: 1rem; }
-
+  @media (max-width: 767px) {
+    .feature-list {
+      display: block !important;
+      max-height: none !important;
+      overflow: visible !important; } }
 .feature-list li {
   padding: 0.5rem 0;
   padding-left: 1.5rem;
@@ -20702,16 +20714,59 @@ section.landing-cta {
   color: #d3e7b6;
   font-weight: bold; }
 
+/* Image wrapper - general styles */
 .image-wrapper {
   margin-top: 1.5rem;
   border-radius: 8px;
-  overflow: hidden; }
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center; }
+  @media (max-width: 767px) {
+    .image-wrapper {
+      display: flex !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      margin-top: 1rem; } }
+  .image-wrapper img {
+    width: 100%;
+    height: auto;
+    object-fit: contain; }
 
+/* Desktop card - Neurodesktop image */
+.component-card.desktop .image-wrapper {
+  min-height: 200px; }
+  .component-card.desktop .image-wrapper img {
+    max-width: 100%; }
+  @media (max-width: 767px) {
+    .component-card.desktop .image-wrapper {
+      min-height: 180px; } }
+/* Containers card - Neurocontainers image */
+.component-card.containers .image-wrapper {
+  min-height: 200px; }
+  .component-card.containers .image-wrapper img {
+    max-width: 100%; }
+  @media (max-width: 767px) {
+    .component-card.containers .image-wrapper {
+      min-height: 180px; } }
+/* Command card - Terminal */
 .component-card.command .image-wrapper {
   display: flex;
   flex-direction: column;
   justify-content: center;
   min-height: 250px; }
+  .component-card.command .image-wrapper .fake {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto; }
+    @media (max-width: 767px) {
+      .component-card.command .image-wrapper .fake {
+        max-width: 100%; } }
+/* Adjust column sizing for better mobile layout */
+@media (max-width: 767px) {
+  .component-start .col-10 {
+    flex: 0 0 100%;
+    max-width: 95%; } }
 
 /* ==========================================
    TERMINAL STYLING

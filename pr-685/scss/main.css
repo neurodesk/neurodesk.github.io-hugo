@@ -20610,36 +20610,58 @@ section.row.-bg-white .container {
   border-radius: 12px;
   border: 1px solid #e0e0e0;
   transition: all 0.3s ease;
-  overflow: hidden; }
+  overflow: hidden;
+  height: 100%;
+  /* Make all cards same height */ }
+  .community-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #b7d886 !important; }
+    .community-card:hover h4, .community-card:hover .h4 {
+      color: #b7d886 !important; }
+    .community-card:hover .card-summary {
+      color: #b7d886 !important; }
+  .community-card a {
+    text-decoration: none;
+    color: inherit;
+    height: 100%;
+    display: flex;
+    flex-direction: column; }
+  .community-card .card-body {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    /* Reduced padding */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; }
+  .community-card i {
+    font-size: 2.5rem;
+    /* Slightly smaller icon */
+    color: #d3e7b6;
+    display: block;
+    margin-bottom: 0.75rem; }
+  .community-card h4, .community-card .h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    /* Slightly smaller */ }
+  .community-card .card-summary {
+    font-size: 0.8rem;
+    /* Smaller text */
+    line-height: 1.4;
+    color: #666; }
 
-.community-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15) !important; }
-
-.community-card a {
-  text-decoration: none;
-  color: inherit; }
-
-.community-card .card-body {
-  text-align: center;
-  padding: 2rem 1.5rem; }
-
-.community-card i {
-  font-size: 3rem;
-  color: #d3e7b6;
-  display: block;
-  margin-bottom: 1rem; }
-
-.community-card h4, .community-card .h4 {
-  color: #2c3e50;
-  margin-bottom: 0.75rem;
-  font-size: 1.25rem; }
-
-.community-card .card-summary {
-  font-size: 0.875rem;
-  line-height: 1.5;
-  color: #666; }
-
+/* Community cards - 5 cards in one row on large screens */
+.community-start .row.community {
+  justify-content: center; }
+  @media (min-width: 1200px) {
+    .community-start .row.community .col-xl-3 {
+      flex: 0 0 20%;
+      max-width: 20%; } }
+  @media (max-width: 1199px) and (min-width: 992px) {
+    .community-start .row.community .col-lg-6 {
+      flex: 0 0 33.333%;
+      max-width: 33.333%; } }
 /* Accessibility - Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   .component-card,
@@ -20700,35 +20722,57 @@ h2, .h2 {
 .bg-light {
   background-color: #f8f9fa !important; }
 
-section.row.-bg-white {
-  padding-top: 0rem !important;
-  padding-bottom: 0rem !important; }
-
-section.row.-bg-white .container {
+/* ----------------------------
+   Landing page white sections
+   ---------------------------- */
+/* 1) CTA buttons strip: tight (remove space) */
+section.landing-cta {
   padding-top: 0 !important;
-  padding-bottom: 0 !important; }
+  padding-bottom: 0 !important;
+  /* keep links close to buttons */
+  /* prevent extra bottom space from rows */ }
+  section.landing-cta .container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important; }
+  section.landing-cta .secondary-links {
+    margin-top: 0.5rem !important;
+    margin-bottom: 0 !important; }
+  section.landing-cta .row {
+    margin-bottom: 0 !important; }
 
-section.row.-bg-white .row.g-3 {
-  row-gap: 0rem !important; }
+/* 2) Final CTA block: add padding (breathing room) */
+section.landing-final-cta {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important; }
+  section.landing-final-cta .container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important; }
 
-section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button, section.row.td-box.-bg-white:last-of-type div.drawio button, div.drawio section.row.td-box.-bg-white:last-of-type button {
-  transition: all 0.3s ease; }
-  section.row.td-box.-bg-white:last-of-type .btn:first-of-type, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:first-of-type, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:first-of-type, section.row.td-box.-bg-white:last-of-type div.drawio button:first-of-type, div.drawio section.row.td-box.-bg-white:last-of-type button:first-of-type {
-    background-color: #6aa329 !important;
-    border-color: #6aa329 !important; }
-    section.row.td-box.-bg-white:last-of-type .btn:first-of-type:hover, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:first-of-type:hover, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:first-of-type:hover, section.row.td-box.-bg-white:last-of-type div.drawio button:first-of-type:hover, div.drawio section.row.td-box.-bg-white:last-of-type button:first-of-type:hover {
-      background-color: #4f7b38 !important;
-      border-color: #4f7b38 !important;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(106, 163, 41, 0.3); }
-  section.row.td-box.-bg-white:last-of-type .btn:last-of-type, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:last-of-type, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:last-of-type, section.row.td-box.-bg-white:last-of-type div.drawio button:last-of-type, div.drawio section.row.td-box.-bg-white:last-of-type button:last-of-type {
-    background-color: transparent !important;
-    border: 2px solid #6aa329 !important;
-    color: #6aa329 !important; }
-    section.row.td-box.-bg-white:last-of-type .btn:last-of-type:hover, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:last-of-type:hover, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:last-of-type:hover, section.row.td-box.-bg-white:last-of-type div.drawio button:last-of-type:hover, div.drawio section.row.td-box.-bg-white:last-of-type button:last-of-type:hover {
+/* Final CTA section - add padding */
+section.row.td-box.-bg-white:last-of-type {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important; }
+  section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button, section.row.td-box.-bg-white:last-of-type div.drawio button, div.drawio section.row.td-box.-bg-white:last-of-type button {
+    transition: all 0.3s ease; }
+    section.row.td-box.-bg-white:last-of-type .btn:first-of-type, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:first-of-type, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:first-of-type, section.row.td-box.-bg-white:last-of-type div.drawio button:first-of-type, div.drawio section.row.td-box.-bg-white:last-of-type button:first-of-type {
       background-color: #6aa329 !important;
-      color: #ffffff !important;
-      transform: translateY(-2px); }
+      border-color: #6aa329 !important;
+      color: #ffffff !important; }
+      section.row.td-box.-bg-white:last-of-type .btn:first-of-type:hover, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:first-of-type:hover, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:first-of-type:hover, section.row.td-box.-bg-white:last-of-type div.drawio button:first-of-type:hover, div.drawio section.row.td-box.-bg-white:last-of-type button:first-of-type:hover {
+        background-color: #4f7b38 !important;
+        border-color: #4f7b38 !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(106, 163, 41, 0.3); }
+    section.row.td-box.-bg-white:last-of-type .btn:last-of-type, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:last-of-type, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:last-of-type, section.row.td-box.-bg-white:last-of-type div.drawio button:last-of-type, div.drawio section.row.td-box.-bg-white:last-of-type button:last-of-type {
+      background-color: transparent !important;
+      border: 2px solid #6aa329 !important;
+      color: #6aa329 !important; }
+      section.row.td-box.-bg-white:last-of-type .btn:last-of-type:hover, section.row.td-box.-bg-white:last-of-type .td-blog .td-rss-button:last-of-type:hover, .td-blog section.row.td-box.-bg-white:last-of-type .td-rss-button:last-of-type:hover, section.row.td-box.-bg-white:last-of-type div.drawio button:last-of-type:hover, div.drawio section.row.td-box.-bg-white:last-of-type button:last-of-type:hover {
+        background-color: #4f7b38 !important;
+        border-color: #4f7b38 !important;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px #1e2a16; }
 
 .stat-item-link {
   text-decoration: none;
@@ -20842,7 +20886,7 @@ section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:las
 .landing-eval-inner {
   max-width: 980px;
   margin: 0 auto;
-  padding: 1rem 0;
+  padding: 0rem 0;
   border-top: 1px solid rgba(0, 0, 0, 0.12);
   border-bottom: 1px solid rgba(0, 0, 0, 0.12); }
 
@@ -20885,5 +20929,63 @@ section.row.td-box.-bg-white:last-of-type .btn, section.row.td-box.-bg-white:las
 
 .landing-eval-meta a:hover {
   text-decoration: underline; }
+
+/* Cards below the evaluation quote */
+.landing-eval-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem; }
+  @media (min-width: 768px) {
+    .landing-eval-cards {
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem; } }
+.eval-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex; }
+
+.eval-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(30, 42, 22, 0.95);
+  /* Dark green background */
+  border: 1px solid rgba(211, 231, 182, 0.2);
+  transition: all 0.3s ease;
+  width: 100%;
+  cursor: pointer; }
+  .eval-card:hover {
+    background: #162010;
+    /* Darker on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
+
+.eval-card-icon {
+  flex-shrink: 0;
+  font-size: 1.75rem;
+  color: #d3e7b6;
+  /* Light green icon */ }
+
+.eval-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem; }
+
+.eval-card-title {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  /* White title */
+  line-height: 1.3; }
+
+.eval-card-desc {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.85);
+  /* Light white description */
+  line-height: 1.4; }
 
 /*# sourceMappingURL=main.css.map */

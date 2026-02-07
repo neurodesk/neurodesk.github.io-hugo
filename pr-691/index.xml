@@ -111,7 +111,7 @@ To get started, see: &lt;a href="https://neurodesk.github.io/pr-691/docs/getting
 &lt;/ul>
 &lt;h2 id="neurocommand">Neurocommand:&lt;/h2>
 &lt;p>&lt;em>Neurocommand&lt;/em> offers the option to install and manage multiple distinct containers for more advanced users who prefer a command-line interface. &lt;em>Neurocommand&lt;/em> is the recommended interface for users seeking to use Neurodesk in high performance computing (HPC) environments.&lt;/p></description></item><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start open code on a terminal with &lt;code>opencode&lt;/code>&lt;/p>
-&lt;p>By default OpenCode is setup to use gpt-oss-120b. This model works when running play-america.neurodesk.org or edu.neurodesk.org. When running on a different instance configure your model provider:&lt;/p>
+&lt;p>By default OpenCode is setup to use gpt-oss-120b. This model works when running in play-america.neurodesk.org or edu.neurodesk.org. When running on a different instance configure your model provider first:&lt;/p>
 &lt;ul>
 &lt;li>ctrl+p&lt;/li>
 &lt;li>and select switch model&lt;/li>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Scientific Agents on Neurodesk</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/</link><description>Recent content in Scientific Agents on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-691/getting-started/scigent/index.xml" rel="self" type="application/rss+xml"/><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start open code on a terminal with &lt;code>opencode&lt;/code>&lt;/p>
-&lt;p>By default OpenCode is setup to use gpt-oss-120b. This model works when running play-america.neurodesk.org or edu.neurodesk.org. When running on a different instance configure your model provider:&lt;/p>
+&lt;p>By default OpenCode is setup to use gpt-oss-120b. This model works when running in play-america.neurodesk.org or edu.neurodesk.org. When running on a different instance configure your model provider first:&lt;/p>
 &lt;ul>
 &lt;li>ctrl+p&lt;/li>
 &lt;li>and select switch model&lt;/li>

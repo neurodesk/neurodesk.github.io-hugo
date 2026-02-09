@@ -9,6 +9,7 @@
 &lt;img src="codex-device-code.png" alt="codex setup device code"/>
 &lt;/p>
 &lt;p>Then give it a task.&lt;/p></description></item><item><title>Claude Claude</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/claude/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/claude/</guid><description>&lt;p>start &lt;code>claude&lt;/code> on a terminal and authenticate with an Anthropic subscription.&lt;/p>
+&lt;p>Note: claude outputs a long URL on the terminal and the jupyterhub terminal unfortunatley adds linebreaks in the URL which render it invalid. To fix this, copy the authentication URL into an editor and manually remove the linebreaks before pasting it into a browser.&lt;/p>
 &lt;p>accept that you trust the folder:
 &lt;img src="claude-trust.png" alt="alt text"/>
 &lt;/p>

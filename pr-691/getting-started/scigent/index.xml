@@ -1,11 +1,16 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Scientific Agents on Neurodesk</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/</link><description>Recent content in Scientific Agents on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-691/getting-started/scigent/index.xml" rel="self" type="application/rss+xml"/><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start open code on a terminal with &lt;code>opencode&lt;/code>&lt;/p>
-&lt;p>By default OpenCode is setup to use gpt-oss-120b. This model works when running in play-america.neurodesk.org or edu.neurodesk.org. When running on a different instance configure your model provider first:&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Scientific Agents on Neurodesk</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/</link><description>Recent content in Scientific Agents on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-691/getting-started/scigent/index.xml" rel="self" type="application/rss+xml"/><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start OpenCode on a terminal with &lt;code>opencode&lt;/code>&lt;/p>
+&lt;p>By default OpenCode is setup to use our own hosted version of devstral small. You need to register for an API key for that model:&lt;/p>
 &lt;ul>
-&lt;li>ctrl+p&lt;/li>
-&lt;li>and select switch model&lt;/li>
-&lt;li>then ctrl+a to connect a different provider&lt;/li>
-&lt;li>openai works well for example&lt;/li>
-&lt;/ul></description></item><item><title>Codex</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/codex/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/codex/</guid><description>&lt;p>Start codex on a terminal with &lt;code>codex&lt;/code> then authenticate with your OpenAI account. You need to use the Device Code option:
+&lt;li>go to &lt;a href="https://llm.neurodesk.org/dashboard" target="_blank" rel="noopener">https://llm.neurodesk.org/dashboard&lt;/a> and signup through github&lt;/li>
+&lt;li>create an API key in the dashboard&lt;/li>
+&lt;li>copy that to Neurodesk and assign it to an environment varible and add it to your ~/.bashrc:&lt;/li>
+&lt;/ul>
+
+
+
+&lt;div class="highlight">
+ &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span style="display:flex;">&lt;span> echo &lt;span style="color:#0a3069">&amp;#39;export NEURODESK_API_KEY=&amp;#34;PASTE_YOUR_KEY_HERE&amp;#34;&amp;#39;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc &lt;span style="color:#0550ae">&amp;amp;&amp;amp;&lt;/span> source &lt;span style="color:#0550ae">~/.&lt;/span>bashrc&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
+&lt;/div>&lt;p>When running on play-america.neurodesk.org or edu.neurodesk you can also switch to gpt-oss-120b.&lt;/p></description></item><item><title>Codex</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/codex/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/codex/</guid><description>&lt;p>Start codex on a terminal with &lt;code>codex&lt;/code> then authenticate with your OpenAI account. You need to use the Device Code option:
 &lt;img src="codex-device-code.png" alt="codex setup device code"/>
 &lt;/p>
 &lt;p>Then give it a task.&lt;/p></description></item><item><title>Claude Claude</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/claude/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/claude/</guid><description>&lt;p>start &lt;code>claude&lt;/code> on a terminal and authenticate with an Anthropic subscription.&lt;/p>

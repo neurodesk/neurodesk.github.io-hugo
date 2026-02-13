@@ -900,7 +900,8 @@ Renton, A.I., Dao, T.T., Johnstone, T., Civier, O., Sullivan, R. P., White, D. J
 &lt;p>You can also ask it to fill in code in specific cells:&lt;/p>
 &lt;p>For a more capable model you can also switch to Claude in the settings:
 &lt;img src="nbi_claude.png" alt="claude"/>
-&lt;/p></description></item><item><title>Visual Studio Code</title><link>https://neurodesk.github.io/pr-691/getting-started/neurocommand/visual-studio-code/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/neurocommand/visual-studio-code/</guid><description>&lt;p>The following guide is for connecting to Neurodesktop using a VS Code installation running on your host machine.&lt;/p>
+&lt;/p>
+&lt;p>You can also self-host a model in Ollama on your computer. For this install Ollama on your system and start the neurodesktop container with these additional docker parameters:&lt;/p></description></item><item><title>Visual Studio Code</title><link>https://neurodesk.github.io/pr-691/getting-started/neurocommand/visual-studio-code/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/neurocommand/visual-studio-code/</guid><description>&lt;p>The following guide is for connecting to Neurodesktop using a VS Code installation running on your host machine.&lt;/p>
 &lt;blockquote>
 &lt;p>Please see additional instructions below if Neurodesktop is running remotely (i.e. Cloud, HPC, VM)&lt;/p>&lt;/blockquote>
 &lt;h2 id="pre-requisites">Pre-requisites&lt;/h2>

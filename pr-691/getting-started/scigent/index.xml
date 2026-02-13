@@ -30,4 +30,5 @@
 &lt;p>You can also ask it to fill in code in specific cells:&lt;/p>
 &lt;p>For a more capable model you can also switch to Claude in the settings:
 &lt;img src="nbi_claude.png" alt="claude"/>
-&lt;/p></description></item></channel></rss>
+&lt;/p>
+&lt;p>You can also self-host a model in Ollama on your computer. For this install Ollama on your system and start the neurodesktop container with these additional docker parameters:&lt;/p></description></item></channel></rss>

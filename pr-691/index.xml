@@ -110,19 +110,14 @@ To get started, see: &lt;a href="https://neurodesk.github.io/pr-691/docs/getting
 &lt;li>CD: pushes images to github &amp;amp; docker registry&lt;/li>
 &lt;/ul>
 &lt;h2 id="neurocommand">Neurocommand:&lt;/h2>
-&lt;p>&lt;em>Neurocommand&lt;/em> offers the option to install and manage multiple distinct containers for more advanced users who prefer a command-line interface. &lt;em>Neurocommand&lt;/em> is the recommended interface for users seeking to use Neurodesk in high performance computing (HPC) environments.&lt;/p></description></item><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start OpenCode on a terminal with &lt;code>opencode&lt;/code>&lt;/p>
-&lt;p>By default OpenCode is setup to use our own hosted version of devstral small. You need to register for an API key for that model:&lt;/p>
+&lt;p>&lt;em>Neurocommand&lt;/em> offers the option to install and manage multiple distinct containers for more advanced users who prefer a command-line interface. &lt;em>Neurocommand&lt;/em> is the recommended interface for users seeking to use Neurodesk in high performance computing (HPC) environments.&lt;/p></description></item><item><title>Opencode</title><link>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/scigent/opencode/</guid><description>&lt;p>start OpenCode on a terminal with &lt;code>opencode&lt;/code>. Our Opencode wrapper script will walk you through setting it up depending on which models are available to you.&lt;/p>
+&lt;p>You can also configure your own model provider:&lt;/p>
 &lt;ul>
-&lt;li>go to &lt;a href="https://llm.neurodesk.org/dashboard" target="_blank" rel="noopener">https://llm.neurodesk.org/dashboard&lt;/a> and signup through github&lt;/li>
-&lt;li>create an API key in the dashboard&lt;/li>
-&lt;li>copy that to Neurodesk and assign it to an environment varible and add it to your ~/.bashrc:&lt;/li>
+&lt;li>ctrl+p&lt;/li>
+&lt;li>and select switch model&lt;/li>
+&lt;li>then ctrl+a to connect a different provider&lt;/li>
 &lt;/ul>
-
-
-
-&lt;div class="highlight">
- &lt;div class="highlight">&lt;pre tabindex="0" style="background-color:#fff;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-gdscript3" data-lang="gdscript3">&lt;span style="display:flex;">&lt;span> echo &lt;span style="color:#0a3069">&amp;#39;export NEURODESK_API_KEY=&amp;#34;PASTE_YOUR_KEY_HERE&amp;#34;&amp;#39;&lt;/span> &lt;span style="color:#0550ae">&amp;gt;&amp;gt;&lt;/span> &lt;span style="color:#0550ae">~/.&lt;/span>bashrc &lt;span style="color:#0550ae">&amp;amp;&amp;amp;&lt;/span> source &lt;span style="color:#0550ae">~/.&lt;/span>bashrc&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div>
-&lt;/div>&lt;p>When running on play-america.neurodesk.org or edu.neurodesk you can also switch to gpt-oss-120b.&lt;/p></description></item><item><title>Play</title><link>https://neurodesk.github.io/pr-691/getting-started/hosted/play/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/hosted/play/</guid><description>&lt;p>Neurodesk Play provides instant access to our neuroimaging analysis environment directly through your web browser. This service allows you to:&lt;/p>
+&lt;p>You can also self-host a model in Ollama on your computer (recommended Apple Silicon with at least 64GB RAM). For this install Ollama on your system and start the neurodesktop container with these additional docker parameters:&lt;/p></description></item><item><title>Play</title><link>https://neurodesk.github.io/pr-691/getting-started/hosted/play/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-691/getting-started/hosted/play/</guid><description>&lt;p>Neurodesk Play provides instant access to our neuroimaging analysis environment directly through your web browser. This service allows you to:&lt;/p>
 &lt;ul>
 &lt;li>Start using Neurodesk immediately without any installation.&lt;/li>
 &lt;li>Access a wide range of pre-installed neuroimaging tools.&lt;/li>

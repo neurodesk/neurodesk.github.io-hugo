@@ -615,30 +615,12 @@ Renton, A.I., Dao, T.T., Johnstone, T., Civier, O., Sullivan, R. P., White, D. J
 &lt;h3 id="improve-documentation">Improve Documentation&lt;/h3>
 &lt;p>Good documentation makes tools accessible. Help improve our docs or developer guides.&lt;/p></description></item><item><title>Donate</title><link>https://neurodesk.github.io/pr-703/overview/donate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-703/overview/donate/</guid><description>&lt;p>Neurodesk relies on your support to cover our infrastructure costs. Support Neurodesk by choosing the donation option that matches your location:&lt;/p>
 &lt;h2 id="for-users-outside-the-united-states">For users outside the United States&lt;/h2>
-&lt;iframe
- src="https://donations.uq.edu.au/EAINNEUR"
- title="Neurodesk donations"
- frameborder="0"
- width="100%"
- height="900"
- style="border: 0; display: block;">
-&lt;/iframe>
-&lt;p>If the form does not load in your browser, use this direct link: &lt;a href="https://donations.uq.edu.au/EAINNEUR" target="_blank" rel="noopener">https://donations.uq.edu.au/EAINNEUR&lt;/a>&lt;/p>
+&lt;div style="max-width: 760px; margin: 1rem 0 2rem; padding: 1.25rem 1.5rem; border: 1px solid #d8e3ea; border-radius: 12px; background: linear-gradient(135deg, #f7fbff 0%, #eef6ff 100%);">
+ &lt;p style="margin: 0 0 0.9rem 0;">&lt;strong>Donate securely through UQ Giving.&lt;/strong> This opens in a new tab.&lt;/p>
+ &lt;a href="https://donations.uq.edu.au/EAINNEUR" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #005b96; color: #ffffff; padding: 0.7rem 1.15rem; border-radius: 999px; font-weight: 600; text-decoration: none;">Donate&lt;/a>
+&lt;/div>
 &lt;h2 id="for-users-in-the-united-states">For users in the United States&lt;/h2>
-&lt;p>This option is tax deductible in the United states:&lt;/p>
-&lt;iframe
- src="https://donorbox.org/embed/tuqia-donations?designation=Neurodesk"
- name="donorbox"
- allowpaymentrequest
- seamless="seamless"
- frameborder="0"
- scrolling="no"
- height="900"
- width="100%"
- style="max-width: 600px; min-width: 250px; border: 0; display: block; margin: 0 auto; max-height: none !important">
-&lt;/iframe>
-&lt;script src="https://donorbox.org/widget.js" paypalExpress="false">&lt;/script>
-&lt;p>If the form does not load in your browser, use this direct link: &lt;a href="https://tuqia.org/donate-online/" target="_blank" rel="noopener">https://tuqia.org/donate-online/&lt;/a> and enter Neurodesk in the UQ fund field.&lt;/p></description></item><item><title>Applications</title><link>https://neurodesk.github.io/pr-703/overview/applications/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-703/overview/applications/</guid><description>&lt;p>Below is a list of the neurocontainer applications included in the most recent Neurodesk release.&lt;/p>
+&lt;p>This option is tax deductible in the United states:&lt;/p></description></item><item><title>Applications</title><link>https://neurodesk.github.io/pr-703/overview/applications/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-703/overview/applications/</guid><description>&lt;p>Below is a list of the neurocontainer applications included in the most recent Neurodesk release.&lt;/p>
 &lt;p>To use these applications through the Neurodesk platform, find the correct instructions for getting started by selecting your computing environment details in the widget on our &lt;a href="https://neurodesk.org#startup" target="_blank" rel="noopener">home page&lt;/a>&lt;/p>
 &lt;p>Neurodesktop comes packaged with:&lt;/p>
 &lt;ul>

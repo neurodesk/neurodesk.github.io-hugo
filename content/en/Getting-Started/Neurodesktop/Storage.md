@@ -13,24 +13,42 @@ description: >
 
 {{< toc >}}
 
-## Drag and Drop
+## Storage overview
 
-### Uploading files
-You can drag-and-drop files into the browser window to get files into Neurodesktop. This will then start a file upload:
+How your data is stored in Neurodesk depends on where you are running it:
 
-![{538BB51E-0FEB-46EA-B1B8-FDF122776735}](https://user-images.githubusercontent.com/4021595/160577507-b5159bae-13c0-4fbf-85da-0ce55fd481f3.png)
+- **Local (your own machine):** Storage is directly linked to your host computer through the `/neurodesktop-storage` directory. Your data persists for as long as you keep it — nothing is automatically deleted. The amount of available space depends on your local disk setup.
 
-### Downloading files
-To download files from the desktop using the same mechanism you will need to open the guacamole settings by pressing CTRL-ALT-SHIFT (Control-Command-Shift on Mac). This will open a menu on the side:
+- **Play (cloud-hosted):** Each user is allocated a fixed amount of storage space. You can check how much of your allocation you are using from within the Play environment. Be aware that data on Play is **deleted after 30 days of inactivity**, so make sure to back up any important files using the cloud storage or data transfer methods described below.
 
-![{A12EDB8A-3D01-4524-A7B5-24E5E94FB418}](https://user-images.githubusercontent.com/4021595/160577828-0f8ba04e-aed7-4c26-a8d2-baf6c4be317a.png)
+- **HPC (high-performance computing):** Storage depends entirely on your institution and how Neurodesk has been set up by your system administrators. Typically, Neurodesk will be configured to bind-mount your institution's existing storage infrastructure (e.g. scratch, group, or project directories).
 
+For all environments, we recommend keeping a copy of important data in an external location. The sections below describe several methods for transferring data in and out of Neurodesk.
+
+## Transferring files
+
+### Drag and Drop
+
+{{< tabpane text=true >}}
+{{% tab header="Desktop" %}}
+
+**Uploading files**
+
+You can drag-and-drop files into the browser window to get files into the Neurodesktop desktop. This will then start a file upload:
+
+![drag-and-drop upload](https://user-images.githubusercontent.com/4021595/160577507-b5159bae-13c0-4fbf-85da-0ce55fd481f3.png)
+
+**Downloading files**
+
+To download files from the desktop you will need to open the Guacamole settings by pressing CTRL-ALT-SHIFT (Control-Command-Shift on Mac). This will open a menu on the side:
+
+![guacamole side menu](https://user-images.githubusercontent.com/4021595/160577828-0f8ba04e-aed7-4c26-a8d2-baf6c4be317a.png)
 
 where you can click on "Shared Drive":
 
-![{645953A1-5D11-48C7-9DFB-25D4339EEA34}](https://user-images.githubusercontent.com/4021595/160577926-06e48896-9301-426a-b7d5-9d3b2df14504.png)
+![shared drive](https://user-images.githubusercontent.com/4021595/160577926-06e48896-9301-426a-b7d5-9d3b2df14504.png)
 
-a click (or double click on Mac) on the file will start the download.
+A click (or double click on Mac) on the file will start the download.
 
 You can browse into folders in the shared drive by clicking (double clicking on Mac) on them. To get back to the base of the shared drive, press on the drive icon in the top left of the side menu (just below the "Shared Drive" title).
 
@@ -42,10 +60,28 @@ Note that it is only possible to upload or download one file at a time through t
 zip files.zip files/
 ```
 
-## Local storage
+{{% /tab %}}
+{{% tab header="JupyterLab" %}}
+
+**Uploading files**
+
+You can drag-and-drop files directly into the JupyterLab file browser panel on the left side. Alternatively, click the upload button (upward arrow icon) at the top of the file browser to select files from your computer.
+
+<!-- TODO: add screenshot of JupyterLab upload -->
+
+**Downloading files**
+
+To download a file, right-click on it in the JupyterLab file browser and select "Download".
+
+<!-- TODO: add screenshot of JupyterLab download -->
+
+{{% /tab %}}
+{{< /tabpane >}}
+
+### Local storage
 If you are running Neurodesktop on your own hardware there will be a direct connection between the "Storage" folder on the Desktop, which is a link between "/neurodesktop-storage" in neurodesktop and the "neurodesktop-storage" folder on your C-drive (Windows) or home directory (Mac/Linux). This connection can be used for data processing and data transfer.
 
-### Mounting external storage on your host-computer
+#### Mounting external storage on your host-computer
 The -v C:/neurodesktop-storage:/neurodesktop-storage part of the docker command links the directory "neurodesktop-storage" on the “C drive” of your Windows computer to the directory /neurodesktop-storage inside the Desktop environment. Everything you store in there will be available inside the desktop and on the host computer. You can also mount additional directories by adding another -v parameter set (e.g. -v D:/moredata:/data) - this will mount the directory moredata from your D drive to /data inside neurodesktop. Important: the mountpoint inside neurodesktop needs to be named /data, otherwise the applications will not see the files without modifying the SINGULARITY_BINDPATH variable in your .bashrc.
 
 If you are using the NeurodeskApp, you can set an additional storage location through the [settings](https://neurodesk.org/docs/getting-started/neurodesktop/neurodeskapp/#add-a-custom-data-directory)
@@ -57,13 +93,13 @@ docker run --shm-size=1gb -it --privileged --user=root --name neurodesktop -v C:
 
 > Note for Windows users: Connecting network shares from Windows to Neurodesk can cause problems, so be careful when attempting this. Also, be aware that processing large amounts of files stored on a Windows filesystem inside Neurodesk will come with a performance penality due to the file system translation in the background. One option to get around these problems is to directly accessing your storage infrastructure inside Neurodesk.
 
-## Cloud storage
+### Cloud storage
 Another way to get your data into Neurodesktop is to use a cloud storage provider like Dropbox, OneDrive, OwnCloud, Nextcloud or more general tools like rclone or davfs2. Another good option could be to utilize Globus for large amounts of data. 
 
-### Nextcloud and Owncloud desktop clients
+#### Nextcloud and Owncloud desktop clients
 Under the menu item "Accessories" you can find "Nextcloud" and "ownCloud" desktop sync clients that you can configure with your cloud service accounts.
 
-### Mounting webdav storage using davfs2
+#### Mounting webdav storage using davfs2
 Another option is to directly mount webdav storage. Here is an example how to mount OwnCloud Storage into Neurodesktop:
 
 ```bash
@@ -71,7 +107,7 @@ sudo mount -t davfs https://yourOwnCloudInstance.com/plus/remote.php/webdav/ /da
 ```
 It then asks you for a username and password, which you can generate in the settings: yourOwnCloudInstance/plus/settings/personal?sectionid=security
 
-### Rclone
+#### Rclone
 Rclone is a command line tool that enables interaction with various cloud services. Here is an example how to setup rclone with an OwnCloud account:
 
 - start the configuration in a terminal window `rclone config`
@@ -90,7 +126,7 @@ Rclone is a command line tool that enables interaction with various cloud servic
 - Now we can download data to the HPC easily: `rclone copy --progress --transfers 8 OwnCloud:/raw-data-for-science-paper .`
 - or upload data to OwnCloud: `rclone copy --progress --transfers 8 . OwnCloud:/data-processed`
 
-### Globus
+#### Globus
 We also provide the globus client, so you can transfer large amounts of data between globus endpoints and Neurodesktop. You can configure it by running the following commands in the Neurodesktop environment:
 ```bash
 ml globus
@@ -127,7 +163,7 @@ Then you can go to the globus file-manager https://app.globus.org/file-manager a
 
 
 
-### Mount volume using SSHFS
+#### Mount volume using SSHFS
 It is theoretically possible to mount an SSH target inside Neurodesktop, but it's not a very reliable way of mounting storage:
 ```bash
 sudo mkdir /mnt/data_mount

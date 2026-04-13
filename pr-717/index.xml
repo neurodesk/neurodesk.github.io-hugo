@@ -1590,6 +1590,7 @@ docker&lt;/p>
 &lt;/div>&lt;p>Replace &lt;code>julia_1.6.1&lt;/code> with your selected application. You can find the available containers here: &lt;a href="https://neurodesk.org/applications/" target="_blank" rel="noopener">https://neurodesk.org/applications/&lt;/a>&lt;/p></description></item><item><title>OpenRecon</title><link>https://neurodesk.github.io/pr-717/getting-started/neurocontainers/openrecon/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-717/getting-started/neurocontainers/openrecon/</guid><description>&lt;div>
  &lt;nav id="TableOfContents">
  &lt;ul>
+ &lt;li>&lt;a href="#building-an-openrecon-container">Building an OpenRecon Container&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#1-add-the-python-mrd-server-to-a-neurocontainers-recipe">1. Add the Python MRD server to a Neurocontainers recipe&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#2-test-the-tool-inside-the-container-and-then-through-the-mrd-server">2. Test the tool inside the container and then through the MRD server&lt;/a>
  &lt;ul>
@@ -1604,7 +1605,7 @@ docker&lt;/p>
  &lt;li>&lt;a href="#process">Process&lt;/a>&lt;/li>
  &lt;/ul>
  &lt;/li>
- &lt;li>&lt;a href="#tips-tricks-and-troubleshooting-openrecon">Tips, tricks, and troubleshooting OpenRecon&lt;/a>
+ &lt;li>&lt;a href="#tips-tricks-and-troubleshooting-for-openrecon">Tips, tricks, and troubleshooting for OpenRecon&lt;/a>
  &lt;ul>
  &lt;li>&lt;a href="#installing-and-testing-a-new-openrecon-package">Installing and testing a new OpenRecon package&lt;/a>&lt;/li>
  &lt;li>&lt;a href="#do-not-use-prio-recon-with-openrecon">Do not use Prio Recon with OpenRecon&lt;/a>&lt;/li>
@@ -1616,7 +1617,7 @@ docker&lt;/p>
  &lt;/ul>
 &lt;/nav>
 &lt;/div>
-&lt;h1 id="building-an-openrecon-container">Building an OpenRecon Container&lt;/h1>
+&lt;h2 id="building-an-openrecon-container">Building an OpenRecon Container&lt;/h2>
 &lt;p>These instructions were tested on GitHub Codespaces, and we recommend Codespaces as a starting point.&lt;/p></description></item><item><title>Search Results</title><link>https://neurodesk.github.io/pr-717/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-717/search/</guid><description/></item><item><title>Singularity/Apptainer</title><link>https://neurodesk.github.io/pr-717/getting-started/neurocontainers/singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-717/getting-started/neurocontainers/singularity/</guid><description>&lt;p>Our docker containers are converted to singularity/apptainer containers and stored on Object storage.&lt;/p>
 &lt;h2 id="download-singularity-containers">Download Singularity Containers&lt;/h2>
 &lt;p>First get an overview of which containers are available as Singularity containers:

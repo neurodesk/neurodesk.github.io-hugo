@@ -8,9 +8,10 @@ Copy the code below changing:
 - GITHUB HTML & GITHUB NAME in --> <a href="GITHUB HTML" target="_blank" rel="noopener noreferrer">GITHUB NAME</a>
 
 
-## **Full Name** - <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="25" alt="GitHub logo"> <a href="GITHUB HTML" target="_blank" rel="noopener noreferrer">GITHUB NAME</a>
+## Farwa Abbas - <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="25" alt="GitHub logo"> <a href="https://github.com/Farwa-Abbas" target="_blank" rel="noopener noreferrer">Farwa-Abbas</a>
 
-### Affiliation, Country
+### Adelaide University, Australia
 
-- Contributions: Brief, specific list of contributions (e.g., "Initial container setup", "Documentation update", "Testing and validation")
-- Optional links (e.g., ORCID, institutional profile)
+- Initial container setup for nftsim
+- Testing and validation for nftsim
+- https://researchers.adelaide.edu.au/profile/farwa.abbas

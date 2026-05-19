@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-05-19T18:51:53Z",
+  "generatedAt": "2026-05-19T19:05:57Z",
   "periodDays": 30,
   "apps": [
     {
       "id": "calmar",
       "name": "CALMaR",
       "host": "calmar.neurodesk.org",
+      "visits": 0,
+      "pageViews": 0,
+      "daily": [],
+      "countries": [],
+      "deviceTypes": [],
+      "browsers": [],
+      "groupLimitReached": false
+    },
+    {
+      "id": "dicompare",
+      "name": "dicompare",
+      "host": "dicompare.neurodesk.org",
       "visits": 0,
       "pageViews": 0,
       "daily": [],
@@ -27,9 +39,21 @@
       "groupLimitReached": false
     },
     {
-      "id": "vesselboost",
-      "name": "VesselBoost",
-      "host": "vesselboost.neurodesk.org",
+      "id": "qsmbly",
+      "name": "QSMbly",
+      "host": "qsmbly.neurodesk.org",
+      "visits": 0,
+      "pageViews": 0,
+      "daily": [],
+      "countries": [],
+      "deviceTypes": [],
+      "browsers": [],
+      "groupLimitReached": false
+    },
+    {
+      "id": "seedseg",
+      "name": "SeedSeg",
+      "host": "seedseg.neurodesk.org",
       "visits": 0,
       "pageViews": 0,
       "daily": [],
@@ -42,6 +66,18 @@
       "id": "sct",
       "name": "Spinal Cord Toolbox",
       "host": "sct.neurodesk.org",
+      "visits": 0,
+      "pageViews": 0,
+      "daily": [],
+      "countries": [],
+      "deviceTypes": [],
+      "browsers": [],
+      "groupLimitReached": false
+    },
+    {
+      "id": "vesselboost",
+      "name": "VesselBoost",
+      "host": "vesselboost.neurodesk.org",
       "visits": 0,
       "pageViews": 0,
       "daily": [],

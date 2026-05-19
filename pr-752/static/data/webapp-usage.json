@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T18:25:02Z",
+  "generatedAt": "2026-05-19T18:39:59Z",
   "periodDays": 30,
   "apps": [
     {
@@ -30,6 +30,18 @@
       "id": "vesselboost",
       "name": "VesselBoost",
       "host": "vesselboost.neurodesk.org",
+      "visits": 0,
+      "pageViews": 0,
+      "daily": [],
+      "countries": [],
+      "deviceTypes": [],
+      "browsers": [],
+      "groupLimitReached": false
+    },
+    {
+      "id": "sct",
+      "name": "Spinal Cord Toolbox",
+      "host": "sct.neurodesk.org",
       "visits": 0,
       "pageViews": 0,
       "daily": [],

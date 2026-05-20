@@ -348,6 +348,7 @@ function connectSherlock() {
     echo " normal      || 2d or 7d (owner) |      8GB  | 20-64"
     echo " bigmem      ||               1d |     64GB  | 24-256"
     echo " dev         ||               2h |      8GB  | 20-32"
+    echo " <sunetid>   || owner partition, usually the PI's SUNet ID"
     echo "--------------------------------------------------------------------------------"
     echo "================================================================================"
     
@@ -1119,7 +1120,6 @@ apptainer run \
    --env NB_GID="${NEURODESKTOP_GID}" \
    --env PS1="${NEURODESKTOP_SHELL_PROMPT}" \
    --env NEURODESKTOP_LOCAL_CONTAINERS="${GROUP_HOME}/neurodesk/local/containers" \
-   --env NEURODESKTOP_VERSION=latest \
    $GROUP_HOME/neurodesk/neurodesktop_latest.sif \
    start-notebook.py \
       --ServerApp.port="${NEURODESKTOP_NOTEBOOK_PORT}" \

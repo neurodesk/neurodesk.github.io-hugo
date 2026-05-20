@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-19T22:19:11Z",
+  "generatedAt": "2026-05-20T01:07:38Z",
   "periodDays": 30,
   "apps": [
     {
@@ -84,13 +84,41 @@
       "id": "vesselboost",
       "name": "VesselBoost",
       "host": "vesselboost.neurodesk.org",
-      "users": 0,
-      "visits": 0,
-      "pageViews": 0,
-      "daily": [],
-      "countries": [],
-      "deviceTypes": [],
-      "browsers": [],
+      "users": 10,
+      "visits": 10,
+      "pageViews": 10,
+      "daily": [
+        {
+          "date": "2026-05-19",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "US",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
       "groupLimitReached": false
     }
   ]

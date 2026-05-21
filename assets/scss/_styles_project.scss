@@ -15,11 +15,6 @@
   // Lock the navbar to a fixed height at all viewport widths.
   height: 4rem !important;
   min-height: 4rem !important;
-  // Override Docsy v0.15's `position: fixed` (applied at md+) so the navbar
-  // sits in document flow. Avoids needing padding-top compensation on main,
-  // which would otherwise show as a white gap below the navbar.
-  position: relative !important;
-  top: auto !important;
 
   .nav-link {
     font-weight: $font-weight-normal;
@@ -31,9 +26,32 @@
     padding-left: 2rem;
   }
 
-  // Breathing room on the right edge for the Algolia search at xl+
+  // Breathing room on the right edge for the Algolia search
   .td-navbar__search {
     padding-right: 2rem;
+  }
+}
+
+// Align the sidebar's vertical padding with main's --td-main-padding-top so
+// both columns start at the same Y offset under the navbar (Docsy's default
+// 1rem on search-disabled produces a 0.5rem misalignment with main's 1.5rem).
+.td-sidebar-nav.td-sidebar-nav--search-disabled {
+  padding-top: var(--td-main-padding-top, 1.5rem) !important;
+}
+
+// We don't want the sidebar's mobile-only Algolia search form (Docsy renders
+// it unconditionally between md and lg even when sidebar_search_disable=true).
+// The Algolia search is already in the top navbar at md+.
+.td-sidebar #content-mobile {
+  display: none !important;
+}
+
+// Landing page hero is full-bleed (no internal breathing room expected
+// above it), so override Docsy's standard 1.5rem main-padding-top extra,
+// leaving only the navbar-height clearance.
+@include media-breakpoint-up(md) {
+  body.td-home .td-main main {
+    padding-top: $td-navbar-min-height !important;
   }
 }
 

@@ -20118,15 +20118,23 @@ body {
   --td-navbar-bg-color: #0c0e0a;
   background-image: none;
   height: 4rem !important;
-  min-height: 4rem !important;
-  position: relative !important;
-  top: auto !important; }
+  min-height: 4rem !important; }
   .td-navbar .nav-link {
     font-weight: 400; }
   .td-navbar .navbar-brand {
     padding-left: 2rem; }
   .td-navbar .td-navbar__search {
     padding-right: 2rem; }
+
+.td-sidebar-nav.td-sidebar-nav--search-disabled {
+  padding-top: var(--td-main-padding-top, 1.5rem) !important; }
+
+.td-sidebar #content-mobile {
+  display: none !important; }
+
+@media (min-width: 768px) {
+  body.td-home .td-main main {
+    padding-top: 4rem !important; } }
 
 @media (max-width: 1199.98px) {
   .td-navbar .navbar-collapse {

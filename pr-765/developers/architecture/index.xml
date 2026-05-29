@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Architecture on Neurodesk</title><link>https://neurodesk.github.io/pr-765/developers/architecture/</link><description>Recent content in Architecture on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-765/developers/architecture/index.xml" rel="self" type="application/rss+xml"/><item><title>Neurodesk Architecture</title><link>https://neurodesk.github.io/pr-765/developers/architecture/neurodesk-components/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-765/developers/architecture/neurodesk-components/</guid><description>&lt;p&gt;&lt;img src="https://neurodesk.github.io/pr-765/static/developers/architecture/neurodesk-components/NeurodeskPaperFigureWithOpenRecon.png" alt="architecture" title="architecture"/&gt;
+&lt;/p&gt;
+&lt;h2 id="neurodesktop-recommended-for-beginners"&gt;Neurodesktop: Recommended for Beginners&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Neurodesktop&lt;/em&gt; is a compact Docker container with a browser-accessible virtual desktop that allows you develop and implement data analysis, pre-equipped with basic fMRI and EEG analysis tools.
+To get started, see: &lt;a href="https://neurodesk.github.io/pr-765/docs/getting-started/neurodesktop"&gt;Neurodesktop&lt;/a&gt; (&lt;a href="https://github.com/neurodesk/neurodesktop" target="_blank" rel="noopener"&gt;Github&lt;/a&gt;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;docker container with interface modifications&lt;/li&gt;
+&lt;li&gt;contains tools necessary to manage workflows in sub-containers: vscode, git&lt;/li&gt;
+&lt;li&gt;CI: builds docker image and tests if it runs; tests if CVMFS servers are OK before deployment&lt;/li&gt;
+&lt;li&gt;CD: pushes images to github &amp;amp; docker registry&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="neurocommand"&gt;Neurocommand:&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Neurocommand&lt;/em&gt; offers the option to install and manage multiple distinct containers for more advanced users who prefer a command-line interface. &lt;em&gt;Neurocommand&lt;/em&gt; is the recommended interface for users seeking to use Neurodesk in high performance computing (HPC) environments.&lt;/p&gt;</description></item><item><title>Neurodesktop Release Process</title><link>https://neurodesk.github.io/pr-765/developers/architecture/release_process/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-765/developers/architecture/release_process/</guid><description>&lt;h2 id="neurodesktop"&gt;Neurodesktop:&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Check if the last automated build ran OK: &lt;a href="https://github.com/neurodesk/neurodesktop/actions" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/actions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Run this build date and test if everything is ok and no regression happened&lt;/li&gt;
+&lt;li&gt;Check what changes where made since the last release: &lt;a href="https://github.com/neurodesk/neurodesktop/commits/main" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/commits/main&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Summarize the main changes and copy this to the Release History: &lt;a href="https://neurodesk.org/docs/overview/release-history/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/overview/release-history/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Change the version of the latest desktop in &lt;a href="https://github.com/neurodesk/neurodesk.github.io/blob/main/data/neurodesktop.toml" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesk.github.io/blob/main/data/neurodesktop.toml&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Commit all changes&lt;/li&gt;
+&lt;li&gt;Tweet a quick summary of the changes and announce new version: &lt;a href="https://masto.ai/@Neurodesk" target="_blank" rel="noopener"&gt;https://masto.ai/@Neurodesk&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="neurodesk-app"&gt;Neurodesk App:&lt;/h2&gt;
+&lt;h3 id="release-process"&gt;Release process&lt;/h3&gt;
+&lt;p&gt;Follow these steps to create a new release of the &lt;a href="https://github.com/neurodesk/neurodesk-app" target="_blank" rel="noopener"&gt;Neurodesk App&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Neurodesktop Dev</title><link>https://neurodesk.github.io/pr-765/developers/architecture/neurodesk-dev/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-765/developers/architecture/neurodesk-dev/</guid><description>&lt;div class="alert alert-warning" role="alert"&gt;&lt;div class="h4 alert-heading" role="heading"&gt;Warning&lt;/div&gt;
+&lt;p&gt;For development and testing only. Not recommended for production use&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2 id="building-neurodesktop-dev"&gt;Building neurodesktop-dev&lt;/h2&gt;
+&lt;p&gt;Dev builds can be triggered by Neurodesk admins from &lt;a href="https://github.com/neurodesk/neurodesktop/actions/workflows/build-neurodesktop-dev.yml" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/actions/workflows/build-neurodesktop-dev.yml&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="running-latest-neurodesktop-dev"&gt;Running latest neurodesktop-dev&lt;/h2&gt;
+&lt;h3 id="linux"&gt;Linux&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker pull vnmd/neurodesktop-dev:latest
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo docker run &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --shm-size&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1gb -it --cap-add SYS_ADMIN &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --security-opt apparmor:unconfined --device&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/dev/fuse &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --name neurodesktop-dev &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -v ~/neurodesktop-storage:/neurodesktop-storage &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -e &lt;span style="color:#953800"&gt;NB_UID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -u&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; -e &lt;span style="color:#953800"&gt;NB_GID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -g&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -p 8888:8888 -e &lt;span style="color:#953800"&gt;NEURODESKTOP_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;dev &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; vnmd/neurodesktop-dev:latest&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="windows"&gt;Windows&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker pull vnmd/neurodesktop-dev:latest
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker run --shm-size&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1gb -it --cap-add SYS_ADMIN --security-opt apparmor:unconfined --device&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/dev/fuse --name neurodesktop -v C:/neurodesktop-storage:/neurodesktop-storage -p 8888:8888 -e &lt;span style="color:#953800"&gt;NEURODESKTOP_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;dev vnmd/neurodesktop-dev:latest&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;</description></item><item><title>Transparent Singularity</title><link>https://neurodesk.github.io/pr-765/developers/architecture/transparent_singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-765/developers/architecture/transparent_singularity/</guid><description>&lt;p&gt;Transparent singularity is here &lt;a href="https://github.com/neurodesk/transparent-singularity/" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/transparent-singularity/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This project allows to use singularity containers transparently on HPCs, so that an application inside the container can be used without adjusting any scripts or pipelines (e.g. nipype).&lt;/p&gt;
+&lt;h2 id="important-add-bind-points-to-bashrc-before-executing-this-script"&gt;Important: add bind points to .bashrc before executing this script&lt;/h2&gt;
+&lt;p&gt;This script expects that you have adjusted the Singularity Bindpoints in your .bashrc, e.g.:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-gdscript3" data-lang="gdscript3"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;export&lt;/span&gt; SINGULARITY_BINDPATH&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;/gpfs1/,/QRISdata,/data&amp;#34;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="this-gives-you-a-list-of-all-tested-images-available-in-neurodesk"&gt;This gives you a list of all tested images available in neurodesk:&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Project Roadmap</title><link>https://neurodesk.github.io/pr-765/developers/architecture/roadmap/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-765/developers/architecture/roadmap/</guid><description>&lt;p&gt;Detailed task tracking lives on the &lt;a href="https://github.com/orgs/neurodesk/projects/9/views/4" target="_blank" rel="noopener"&gt;Neurodesk Project Board&lt;/a&gt;.
+This page highlights the larger themes guiding development.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="expanding-platform-capabilities"&gt;Expanding platform capabilities&lt;/h2&gt;
+&lt;h3 id="ai-agent-integration"&gt;AI agent integration&lt;/h3&gt;
+&lt;p&gt;We have started integrating agentic workflows into Neurodesk through the
+&lt;a href="https://neurodesk.org/getting-started/agents/" target="_blank" rel="noopener"&gt;Neurodesk agents guide&lt;/a&gt;. We are now seeking
+funding to expand this work.&lt;/p&gt;
+&lt;p&gt;Our goal is to give researchers powerful AI-assisted workflows for analysing large datasets while
+keeping them in control and supporting fully reproducible analyses.&lt;/p&gt;
+&lt;h3 id="container-and-application-improvements"&gt;Container and application improvements&lt;/h3&gt;
+&lt;p&gt;To support Apple Silicon well, Neurodesk needs arm64 container builds that run natively. We are
+reengineering the build system so it can build arm64 containers alongside the existing x86_64 builds.&lt;/p&gt;</description></item></channel></rss>

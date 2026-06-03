@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-03T22:44:12Z",
+  "generatedAt": "2026-06-03T23:37:37Z",
   "periodDays": 30,
   "apps": [
     {
@@ -102,9 +102,9 @@
       "id": "musclemap",
       "name": "MuscleMap",
       "host": "musclemap.neurodesk.org",
-      "users": 150,
-      "visits": 60,
-      "pageViews": 150,
+      "users": 160,
+      "visits": 70,
+      "pageViews": 160,
       "daily": [
         {
           "date": "2026-05-21",
@@ -159,6 +159,12 @@
           "users": 20,
           "visits": 10,
           "pageViews": 20
+        },
+        {
+          "date": "2026-06-03",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
         }
       ],
       "countries": [
@@ -199,6 +205,12 @@
           "pageViews": 10
         },
         {
+          "countryName": "JP",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
           "countryName": "LV",
           "users": 10,
           "visits": 0,
@@ -214,9 +226,9 @@
       "deviceTypes": [
         {
           "deviceType": "desktop",
-          "users": 140,
-          "visits": 50,
-          "pageViews": 140
+          "users": 150,
+          "visits": 60,
+          "pageViews": 150
         },
         {
           "deviceType": "mobile",
@@ -228,9 +240,9 @@
       "browsers": [
         {
           "userAgentBrowser": "Chrome",
-          "users": 80,
-          "visits": 20,
-          "pageViews": 80
+          "users": 90,
+          "visits": 30,
+          "pageViews": 90
         },
         {
           "userAgentBrowser": "ChromeHeadless",

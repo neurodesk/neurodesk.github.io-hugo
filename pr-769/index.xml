@@ -1,0 +1,1698 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Neurodesk</title><link>https://neurodesk.github.io/pr-769/</link><description>Recent content on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-769/index.xml" rel="self" type="application/rss+xml"/><item><title>Acknowledgments</title><link>https://neurodesk.github.io/pr-769/overview/acknowledgement/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/acknowledgement/</guid><description>&lt;p&gt;We are deeply grateful to all the individuals, institutions, and communities that support the Neurodesk project through their time, expertise, infrastructure, and resources.&lt;/p&gt;
+&lt;h2 id="cultural-and-land-acknowledgement"&gt;Cultural and Land Acknowledgement&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;We acknowledge and honour the Traditional Custodians and Indigenous Peoples of all lands on which we live, work, and connect around the world.&lt;/strong&gt; These lands have been, and continue to be, places of deep cultural, spiritual, and ancestral significance for their First Peoples. We honour their resilience, knowledge, and contributions, and commit to respectful collaboration wherever our work reaches.&lt;/p&gt;</description></item><item><title>Indexing with Algolia</title><link>https://neurodesk.github.io/pr-769/developers/documentation/algolia-indexing/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/documentation/algolia-indexing/</guid><description>&lt;h2 id="1-prerequisites"&gt;1. Prerequisites&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.algolia.com/" target="_blank" rel="noopener"&gt;Algolia account&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2-create-a-crawler-to-index-the-documentation"&gt;2. Create a crawler to index the documentation&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;In the Algolia Overview page, click on &amp;ldquo;Go To Crawlers&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;Click on &amp;ldquo;Add new crawler&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;Name your crawler (e.g., &lt;code&gt;neurodesk-docs&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Set the &amp;ldquo;Start URL&amp;rdquo; to your documentation URL (e.g., &lt;code&gt;https://neurodesk.org/&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Click &amp;ldquo;Create&amp;rdquo;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="3-configure-the-crawler"&gt;3. Configure the crawler&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;In the crawler settings, go to the &amp;ldquo;Editor&amp;rdquo; section under &amp;ldquo;SETUP&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;You can specify how the content should be indexed. It can override the default settings.
+&lt;div class="alert alert-warning" role="alert"&gt;
+
+Make sure to configure `startUrls`, `discoveryPatterns`, `pathsToMatch` and other relevant settings to match the base URL for indexing. Redirect URLs would fail the crawler.&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;Run the crawler by clicking on &amp;ldquo;Run Test&amp;rdquo; in the top right corner.&lt;/li&gt;
+&lt;li&gt;Once the test is successful, click on &amp;ldquo;Review and Publish&amp;rdquo; to start indexing the documentation.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="4-create-a-new-algolia-index"&gt;4. Create a new Algolia index&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Log in to your Algolia account.&lt;/li&gt;
+&lt;li&gt;Click on &amp;ldquo;Indices&amp;rdquo; in the left sidebar.&lt;/li&gt;
+&lt;li&gt;Click on &amp;ldquo;Create index&amp;rdquo;.&lt;/li&gt;
+&lt;li&gt;Name your index (e.g., &lt;code&gt;neurodesk-docs&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Click &amp;ldquo;Create&amp;rdquo;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="5-configure-the-algolia-index"&gt;5. Configure the Algolia index&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;In the index settings, go to the &amp;ldquo;Searchable attributes&amp;rdquo; section.&lt;/li&gt;
+&lt;li&gt;Add attributes you want to be searchable, eg. &lt;code&gt;title&lt;/code&gt;, &lt;code&gt;content&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;In the &amp;ldquo;Ranking&amp;rdquo; section, set the ranking criteria according to your needs.&lt;/li&gt;
+&lt;li&gt;Save the settings.&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Running the Neurodesk Site Locally (Hugo + Docsy)</title><link>https://neurodesk.github.io/pr-769/developers/documentation/local-hugo-docsy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/documentation/local-hugo-docsy/</guid><description>&lt;h2 id="1-prerequisites"&gt;1. Prerequisites&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Git&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://go.dev/dl/" target="_blank" rel="noopener"&gt;Go&lt;/a&gt; (required for Hugo modules)&lt;/li&gt;
+&lt;li&gt;Hugo &lt;strong&gt;extended&lt;/strong&gt; version (0.146.0 recommended). See &lt;a href="https://github.com/gohugoio/hugo/releases" target="_blank" rel="noopener"&gt;https://github.com/gohugoio/hugo/releases&lt;/a&gt; for Hugo releases.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2-cloning-the-repository"&gt;2. Cloning the repository&lt;/h2&gt;
+&lt;p&gt;This step is the same for macOS, Windows, and Linux.&lt;/p&gt;
+&lt;h3 id="using-ssh"&gt;Using SSH&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;git clone --recurse-submodules git@github.com:neurodesk/neurodesk.github.io.git&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;or&lt;/p&gt;
+&lt;h3 id="using-https"&gt;Using HTTPS&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;git clone --recurse-submodules https://github.com/neurodesk/neurodesk.github.io.git&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="if-you-cloned-without-recurse-submodules"&gt;If you cloned without &amp;ndash;recurse-submodules&lt;/h3&gt;
+&lt;p&gt;Run the following command to pull submodules&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;git submodule update --init --recursive --remote&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="3-start-local-hugo-server"&gt;3. Start local hugo server&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;On Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Extract the hugo.exe binary from the ZIP file into the root of your neurodesk.github.io directory.&lt;/li&gt;
+&lt;li&gt;Open PowerShell or Git Bash, then run:&lt;/li&gt;
+&lt;/ol&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;.&lt;span style="color:#0a3069"&gt;\h&lt;/span&gt;ugo.exe server --disableFastRender&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;ol start="3"&gt;
+&lt;li&gt;Once started, your dev website will be accessible via http://localhost:1313&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;On Mac:&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Neurodesk App</title><link>https://neurodesk.github.io/pr-769/getting-started/app/neurodeskapp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/app/neurodeskapp/</guid><description>&lt;img style="float: right;" src="https://neurodesk.github.io/pr-769/static/docs/getting-started/neurodeskapp/neurodesk-desktop.png" width="750"&gt;
+&lt;!-- ![Neurodesk App](/static/docs/getting-started/neurodeskapp/neurodesk-desktop.png 'neurodeskapp') --&gt;
+&lt;h3 id="determine-system-privileges"&gt;Determine System Privileges&lt;/h3&gt;
+&lt;p&gt;Before running the app, check whether your system has privileged access (root/admin permissions). This determines which engine you need to use to run the app:&lt;/p&gt;
+&lt;p&gt;If you have privileged access → Use Docker or Podman Engine&lt;/p&gt;
+&lt;p&gt;If you do NOT have privileged access → Use TinyRange Engine, or run remote instance&lt;/p&gt;
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/getting-started/neurodeskapp/engine-options.png" width="400"&gt;
+&lt;h3 id="minimum-system-requirements"&gt;Minimum System Requirements&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;At least 5GB free space for neurodesktop base image.&lt;/li&gt;
+&lt;li&gt;One of the following options, depending on system privileges:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;With privileged access: Docker or Podman to run respective engines&lt;/p&gt;</description></item><item><title>Neurodesk App</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/neurodeskapp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/neurodeskapp/</guid><description/></item><item><title>Neurodesk Architecture</title><link>https://neurodesk.github.io/pr-769/developers/architecture/neurodesk-components/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/neurodesk-components/</guid><description>&lt;p&gt;&lt;img src="https://neurodesk.github.io/pr-769/static/developers/architecture/neurodesk-components/NeurodeskPaperFigureWithOpenRecon.png" alt="architecture" title="architecture"/&gt;
+&lt;/p&gt;
+&lt;h2 id="neurodesktop-recommended-for-beginners"&gt;Neurodesktop: Recommended for Beginners&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Neurodesktop&lt;/em&gt; is a compact Docker container with a browser-accessible virtual desktop that allows you develop and implement data analysis, pre-equipped with basic fMRI and EEG analysis tools.
+To get started, see: &lt;a href="https://neurodesk.github.io/pr-769/docs/getting-started/neurodesktop"&gt;Neurodesktop&lt;/a&gt; (&lt;a href="https://github.com/neurodesk/neurodesktop" target="_blank" rel="noopener"&gt;Github&lt;/a&gt;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;docker container with interface modifications&lt;/li&gt;
+&lt;li&gt;contains tools necessary to manage workflows in sub-containers: vscode, git&lt;/li&gt;
+&lt;li&gt;CI: builds docker image and tests if it runs; tests if CVMFS servers are OK before deployment&lt;/li&gt;
+&lt;li&gt;CD: pushes images to github &amp;amp; docker registry&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="neurocommand"&gt;Neurocommand:&lt;/h2&gt;
+&lt;p&gt;&lt;em&gt;Neurocommand&lt;/em&gt; offers the option to install and manage multiple distinct containers for more advanced users who prefer a command-line interface. &lt;em&gt;Neurocommand&lt;/em&gt; is the recommended interface for users seeking to use Neurodesk in high performance computing (HPC) environments.&lt;/p&gt;</description></item><item><title>Opencode</title><link>https://neurodesk.github.io/pr-769/getting-started/agents/opencode/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/agents/opencode/</guid><description>&lt;p&gt;start OpenCode on a terminal with &lt;code&gt;opencode&lt;/code&gt;. Our Opencode wrapper script will walk you through setting it up depending on which models are available to you.&lt;/p&gt;
+&lt;p&gt;You can also configure your own model provider:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;ctrl+p&lt;/li&gt;
+&lt;li&gt;and select switch model&lt;/li&gt;
+&lt;li&gt;then ctrl+a to connect a different provider&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="self-host-a-model-in-ollama"&gt;Self-host a model in Ollama&lt;/h2&gt;
+&lt;p&gt;You can also self-host a model in Ollama on your computer (recommended hardware: Apple Silicon with at least 64GB RAM). For this install Ollama on your system and start the neurodesktop container with these additional docker parameters (the neurodesk app does this automatically):&lt;/p&gt;</description></item><item><title>Play</title><link>https://neurodesk.github.io/pr-769/getting-started/hosted/play/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/hosted/play/</guid><description>&lt;p&gt;Neurodesk Play provides instant access to our neuroimaging analysis environment directly through your web browser. This service allows you to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Start using Neurodesk immediately without any installation.&lt;/li&gt;
+&lt;li&gt;Access a wide range of pre-installed neuroimaging tools.&lt;/li&gt;
+&lt;li&gt;Try out the platform before setting up a local installation.&lt;/li&gt;
+&lt;li&gt;Collaborate with colleagues using a consistent environment.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; Neurodesk Play is free but comes with resource limits. For more intensive workloads, consider &lt;a href="https://neurodesk.github.io/pr-769/getting-started/app/"&gt;installing Neurodesk App&lt;/a&gt; or using one of our &lt;a href="https://neurodesk.github.io/pr-769/docs/getting-started/hosted/"&gt;other hosting options&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Setup CVMFS Proxy</title><link>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/proxy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/proxy/</guid><description>&lt;p&gt;If you want more speed in a region one way could be to setup another Stratum 1 server or a proxy. We currently don&amp;rsquo;t run any proxy servers but it would be important for using it on a cluster.&lt;/p&gt;
+&lt;h1 id="setup-a-cvmfs-proxy-server"&gt;Setup a CVMFS proxy server&lt;/h1&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y squid&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Open the &lt;code&gt;squid.conf&lt;/code&gt;and use the following configuration&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo vi /etc/squid/squid.conf&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-gdscript3" data-lang="gdscript3"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# List of local IP addresses (separate IPs and/or CIDR notation) allowed to access your local proxy&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#acl local_nodes src YOUR_CLIENT_IPS&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Destination domains that are allowed&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;acl stratum_ones dstdomain &lt;span style="color:#0550ae"&gt;.&lt;/span&gt;neurodesk&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;org &lt;span style="color:#0550ae"&gt;.&lt;/span&gt;openhtc&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;io &lt;span style="color:#0550ae"&gt;.&lt;/span&gt;cern&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;ch &lt;span style="color:#0550ae"&gt;.&lt;/span&gt;gridpp&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;rl&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;ac&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;uk &lt;span style="color:#0550ae"&gt;.&lt;/span&gt;opensciencegrid&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;org
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Squid port&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;http_port &lt;span style="color:#0550ae"&gt;3128&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Deny access to anything which is not part of our stratum_ones ACL.&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;http_access allow stratum_ones
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Only allow access from our local machines&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#http_access allow local_nodes&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;http_access allow localhost
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Finally, deny all other access to this proxy&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;http_access deny all
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;minimum_expiry_time &lt;span style="color:#0550ae"&gt;0&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;maximum_object_size &lt;span style="color:#0550ae"&gt;1024&lt;/span&gt; MB
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cache_mem &lt;span style="color:#0550ae"&gt;128&lt;/span&gt; MB
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;maximum_object_size_in_memory &lt;span style="color:#0550ae"&gt;128&lt;/span&gt; KB
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# 5 GB disk cache&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cache_dir ufs &lt;span style="color:#0550ae"&gt;/&lt;/span&gt;&lt;span style="color:#cf222e"&gt;var&lt;/span&gt;&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;spool&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;squid &lt;span style="color:#0550ae"&gt;5000&lt;/span&gt; &lt;span style="color:#0550ae"&gt;16&lt;/span&gt; &lt;span style="color:#0550ae"&gt;256&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo squid -k parse
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl start squid
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl &lt;span style="color:#6639ba"&gt;enable&lt;/span&gt; squid
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl status squid
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl restart squid&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Then add the proxy to the cvmfs config:&lt;/p&gt;</description></item><item><title>Neurodesktop Release Process</title><link>https://neurodesk.github.io/pr-769/developers/architecture/release_process/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/release_process/</guid><description>&lt;h2 id="neurodesktop"&gt;Neurodesktop:&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Check if the last automated build ran OK: &lt;a href="https://github.com/neurodesk/neurodesktop/actions" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/actions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Run this build date and test if everything is ok and no regression happened&lt;/li&gt;
+&lt;li&gt;Check what changes where made since the last release: &lt;a href="https://github.com/neurodesk/neurodesktop/commits/main" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/commits/main&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Summarize the main changes and copy this to the Release History: &lt;a href="https://neurodesk.org/docs/overview/release-history/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/overview/release-history/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Change the version of the latest desktop in &lt;a href="https://github.com/neurodesk/neurodesk.github.io/blob/main/data/neurodesktop.toml" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesk.github.io/blob/main/data/neurodesktop.toml&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Commit all changes&lt;/li&gt;
+&lt;li&gt;Tweet a quick summary of the changes and announce new version: &lt;a href="https://masto.ai/@Neurodesk" target="_blank" rel="noopener"&gt;https://masto.ai/@Neurodesk&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="neurodesk-app"&gt;Neurodesk App:&lt;/h2&gt;
+&lt;h3 id="release-process"&gt;Release process&lt;/h3&gt;
+&lt;p&gt;Follow these steps to create a new release of the &lt;a href="https://github.com/neurodesk/neurodesk-app" target="_blank" rel="noopener"&gt;Neurodesk App&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>CVMFS architecture</title><link>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/cvmfs_architecture/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/cvmfs_architecture/</guid><description>&lt;p&gt;We store our singularity containers unpacked on CVMFS. We tried the DUCC tool in the beginning, but it was causing too many issues with dockerhub and we were rate limited. The script to unpack our singularity containers is here: &lt;a href="https://github.com/neurodesk/neurocommand/blob/main/cvmfs/sync_containers_to_cvmfs.sh" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/blob/main/cvmfs/sync_containers_to_cvmfs.sh&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;It gets called by a cronjob on the CVMFS Stratum 0 server and relies on the log.txt file being updated via an action in the neurocommand repository (&lt;a href="https://github.com/neurodesk/neurocommand/blob/main/.github/workflows/upload_containers_simg.sh" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/blob/main/.github/workflows/upload_containers_simg.sh&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;The Stratum 1 servers then pull this repo from Stratum 0 and our desktops mount these repos (configured here: &lt;a href="https://github.com/neurodesk/neurodesktop/blob/main/Dockerfile" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/blob/main/Dockerfile&lt;/a&gt;)&lt;/p&gt;</description></item><item><title>Setup Stratum 0 server</title><link>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/stratum0/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/stratum0/</guid><description>&lt;h2 id="setup-a-stratum-0-server"&gt;Setup a Stratum 0 server:&lt;/h2&gt;
+&lt;h3 id="setup-storage"&gt;Setup Storage&lt;/h3&gt;
+&lt;p&gt;(would object storage be better? -&amp;gt; see comment below under next iteration ideas)&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;lsblk -l
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkfs.ext4 /dev/vdb
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkdir /storage
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mount /dev/vdb /storage/ -t auto
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chown ec2-user /storage/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chmod a+rwx /storage/&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo vi /etc/fstab
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;/dev/vdb /storage auto defaults,nofail &lt;span style="color:#0550ae"&gt;0&lt;/span&gt; &lt;span style="color:#0550ae"&gt;2&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="setup-server"&gt;Setup server&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install vim htop gcc git screen
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo timedatectl set-timezone Australia/Brisbane
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y cvmfs cvmfs-server
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl &lt;span style="color:#6639ba"&gt;enable&lt;/span&gt; httpd
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl restart httpd
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# sudo systemctl stop firewalld&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# restore keys:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkdir /etc/cvmfs/keys/incoming
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chmod a+rwx /etc/cvmfs/keys/incoming
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; connections/cvmfs_keys/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;scp neuro* ec2-user@203.101.226.164:/etc/cvmfs/keys/incoming
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mv /etc/cvmfs/keys/incoming/* /etc/cvmfs/keys/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#backup keys: &lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#mkdir cvmfs_keys&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#scp opc@158.101.127.61:/etc/cvmfs/keys/neuro* .&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo cvmfs_server mkfs -o &lt;span style="color:#953800"&gt;$USER&lt;/span&gt; neurodesk.ardc.edu.au
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; /storage
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkdir -p cvmfs-storage/srv/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; /srv/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mv cvmfs/ /storage/cvmfs-storage/srv/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo ln -s /storage/cvmfs-storage/srv/cvmfs/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; /var/spool
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkdir /storage/spool
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mv cvmfs/ /storage/spool/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo ln -s /storage/spool/cvmfs .
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cvmfs_server transaction neurodesk.ardc.edu.au
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cvmfs_server publish neurodesk.ardc.edu.au&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo vi /etc/cron.d/cvmfs_resign&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0550ae"&gt;0&lt;/span&gt; &lt;span style="color:#0550ae"&gt;11&lt;/span&gt; * * &lt;span style="color:#0550ae"&gt;1&lt;/span&gt; root /usr/bin/cvmfs_server resign neurodesk.ardc.edu.au&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cat /etc/cvmfs/keys/neurodesk.ardc.edu.au.pub&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuV9JBs9uXBR83qUs7AiE
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;nSQfvh6VCdNigVzOfRMol5cXsYq3cFy/Vn1Nt+7SGpDTQArQieZo4eWC9ww2oLq0
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;vY1pWyAms3Y4i+IUmMbwNifDU4GQ1KN9u4zl9Peun2YQCLE7mjC0ZLQtLM7Q0Z8h
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;NwP8jRJTN+u8mRKzkyxfSMLscVMKhm2pAwnT1zB9i3bzVV+FSnidXq8rnnzNHMgv
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;tfqx1h0gVyTeodToeFeGG5vq69wGZlwEwBJWVRGzzr+a8dWNBFMJ1HxamrBEBW4P
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;AxOKGHmQHTGbo+tdV/K6ZxZ2Ry+PVedNmbON/EPaGlI8Vd0fascACfByqqeUEhAB
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;dQIDAQAB
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;-----END PUBLIC KEY-----&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="next-iteration-of-this"&gt;Next iteration of this:&lt;/h2&gt;
+&lt;h3 id="use-object-storage"&gt;use object storage?&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;current implementation uses block storage, but this makes increasing the volume size a bit more work&lt;/li&gt;
+&lt;li&gt;we couldn&amp;rsquo;t get object storage to work on Oracle as it assumes AWS S3 -&amp;gt; Try again on AWS&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="optimize-settings-for-repositories-for-container-images"&gt;Optimize settings for repositories for Container Images&lt;/h3&gt;
+&lt;p&gt;from the CVMFS documentation:
+Repositories containing Linux container image contents (that is: container root file systems) should use overlayfs as a union file system and have the following configuration:&lt;/p&gt;</description></item><item><title>Setup Stratum 1 server</title><link>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/stratum1/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/cvmfs/stratum1/</guid><description>&lt;p&gt;The stratum 1 servers for the desktop are configured here: &lt;a href="https://github.com/neurodesk/neurodesktop/blob/main/Dockerfile" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/blob/main/Dockerfile&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;If you want more speed in a region one way could be to setup another Stratum 1 server or a proxy.&lt;/p&gt;
+&lt;h1 id="setup-a-stratum-1-server-this-setup-works-best-on-rocky-linux-9"&gt;Setup a Stratum 1 server (This setup works best on Rocky Linux 9):&lt;/h1&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest.noarch.rpm
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y cvmfs-server squid tmux
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install -y python3-mod_wsgi 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo dnf install dnf-automatic -y
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl &lt;span style="color:#6639ba"&gt;enable&lt;/span&gt; dnf-automatic-install.timer
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl status dnf-automatic-install
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl cat dnf-automatic-install.timer
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo vi /etc/dnf/automatic.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# check if automatic updates are downloaded and applied&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;tmux new -s cvmfs
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# return to session: tmux a -t cvmfs&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo sed -i &lt;span style="color:#0a3069"&gt;&amp;#39;s/Listen 80/Listen 127.0.0.1:8080/&amp;#39;&lt;/span&gt; /etc/httpd/conf/httpd.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;set&lt;/span&gt; +H
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;http_port 80 accel&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;http_port 8000 accel&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;http_access allow all&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;cache_peer 127.0.0.1 parent 8080 0 no-query originserver&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;acl CVMFSAPI urlpath_regex ^/cvmfs/[^/]*/api/&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;cache deny !CVMFSAPI&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;cache_mem 128 MB&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/squid/squid.conf
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl start httpd
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl start squid
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl &lt;span style="color:#6639ba"&gt;enable&lt;/span&gt; httpd
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl &lt;span style="color:#6639ba"&gt;enable&lt;/span&gt; squid
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#YOU NEED TO ADD YOUR GEO IP data here!&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#39;CVMFS_GEO_ACCOUNT_ID=APPLY_FOR_ONE_THIS_IS_a_SIX_DIGIT_NUMBER&amp;#39;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/cvmfs/server.local
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#39;CVMFS_GEO_LICENSE_KEY=APPLY_FOR_ONE_THIS_IS_a_password&amp;#39;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee -a /etc/cvmfs/server.local
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chmod &lt;span style="color:#0550ae"&gt;600&lt;/span&gt; /etc/cvmfs/server.local
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo mkdir -p /etc/cvmfs/keys/ardc.edu.au/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;-----BEGIN PUBLIC KEY-----
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwUPEmxDp217SAtZxaBep
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;Bi2TQcLoh5AJ//HSIz68ypjOGFjwExGlHb95Frhu1SpcH5OASbV+jJ60oEBLi3sD
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;qA6rGYt9kVi90lWvEjQnhBkPb0uWcp1gNqQAUocybCzHvoiG3fUzAe259CrK09qR
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;pX8sZhgK3eHlfx4ycyMiIQeg66AHlgVCJ2fKa6fl1vnh6adJEPULmn6vZnevvUke
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;I6U1VcYTKm5dPMrOlY/fGimKlyWvivzVv1laa5TAR2Dt4CfdQncOz+rkXmWjLjkD
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;87WMiTgtKybsmMLb2yCGSgLSArlSWhbMA0MaZSzAwE9PJKCCMvTANo5644zc8jBe
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;NQIDAQAB
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;-----END PUBLIC KEY-----&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee /etc/cvmfs/keys/ardc.edu.au/neurodesk.ardc.edu.au.pub
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo cvmfs_server add-replica -o &lt;span style="color:#953800"&gt;$USER&lt;/span&gt; http://stratum0.neurodesk.cloud.edu.au/cvmfs/neurodesk.ardc.edu.au /etc/cvmfs/keys/ardc.edu.au
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# CVMFS will store everything in /srv/cvmfs so make sure there is enough space or create a symlink to a bigger storage volume&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# e.g.:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#cd /storage&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#sudo mkdir -p cvmfs-storage/srv/&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#cd /srv/&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#sudo mv cvmfs/ /storage/cvmfs-storage/srv/&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#sudo ln -s /storage/cvmfs-storage/srv/cvmfs/ --&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo cvmfs_server snapshot neurodesk.ardc.edu.au
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#If this keeps failing with errors like &amp;#34;Processing chunks [21605 registered chunks]: failed to download #http://stratum0.neurodesk.cloud.edu.au/cvmfs/neurodesk.ardc.edu.au/data/03/99e1faa88d0d66a8707cdecdc9b063cc527e50 (17 - host data transfer cut short)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#couldn&amp;#39;t reach Stratum 0 - please check the network connection&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#terminate called after throwing an instance of &amp;#39;ECvmfsException&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# what(): PANIC: /home/sftnight/jenkins/workspace/CvmfsFullBuildDocker/CVMFS_BUILD_ARCH/docker-x86_64/CVMFS_BUILD_PLATFORM/cc9/build/BUILD/cvmfs-2.13.0/cvmfs/swissknife_pull.cc : 286&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#Download error&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#Aborted (core dumped)&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#Then this is a deep packet inspection issue on the side of the stratum 1. To get around this, create an SSH tunnel to the stratum 0 server and transfer via that tunnel:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#ssh -L 8081:localhost:80 ec2-user@stratum0.neurodesk.cloud.edu.au&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#sudo vi /etc/cvmfs/repositories.d/neurodesk.ardc.edu.au/server.conf&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# change this:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#CVMFS_STRATUM0=http://stratum0.neurodesk.cloud.edu.au/cvmfs/neurodesk.ardc.edu.au&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# to this:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#CVMFS_STRATUM0=http://localhost:8081/cvmfs/neurodesk.ardc.edu.au&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Then run the sync again&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;/var/log/cvmfs/*.log {
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt; weekly
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt; missingok
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt; notifempty
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0a3069"&gt;}&amp;#34;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee /etc/logrotate.d/cvmfs
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;echo&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#39;*/5 * * * * root output=$(/usr/bin/cvmfs_server snapshot -a -i 2&amp;gt;&amp;amp;1) || echo &amp;#34;$output&amp;#34; &amp;#39;&lt;/span&gt; &lt;span style="color:#1f2328"&gt;|&lt;/span&gt; sudo tee /etc/cron.d/cvmfs_stratum1_snapshot
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo yum install iptables
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo iptables -t nat -A PREROUTING -p tcp -m tcp --dport &lt;span style="color:#0550ae"&gt;80&lt;/span&gt; -j REDIRECT --to-ports &lt;span style="color:#0550ae"&gt;8000&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl disable firewalld 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo systemctl stop firewalld 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# make sure that port 80 is open in the real firewall&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo cvmfs_server update-geodb
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#test&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl --head http://YOUR_IP_OR_DNS/cvmfs/neurodesk.ardc.edu.au/.cvmfspublished
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo crontab -e
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# Run CVMFS Stratum 1 Garbage Collection every Sunday at 3:00 AM&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#0550ae"&gt;0&lt;/span&gt; &lt;span style="color:#0550ae"&gt;3&lt;/span&gt; * * &lt;span style="color:#0550ae"&gt;0&lt;/span&gt; /usr/bin/cvmfs_server gc -a &amp;gt;&amp;gt; /var/log/cvmfs_gc.log 2&amp;gt;&lt;span style="color:#1f2328"&gt;&amp;amp;&lt;/span&gt;&lt;span style="color:#0550ae"&gt;1&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;</description></item><item><title>Tutorials have moved to NeurodeskEDU</title><link>https://neurodesk.github.io/pr-769/redirects/tutorials-to-neurodeskedu/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/redirects/tutorials-to-neurodeskedu/</guid><description>&lt;p&gt;The tutorials that used to live on this site have been migrated.&lt;/p&gt;
+&lt;p&gt;New home: &lt;a href="https://neurodesk.org/edu" target="_blank" rel="noopener"&gt;https://neurodesk.org/edu&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Please update any bookmarks/links to point to Neurodesk EDU.&lt;/p&gt;</description></item><item><title>Ubuntu 24.04</title><link>https://neurodesk.github.io/pr-769/getting-started/installations/ubuntu2404/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/installations/ubuntu2404/</guid><description>&lt;p&gt;On this page we show specific examples of the different ways of how Neurodesk can be installed on a local computer. We start from the highest level using the Neurodesk app, then go lower level via docker, neurocommand and down to the lowest level using neurocontainers. We also show on each level how containers can be streamed via CVMFS or downloaded locally.&lt;/p&gt;
+&lt;h1 id="running-neurodesk-on-a-ubuntu-2404-computer"&gt;Running Neurodesk on a Ubuntu 24.04 computer&lt;/h1&gt;
+&lt;p&gt;On a linux machine you have mutliple options to use Neurodesk:&lt;/p&gt;</description></item><item><title>Bunya</title><link>https://neurodesk.github.io/pr-769/getting-started/installations/bunya/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/installations/bunya/</guid><description>&lt;!-- markdown-link-check-disable --&gt;
+&lt;p&gt;Neurodesk is installed at the University of Queensland&amp;rsquo;s supercomputer &amp;ldquo;Bunya&amp;rdquo;. To access neurodesk tools you need to be in an interactive job (so either start a virtual desktop via Open On-Demand: &lt;a href="https://bunya-ondemand.rcc.uq.edu.au/pun/sys/dashboard" target="_blank" rel="noopener"&gt;https://bunya-ondemand.rcc.uq.edu.au/pun/sys/dashboard&lt;/a&gt;) or run:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;salloc --nodes&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0550ae"&gt;1&lt;/span&gt; --ntasks-per-node&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0550ae"&gt;1&lt;/span&gt; --cpus-per-task&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0550ae"&gt;1&lt;/span&gt; --mem&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;5G --job-name&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;TinyInteractive --time&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;01:00:00 --partition&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;debug --account&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;REPLACE_THIS_WITH_YOUR_AccountString srun --export&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;PATH,TERM,HOME,LANG --pty /bin/bash -l&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;!-- markdown-link-check-enable --&gt;
+&lt;p&gt;Then load the neurodesk modules:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module use /sw/local/rocky8/noarch/neuro/software/neurocommand/local/containers/modules/
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;APPTAINER_BINDPATH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/scratch,/QRISdata&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Now you can list all modules (Neurodesk modules are the first ones in the list):&lt;/p&gt;</description></item><item><title>Code of Conduct</title><link>https://neurodesk.github.io/pr-769/overview/code-of-conduct/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/code-of-conduct/</guid><description>&lt;h2 id="neurodesks-code-of-conduct"&gt;Neurodesk&amp;rsquo;s Code of Conduct&lt;/h2&gt;
+&lt;p&gt;Neurodesk is an open, collaborative, and globally distributed initiative dedicated to building accessible tools for neuroimaging and neuroscience research. We value the contributions of individuals from all backgrounds and are committed to cultivating a diverse, inclusive, and respectful environment for everyone.&lt;/p&gt;
+&lt;p&gt;We expect all members of the Neurodesk community to engage respectfully and constructively in all interactions, both public and private. This Code of Conduct outlines our shared values, sets expectations for behavior, and describes pathways for addressing concerns.&lt;/p&gt;</description></item><item><title>Codex</title><link>https://neurodesk.github.io/pr-769/getting-started/agents/codex/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/agents/codex/</guid><description>&lt;p&gt;Start codex on a terminal with &lt;code&gt;codex&lt;/code&gt; then authenticate with your OpenAI account. You need to use the Device Code option:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/codex-device-code.png" alt="codex setup device code"/&gt;
+&lt;/p&gt;
+&lt;p&gt;Then give it a task.&lt;/p&gt;</description></item><item><title>Contribute to Neurodesk.org</title><link>https://neurodesk.github.io/pr-769/developers/documentation/creating-website-content/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/documentation/creating-website-content/</guid><description>&lt;p&gt;This applies if you with to submit a new tutorial or amend content on a page. Our website is mostly written in Markdown (.md files). We include the basics of writing in Markdown on this page.&lt;/p&gt;
+&lt;h2 id="table-of-contents"&gt;Table of contents&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="#create-your-own-copy-of-neurodeskneurodeskgithubio-repository-where-you-will-be-able-to-make-modifications"&gt;Create your own copy of &lt;em&gt;neurodesk/neurodesk.github.io&lt;/em&gt; repository&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#create-your-content-or-make-your-modifications"&gt;Create your content or make your modifications&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#contribute-your-new-content-to-the-official-documentation"&gt;Contribute your new content to the official documentation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#formatting-guidelines"&gt;Formatting guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#code-blocks"&gt;Code blocks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#images"&gt;Images&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#alerts-and-warnings"&gt;Alerts and warnings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#tables"&gt;Tables&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="#lists"&gt;Lists&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="create-your-own-copy-of-neurodeskneurodeskgithubio-repository-where-you-will-be-able-to-make-modifications"&gt;Create your own copy of &lt;em&gt;neurodesk/neurodesk.github.io&lt;/em&gt; repository where you will be able to make modifications&lt;/h3&gt;
+&lt;p&gt;Begin by creating a copy of our documentation that you can edit:&lt;/p&gt;</description></item><item><title>Neurodesk Copilot using Github Copilot</title><link>https://neurodesk.github.io/pr-769/developers/neurodesk-copilot/github-copilot/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/neurodesk-copilot/github-copilot/</guid><description>&lt;h2 id="neurodesk-copilot-using-github-copilot-inside-neurodesk-environment"&gt;Neurodesk Copilot: Using Github Copilot inside Neurodesk Environment&lt;/h2&gt;
+&lt;p&gt;This guide provides detailed instructions on how to set up and use GitHub Copilot in the Neurodesk environment, enabling code autocompletion, real-time chat assistance, and code generation.&lt;/p&gt;
+&lt;h3 id="step-1-login-with-github-and-follow-the-instruction-below"&gt;Step 1: Login with Github and follow the Instruction below:&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Make sure you have a GitHub account with a valid GitHub Copilot subscription or access. If you are an eligible student, teacher, or open-source maintainer, you can access GitHub Copilot Pro for free. &lt;a href="https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-github-copilot-pro-subscription/getting-free-access-to-copilot-pro-as-a-student-teacher-or-maintainer" target="_blank" rel="noopener"&gt;See Getting free access to Copilot Pro as a student, teacher, or maintainer.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Log in to Neurodesk app or Neurodesktop using the GitHub single sign-on (SSO) option.&lt;/li&gt;
+&lt;li&gt;Grant permission to GitHub Copilot when prompted to ensure Copilot can operate within your Neurodesk environment.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;img src="https://neurodesk.github.io/pr-769/static/developers/LLM_support/login-github.png" alt="Login with Github"/&gt;
+&lt;/p&gt;</description></item><item><title>Google Colab and Cloud Shell</title><link>https://neurodesk.github.io/pr-769/getting-started/hosted/google/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/hosted/google/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#colab"&gt;Colab&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#cloud-shell"&gt;Cloud Shell&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="colab"&gt;Colab&lt;/h2&gt;
+&lt;p&gt;Open a notebook in Google Colab and run the following commands to set up the Neurodesk environment:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;import&lt;/span&gt; &lt;span style="color:#24292e"&gt;os&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;environ&lt;span style="color:#1f2328"&gt;[&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;LD_PRELOAD&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;]&lt;/span&gt; &lt;span style="color:#0550ae"&gt;=&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;environ&lt;span style="color:#1f2328"&gt;[&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;APPTAINER_BINDPATH&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;]&lt;/span&gt; &lt;span style="color:#0550ae"&gt;=&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;/content&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;environ&lt;span style="color:#1f2328"&gt;[&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;MPLCONFIGDIR&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;]&lt;/span&gt; &lt;span style="color:#0550ae"&gt;=&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;/content/matplotlib-mpldir&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;environ&lt;span style="color:#1f2328"&gt;[&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;LMOD_CMD&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;]&lt;/span&gt; &lt;span style="color:#0550ae"&gt;=&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#34;/usr/share/lmod/lmod/libexec/lmod&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;!&lt;/span&gt;curl &lt;span style="color:#0550ae"&gt;-&lt;/span&gt;J &lt;span style="color:#0550ae"&gt;-&lt;/span&gt;O https&lt;span style="color:#1f2328"&gt;:&lt;/span&gt;&lt;span style="color:#0550ae"&gt;//&lt;/span&gt;raw&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;githubusercontent&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;com&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;neurodesk&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;neurocommand&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;main&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;googlecolab_setup&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;!&lt;/span&gt;chmod &lt;span style="color:#0550ae"&gt;+&lt;/span&gt;x googlecolab_setup&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;!&lt;/span&gt;&lt;span style="color:#0550ae"&gt;./&lt;/span&gt;googlecolab_setup&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;environ&lt;span style="color:#1f2328"&gt;[&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;MODULEPATH&amp;#34;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;]&lt;/span&gt; &lt;span style="color:#0550ae"&gt;=&lt;/span&gt; &lt;span style="color:#0a3069"&gt;&amp;#39;:&amp;#39;&lt;/span&gt;&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;join&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#6639ba"&gt;map&lt;/span&gt;&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#6639ba"&gt;str&lt;/span&gt;&lt;span style="color:#1f2328"&gt;,&lt;/span&gt; &lt;span style="color:#6639ba"&gt;list&lt;/span&gt;&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#6639ba"&gt;map&lt;/span&gt;&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#cf222e"&gt;lambda&lt;/span&gt; x&lt;span style="color:#1f2328"&gt;:&lt;/span&gt; os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;path&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;join&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;path&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;abspath&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#39;/cvmfs/neurodesk.ardc.edu.au/neurodesk-modules/&amp;#39;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;),&lt;/span&gt; x&lt;span style="color:#1f2328"&gt;),&lt;/span&gt;os&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;listdir&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#39;/cvmfs/neurodesk.ardc.edu.au/neurodesk-modules/&amp;#39;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;)))))&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Once this setup is completed, you can list the available Neurodesk applications like this:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;import&lt;/span&gt; &lt;span style="color:#24292e"&gt;lmod&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;await&lt;/span&gt; lmod&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;avail&lt;span style="color:#1f2328"&gt;()&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;and use applications like this:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;await&lt;/span&gt; lmod&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;load&lt;span style="color:#1f2328"&gt;(&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#39;fsl/6.0.4&amp;#39;&lt;/span&gt;&lt;span style="color:#1f2328"&gt;)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;!&lt;/span&gt;bet&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;This notebook demonstrates how to use all Neurodesk applications in Google Colab:
+&lt;a href="https://colab.research.google.com/drive/1g5cnZxj1llRaHmOs4xSglqsXnFkQYuol?usp=sharing" target="_blank" rel="noopener"&gt;https://colab.research.google.com/drive/1g5cnZxj1llRaHmOs4xSglqsXnFkQYuol?usp=sharing&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Neurocontainer Copilot using Google Jules agent</title><link>https://neurodesk.github.io/pr-769/developers/neurocontainer-copilot/google-jules/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/neurocontainer-copilot/google-jules/</guid><description>&lt;p&gt;While Neurodesk significantly reduces the friction associated with portability and reproducibility, incorporating new neuroimaging tools remains challenging. Incorporating new neuroimaging tools into Neurodesk is challenging due setting the correct environment variables, finding specific versions of the software dependencies, version requirements or specific build steps. However, writing accurate and efficient container recipes requires expertise in containerization technologies and knowledge of software dependencies. Neurocontainer Copilot can help identify these details from provided documentation (README or installation documentation) and code samples. The development involves the following steps: 1) We use existing neurocontainer recipes to generate the recipes for new tools using LLM agents. 2) We use Google Jules agent to automate the process of generating Neurocontainer recipes. 3) We use the generated recipes to create pull requests in the Neurocontainers repository, which can be reviewed and merged by the Neurocontainers team or user can use it to test the recipe locally.&lt;/p&gt;</description></item><item><title>Linux</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/linux/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/linux/</guid><description>&lt;h2 id="minimum-system-requirements"&gt;Minimum System Requirements&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;At least 3GB free space for neurodesktop base image&lt;/li&gt;
+&lt;li&gt;Docker requirements. Details found under &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="0-install-docker-or-podman"&gt;0. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;. Additional information is available &lt;a href="#installing-docker"&gt;below&lt;/a&gt;.
+Alternatively, Neurodesk also works with Podman (&lt;a href="https://podman.io" target="_blank" rel="noopener"&gt;https://podman.io&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;To set up Neurodesk on Ubuntu, ensure both Podman client and server are installed. Follow the Podman installation instructions provided at &lt;a href="https://podman.io/docs/installation" target="_blank" rel="noopener"&gt;https://podman.io/docs/installation&lt;/a&gt; for server setup.&lt;/p&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+In Ubuntu 20.10 or newer versions, the packages to install Podman are included to download in the standard repository of the system. However, for Ubuntu 20.04, we manually have to add the repository of Podman. 
+```bash
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install curl
+echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/ /" | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
+curl -L "https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/Release.key" | sudo apt-key add -
+sudo apt update
+sudo apt-get -y install podman
+```
+&lt;/div&gt;
+
+&lt;h3 id="1-optional-only-for-arm64-hardware"&gt;1. Optional: only for ARM64 hardware&lt;/h3&gt;
+&lt;p&gt;Neurodesk supports ARM64 hardware through binfmt&lt;/p&gt;</description></item><item><title>Linux and HPC</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocommand/linux-and-hpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocommand/linux-and-hpc/</guid><description>&lt;h2 id="ways-of-using-neurocommand-in-linux-and-hpc"&gt;Ways of using Neurocommand in Linux and HPC:&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;You can use the module files for Neurocontainers directly via CVMFS: &lt;a href="https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;or you can install Neurocommand as described here:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="requirements"&gt;Requirements:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;python 3.6+ &lt;a href="https://www.anaconda.com/docs/getting-started/miniconda/install#linux-terminal-installer" target="_blank" rel="noopener"&gt;https://www.anaconda.com/docs/getting-started/miniconda/install#linux-terminal-installer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;singularity &lt;a href="https://docs.sylabs.io/guides/3.5/user-guide/quick_start.html" target="_blank" rel="noopener"&gt;https://docs.sylabs.io/guides/3.5/user-guide/quick_start.html&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;git&lt;/li&gt;
+&lt;li&gt;lmod &lt;a href="https://lmod.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;https://lmod.readthedocs.io/en/latest/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+**On HPC**, you will likely have lmod and Singularity already installed - check with your sysadmin
+&lt;/div&gt;
+
+&lt;h2 id="setup-instructions"&gt;Setup Instructions:&lt;/h2&gt;
+&lt;h3 id="install-command-line-eg-running-on-linux-or-hpc"&gt;&lt;strong&gt;Install command line&lt;/strong&gt; (e.g. running on Linux or HPC)&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Load singularity
+For optimal performance, ensure you are using Singularity version 3.x:&lt;/li&gt;
+&lt;/ol&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load singularity/3.5.0
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#or&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load singularity
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#or &lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load apptainer&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;If this doens&amp;rsquo;t work it might already be loaded. Just run &lt;code&gt;singularity&lt;/code&gt; and check.&lt;/p&gt;</description></item><item><title>Neurodesk Copilot using Local LLMs</title><link>https://neurodesk.github.io/pr-769/developers/neurodesk-copilot/local-language-models/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/neurodesk-copilot/local-language-models/</guid><description>&lt;h2 id="neurodesk-copilot-using-locally-hosted-llms-inside-neurodesk-environment"&gt;Neurodesk Copilot: Using Locally hosted LLMs inside Neurodesk Environment&lt;/h2&gt;
+&lt;h3 id="configuring-llm-provider-and-models"&gt;Configuring LLM Provider and models&lt;/h3&gt;
+&lt;p&gt;Neurodesk Copilot allows you to harness the capabilities of &lt;strong&gt;local&lt;/strong&gt; Large Language Models (LLMs) for code autocompletion and chat-based assistance, directly within your Neurodesk environment. This guide demonstrates how to configure &lt;strong&gt;Ollama&lt;/strong&gt; as your local LLM provider and get started with chat and inline code completion. You can configure the model provider and model options using the Notebook Intelligence Settings dialog. You can access this dialog from JupyterLab Settings menu -&amp;gt; Notebook Intelligence Settings, using &lt;code&gt;/settings&lt;/code&gt; command in Copilot Chat or by using the command palette.&lt;/p&gt;</description></item><item><title>MacOS</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/mac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/mac/</guid><description>&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="1-install-docker-or-podman"&gt;1. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;
+Alternatively, Neurodesk also works with Podman, follow the Podman installation instructions provided at &lt;a href="https://podman.io/docs/installation" target="_blank" rel="noopener"&gt;https://podman.io/docs/installation&lt;/a&gt;.&lt;/p&gt;
+&lt;div class="alert alert-warning" role="alert"&gt;
+
+
+Docker for MacOS by default runs with 2GB Memory. For actual workloads, 4GB Memory minimum for docker is highly recommended. You need to adjust this: 
+1. Open the Docker Desktop and Navigate to the Settings. Then navigate to the "Resources" section. 
+2. Increase the Memory slider from 2.00 GB to 4.00 GB (or greater)
+3. Increase Swap slider from 1GB to 2GB (or greater)
+&lt;/div&gt;
+
+&lt;h3 id="2-run-neurodesktop"&gt;2. Run Neurodesktop&lt;/h3&gt;
+&lt;p&gt;Use one of the following options to run Neurodesktop:&lt;/p&gt;</description></item><item><title>Neurocontainer Copilot using OpenAI Codex agent</title><link>https://neurodesk.github.io/pr-769/developers/neurocontainer-copilot/openai-codex/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/neurocontainer-copilot/openai-codex/</guid><description>&lt;p&gt;While Neurodesk significantly reduces the friction associated with portability and reproducibility, incorporating new neuroimaging tools remains challenging. Incorporating new neuroimaging tools into Neurodesk is challenging due setting the correct environment variables, finding specific versions of the software dependencies, version requirements or specific build steps. However, writing accurate and efficient container recipes requires expertise in containerization technologies and knowledge of software dependencies. Neurocontainer Copilot can help identify these details from provided documentation (README or installation documentation) and code samples. The development involves the following steps: 1) We use existing Neurocontainer recipes to generate the recipes for new tools using LLM agents. 2) We use OpenAI Codex agent to automate the process of generating Neurocontainer recipes. 3) We use the generated recipes to create pull requests in the Neurocontainers repository, which can be reviewed and merged by the Neurocontainers team or user can use it to test the recipe locally.&lt;/p&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocommand/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocommand/windows/</guid><description>&lt;h2 id="wsl-w-ubuntu--lxde"&gt;WSL (w/ Ubuntu + LXDE)&lt;/h2&gt;
+&lt;p&gt;For more information on WSL: &lt;a href="https://docs.microsoft.com/en-us/windows/wsl" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="setting-up"&gt;Setting up&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Setup WSL2 using the following instructions &lt;em&gt;(Ubuntu 18.04 recommended)&lt;/em&gt;&lt;br&gt;
+&lt;a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl/install-win10&lt;/a&gt;
+&lt;em&gt;Proceed until a Ubuntu bash shell is available from the Windows Host&lt;/em&gt;&lt;br&gt;
+&lt;em&gt;Run the remaining commands in the Bash shell&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;sudo apt-get install lxde&lt;/code&gt; to install LXDE desktop in WSL&lt;/li&gt;
+&lt;li&gt;Reboot&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;sudo apt-get install xrdp&lt;/code&gt; to install XRDP in WSL&lt;/li&gt;
+&lt;li&gt;Open &lt;code&gt;/etc/xrdp/xrdp.ini&lt;/code&gt;
+Change &lt;code&gt;port=3389&lt;/code&gt; to &lt;code&gt;port=3390&lt;/code&gt; and save&lt;/li&gt;
+&lt;li&gt;Run &lt;code&gt;echo startlxde &amp;gt; ~/.xsession&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="running"&gt;Running&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;sudo service xrdp start&lt;/code&gt; to start xrdp server&lt;/li&gt;
+&lt;li&gt;Open Microsoft Remote Desktop Connection in Windows host&lt;/li&gt;
+&lt;li&gt;Connect to &lt;code&gt;localhost:3390&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;In the next login page, leave Session as &lt;code&gt;Xorg&lt;/code&gt;. Enter your WSL username and password and click &lt;code&gt;OK&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;This should open an LXDE Linux Desktop environment. Follow &lt;a href="https://neurodesk.github.io/pr-769/docs/getting-started/neurocommand/linux"&gt;Linux guide&lt;/a&gt; from here on&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/windows/</guid><description>&lt;h2 id="minimum-system-requirements"&gt;Minimum System Requirements&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;At least 3GB free space for neurodesktop base image&lt;/li&gt;
+&lt;li&gt;Docker requirements. Details found under &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;If installing docker using WSL, minimum 20GB space recommended for WSL with Ubuntu&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="1-install-docker-or-podman"&gt;1. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+The docker installation will reboot your computer a few times. There might be warnings regarding WSL2 and this also might require a few more installation steps that unfortunately differ for every system. Please get in touch if you are stuck and have a look at our troubleshooting page. Here is a detailed instruction on how Neurodesk was installed on Windows VMs from the team at Technion: [Detailed Docker &amp; Neurodesk installation instruction Windows
+](https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf)&lt;/div&gt;
+&lt;/p&gt;</description></item><item><title>Claude Claude</title><link>https://neurodesk.github.io/pr-769/getting-started/agents/claude/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/agents/claude/</guid><description>&lt;p&gt;start &lt;code&gt;claude&lt;/code&gt; on a terminal and authenticate with an Anthropic subscription.&lt;/p&gt;
+&lt;p&gt;Note: claude outputs a long URL on the terminal and the jupyterhub terminal unfortunatley adds linebreaks in the URL which render it invalid. To fix this, copy the authentication URL into an editor and manually remove the linebreaks before pasting it into a browser.&lt;/p&gt;
+&lt;p&gt;accept that you trust the folder:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/claude-trust.png" alt="Claude - trust folder"/&gt;
+&lt;/p&gt;
+&lt;p&gt;Then give it a task and approve the permission requests while it works away:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/claude-run.png" alt="Claude permissions"/&gt;
+&lt;/p&gt;</description></item><item><title>Github Codespaces</title><link>https://neurodesk.github.io/pr-769/getting-started/hosted/github/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/hosted/github/</guid><description>&lt;p&gt;Start a GitHub Codespace in the repository of your choice:
+&lt;/br&gt;
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/getting-started/hosted/github_codespace.png" alt="Start GitHub Codespace" width="500"&gt;&lt;/p&gt;
+&lt;p&gt;Then start the neurodesktop container in a terminal:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker volume create neurodesk-home &lt;span style="color:#0550ae"&gt;&amp;amp;&amp;amp;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo docker run &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --shm-size&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1gb -it --security-opt &lt;span style="color:#953800"&gt;apparmor&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;neurodeskapp --privileged --user&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;root --name neurodesktop &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -v ~/neurodesktop-storage:/neurodesktop-storage &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --mount &lt;span style="color:#953800"&gt;source&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;neurodesk-home,target&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/home/jovyan &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -e &lt;span style="color:#953800"&gt;NB_UID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -u&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; -e &lt;span style="color:#953800"&gt;NB_GID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -g&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -p 8888:8888 &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -e &lt;span style="color:#953800"&gt;NEURODESKTOP_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;2026-04-28 ghcr.io/neurodesk/neurodesktop/neurodesktop:2026-04-28&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Then open Neurodesktop in the browser by clicking the &amp;ldquo;Open in Browser&amp;rdquo; Button displayed
+&lt;/br&gt;
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/getting-started/hosted/github_codespace_open.png" alt="Pop up on GitHub Codespace" width="400"&gt;&lt;/p&gt;
+&lt;p&gt;The token for authentication is displayed in the terminal:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/getting-started/hosted/ghc_terminal.png" alt="alt text"/&gt;
+&lt;/p&gt;</description></item><item><title>Greatlakes</title><link>https://neurodesk.github.io/pr-769/getting-started/installations/greatlakes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/installations/greatlakes/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#setup-on-a-desktop"&gt;Setup on a desktop&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#setup-on-with-a-jupyter-notebook"&gt;Setup on with a jupyter notebook&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h3 id="setup-on-a-desktop"&gt;Setup on a desktop&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-gdscript3" data-lang="gdscript3"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module &lt;span style="color:#6639ba"&gt;load&lt;/span&gt; singularity
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# now change to a directory with enough storage, e.g. /nfs/turbo/username&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;git clone https&lt;span style="color:#1f2328"&gt;:&lt;/span&gt;&lt;span style="color:#0550ae"&gt;//&lt;/span&gt;github&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;com&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;neurodesk&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;neurocommand&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;git 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;cd neurocommand 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;pip3 install &lt;span style="color:#0550ae"&gt;-&lt;/span&gt;r neurodesk&lt;span style="color:#0550ae"&gt;/&lt;/span&gt;requirements&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;txt &lt;span style="color:#0550ae"&gt;--&lt;/span&gt;user 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;bash build&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh &lt;span style="color:#0550ae"&gt;--&lt;/span&gt;cli
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;bash containers&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;export&lt;/span&gt; SINGULARITY_BINDPATH&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;`&lt;/span&gt;pwd &lt;span style="color:#0550ae"&gt;-&lt;/span&gt;P&lt;span style="color:#f6f8fa;background-color:#82071e"&gt;`&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;bash containers&lt;span style="color:#0550ae"&gt;.&lt;/span&gt;sh itksnap
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;# now select a version of itksnap to install. For this copy and paste the installation&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#0a3069"&gt;&amp;#34;module load singularity&amp;#34;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;~/.&lt;/span&gt;bashrc
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#0a3069"&gt;&amp;#34;module use $PWD/local/containers/modules/&amp;#34;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;~/.&lt;/span&gt;bashrc
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;echo &lt;span style="color:#0a3069"&gt;&amp;#34;export SINGULARITY_BINDPATH=/nfs/,/scratch/&amp;#34;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span style="color:#0550ae"&gt;~/.&lt;/span&gt;bashrc&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="setup-on-with-a-jupyter-notebook"&gt;Setup on with a jupyter notebook&lt;/h3&gt;
+&lt;p&gt;Start new Jupyter notebook by entering &amp;ldquo;load singularity&amp;rdquo; in the Module Commands field:&lt;/p&gt;</description></item><item><title>Neurodesk Publications</title><link>https://neurodesk.github.io/pr-769/overview/publications/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/publications/</guid><description>&lt;p&gt;This page highlights peer-reviewed papers, preprints, and other research outputs that have used or cited Neurodesk in their methods, workflows, or infrastructure.&lt;/p&gt;
+&lt;p&gt;For instructions on how to cite Neurodesk and specific tools, visit our &lt;a href="https://neurodesk.github.io/pr-769/docs/how-to-cite-us"&gt;Citation Guide&lt;/a&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="featured-publications-describing-neurodesk"&gt;Featured Publications describing Neurodesk&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Renton, A.I., Dao, T.T., Johnstone, T., Civier, O., Sullivan, R. P., White, D. J., &amp;hellip; Narayanan, A. &amp;amp; Bollmann, S. Neurodesk: an accessible, flexible and portable data analysis environment for reproducible neuroimaging. Nat Methods (2024). &lt;a href="https://doi.org/10.1038/s41592-023-02145-x" target="_blank" rel="noopener"&gt;https://doi.org/10.1038/s41592-023-02145-x&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Neurodesktop Dev</title><link>https://neurodesk.github.io/pr-769/developers/architecture/neurodesk-dev/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/neurodesk-dev/</guid><description>&lt;div class="alert alert-warning" role="alert"&gt;&lt;div class="h4 alert-heading" role="heading"&gt;Warning&lt;/div&gt;
+&lt;p&gt;For development and testing only. Not recommended for production use&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2 id="building-neurodesktop-dev"&gt;Building neurodesktop-dev&lt;/h2&gt;
+&lt;p&gt;Dev builds can be triggered by Neurodesk admins from &lt;a href="https://github.com/neurodesk/neurodesktop/actions/workflows/build-neurodesktop-dev.yml" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop/actions/workflows/build-neurodesktop-dev.yml&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="running-latest-neurodesktop-dev"&gt;Running latest neurodesktop-dev&lt;/h2&gt;
+&lt;h3 id="linux"&gt;Linux&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker pull vnmd/neurodesktop-dev:latest
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo docker run &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --shm-size&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1gb -it --cap-add SYS_ADMIN &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --security-opt apparmor:unconfined --device&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/dev/fuse &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; --name neurodesktop-dev &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -v ~/neurodesktop-storage:/neurodesktop-storage &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -e &lt;span style="color:#953800"&gt;NB_UID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -u&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; -e &lt;span style="color:#953800"&gt;NB_GID&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;&lt;span style="color:#cf222e"&gt;$(&lt;/span&gt;id -g&lt;span style="color:#cf222e"&gt;)&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt; &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; -p 8888:8888 -e &lt;span style="color:#953800"&gt;NEURODESKTOP_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;dev &lt;span style="color:#0a3069"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; vnmd/neurodesktop-dev:latest&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="windows"&gt;Windows&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker pull vnmd/neurodesktop-dev:latest
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker run --shm-size&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1gb -it --cap-add SYS_ADMIN --security-opt apparmor:unconfined --device&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/dev/fuse --name neurodesktop -v C:/neurodesktop-storage:/neurodesktop-storage -p 8888:8888 -e &lt;span style="color:#953800"&gt;NEURODESKTOP_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;dev vnmd/neurodesktop-dev:latest&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;</description></item><item><title>New tool</title><link>https://neurodesk.github.io/pr-769/developers/new_tools/new_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/new_tools/new_tool/</guid><description>&lt;p&gt;We have launched our new container build system. Some documentation can already be found here: &lt;a href="https://github.com/neurodesk/neurocontainers/tree/main/builder" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocontainers/tree/main/builder&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;We have also released a web browser UI to create your own Neurocontainer: &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener"&gt;https://neurodesk.org/neurocontainers-ui/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;We are currently building the detailed documentation for this, but documenttaion is also embedded in the UI. If you have any issues, please&lt;/p&gt;
+&lt;h2 id="need-help"&gt;Need Help?&lt;/h2&gt;
+&lt;p&gt;If you have questions or would like feedback before submitting:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open a &lt;a href="https://github.com/neurodesk/neurodesk.github.io/discussions" target="_blank" rel="noopener"&gt;discussion&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We appreciate your contribution to the Neurodesk community and reproducible science.&lt;/p&gt;</description></item><item><title>Sherlock</title><link>https://neurodesk.github.io/pr-769/getting-started/installations/sherlock/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/installations/sherlock/</guid><description>&lt;p&gt;Neurodesk runs on Stanfords supercomputer &amp;ldquo;Sherlock&amp;rdquo; and below are different ways of accessing it.&lt;/p&gt;
+&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#using-neurodesk-on-sherlock-via-ssh"&gt;Using Neurodesk on Sherlock via ssh&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#using-neurodesk-containers"&gt;Using Neurodesk containers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#submitting-a-job"&gt;Submitting a job&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#partition-choices-for-sherlock-owners"&gt;Partition choices for Sherlock owners&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-gui-applications"&gt;Using GUI applications&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#gpu-support"&gt;GPU support&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#storage-on-sherlock"&gt;Storage on Sherlock&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-neurodesk-on-sherlock-via-ondemand"&gt;Using Neurodesk on Sherlock via Ondemand&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#installing-jupyterlab-plugins"&gt;Installing jupyterlab plugins&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#neuroimaging-visualization-in-the-file-browser-and-notebooks-of-jupyter-lab"&gt;Neuroimaging Visualization in the File Browser and notebooks of Jupyter Lab&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-containers-inside-a-jupyter-notebook"&gt;Using containers inside a jupyter notebook&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-niivue-inside-a-jupyter-notebook"&gt;Using niivue inside a jupyter notebook&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#checking-on-slurm-inside-jupyter-lab"&gt;Checking on SLURM inside jupyter lab&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-neurodesk-via-a-full-neurodesktop-session"&gt;Using Neurodesk via a full neurodesktop session&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#downloading-startup-script"&gt;downloading startup script&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#starting-session"&gt;starting session&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#connecting-with-vscode"&gt;connecting with VScode&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#connecting-with-cursor"&gt;connecting with Cursor&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-coding-agents-on-sherlock"&gt;using coding agents on sherlock&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#misc"&gt;Misc&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#note-on-miniconda"&gt;note on miniconda&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#note-on-mriqc"&gt;note on MRIQC&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#note-on-afni"&gt;note on AFNI&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#data-transfer"&gt;Data transfer&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#transfer-files-to-and-from-onedrive"&gt;Transfer files to and from Onedrive&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#mounting-sherlock-files-on-your-computer-through-sshfs"&gt;mounting sherlock files on your computer through sshfs&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#transfer-files-using-datalad"&gt;Transfer files using datalad&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#transfer-files-via-scp"&gt;Transfer files via scp&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#transfer-files-via-rsync"&gt;Transfer files via rsync&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#managing-neurodesk-on-sherlock"&gt;Managing Neurodesk on Sherlock&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#installing-neurodesk-for-a-lab"&gt;Installing Neurodesk for a lab&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#installing-additional-containers"&gt;Installing additional containers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#updating-neurodesktop-image"&gt;Updating Neurodesktop image&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="using-neurodesk-on-sherlock-via-ssh"&gt;Using Neurodesk on Sherlock via ssh&lt;/h2&gt;
+&lt;h3 id="using-neurodesk-containers"&gt;Using Neurodesk containers&lt;/h3&gt;
+&lt;p&gt;Setup your ~/.ssh/config&lt;/p&gt;</description></item><item><title>Update tool in Neurodesk</title><link>https://neurodesk.github.io/pr-769/developers/new_tools/update_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/new_tools/update_tool/</guid><description>&lt;p&gt;Updating an existing container is quite easy with this new build system.&lt;/p&gt;
+&lt;p&gt;Here is a step-by-step on how to procede by modifying the .yaml file. It is also possible to edit the containers by using our newly released web browser UI : &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener"&gt;https://neurodesk.org/neurocontainers-ui/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;There&amp;rsquo;s a &lt;a href="#detailled-version"&gt;detailled version&lt;/a&gt; below including screenshots and an example.&lt;/em&gt;
+&lt;br&gt;&lt;/br&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="condensed-version"&gt;Condensed version&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Access the &lt;a href="https://github.com/neurodesk/neurocontainers" target="_blank" rel="noopener"&gt;Neurodesk Containers repository&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fork the repository&lt;/li&gt;
+&lt;li&gt;Using your preferred development environment (such as VS Code locally or GitHub Codespaces), make changes to the desired container.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;div style="margin-left: 2em;"&gt;
+&lt;p&gt;Each tool has its own folder inside the &lt;code&gt;recipes/&lt;/code&gt; directory, and inside that folder, you will find the corresponding &lt;code&gt;build.yaml&lt;/code&gt; file.&lt;/p&gt;</description></item><item><title>How to cite us</title><link>https://neurodesk.github.io/pr-769/overview/how-to-cite-us/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/how-to-cite-us/</guid><description>&lt;p&gt;If you used Neurodesk in your research or teaching, please cite our main paper and the relevant containerized tools to ensure reproducibility and proper attribution.&lt;/p&gt;
+&lt;h2 id="citing-neurodesk"&gt;Citing Neurodesk&lt;/h2&gt;
+&lt;p&gt;Please cite the &lt;a href="https://www.nature.com/articles/s41592-023-02145-x" target="_blank" rel="noopener"&gt;Neurodesk paper&lt;/a&gt;. You can also access it via the &lt;a href="https://rdcu.be/eqro7" target="_blank" rel="noopener"&gt;open access link&lt;/a&gt; or refer to the &lt;a href="https://www.biorxiv.org/content/10.1101/2022.12.23.521691v2" target="_blank" rel="noopener"&gt;preprint version&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you used &lt;strong&gt;Neurodesktop&lt;/strong&gt;, please include the version used (e.g., &lt;code&gt;v2026-04-28&lt;/code&gt;). See &lt;a href="#examples"&gt;examples below&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full citation:&lt;/strong&gt;
+Renton, A.I., Dao, T.T., Johnstone, T., Civier, O., Sullivan, R. P., White, D. J., &amp;hellip; Narayanan, A. &amp;amp; Bollmann, S. Neurodesk: an accessible, flexible and portable data analysis environment for reproducible neuroimaging. Nat Methods (2024). &lt;a href="https://doi.org/10.1038/s41592-023-02145-x" target="_blank" rel="noopener"&gt;https://doi.org/10.1038/s41592-023-02145-x&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Neurodesk FAQ</title><link>https://neurodesk.github.io/pr-769/overview/faq/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/faq/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#general-overview"&gt;&lt;strong&gt;General Overview&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#what-is-neurodesk"&gt;What is Neurodesk?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#what-applications-are-included-in-neurodesk"&gt;What applications are included in Neurodesk?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-should-i-cite-the-tools-i-am-using-and-neurodesk-itself"&gt;How should I cite the tools I am using and Neurodesk itself?&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#using-neurodesktop"&gt;&lt;strong&gt;Using Neurodesktop&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#can-i-change-the-desktop-resolution"&gt;Can I change the desktop resolution?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-i-run-neurodesk-on-an-hpc-without-docker"&gt;Can I run Neurodesk on an HPC without Docker?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-do-i-get-my-files-into-neurodesk"&gt;How do I get my files into Neurodesk?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-i-export-a-jupyter-notebook-as-a-pdf"&gt;Can I export a jupyter notebook as a PDF?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#is-there-reduced-performance-when-using-containers"&gt;Is there reduced performance when using containers?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-can-i-see-how-many-compute-resources-neurodesk-containers-need"&gt;How can I see how many compute resources Neurodesk containers need?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-i-just-use-the-containers-without-neurodesktop-or-neurocommand"&gt;Can I just use the containers without neurodesktop or neurocommand?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-i-keep-my-modifications-in-the-container"&gt;Can I keep my modifications in the container?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#can-i-force-a-complete-container-download-to-my-system"&gt;Can I force a complete container download to my system?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-to-restart-a-neurodesk-lab-session"&gt;How to restart a Neurodesk Lab session?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-to-restart-a-stuck-neurodesk-when-running-locally-in-docker-or-using-the-neurodeskapp"&gt;How to restart a stuck Neurodesk when running locally in Docker or using the NeurodeskApp?&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#troubleshooting-common-issues"&gt;&lt;strong&gt;Troubleshooting Common Issues&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#i-get-an-error-failed-to-create-session-check-if-docker-is-running-and-try-again-when-i-try-to-launch-neurdesk-app-locally"&gt;I get an error &amp;ldquo;Failed to create session. Check if Docker is running and try again.&amp;rdquo; when I try to launch Neurdesk App locally.&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#freeview-720-crashes-when-i-open-files"&gt;Freeview 7.2.0 crashes when I open files&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#matlab-asks-me-to-reactivate-after-restarting-the-desktop"&gt;Matlab asks me to reactivate after restarting the desktop&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#trouble-installing-neurodesk-images"&gt;Trouble installing neurodesk images&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-got-an-error-message-x-killed-or-not-enough-memory"&gt;I got an error message &amp;lsquo;X killed&amp;rsquo; or not enough memory&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#how-to-empty-trash-bin-in-neurodesktop"&gt;How to empty trash bin in Neurodesktop&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#keyboard-clipboard-and-language-support"&gt;&lt;strong&gt;Keyboard, Clipboard, and Language Support&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#keyboard-and-multi-language-support"&gt;Keyboard and Multi-Language support&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#i-am-using-a-european-keyboard-layout-and-i-cannot-type-symbols-that-require-the-alt-gr-key-like--or-"&gt;I am using a European keyboard layout and I cannot type symbols that require the ALT-GR key (like @ or \)&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#clipboard-issues"&gt;Clipboard issues&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#how-do-i-copy-and-paste-text"&gt;How do I copy and paste text?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-cannot-copy-and-paste-text-within-neurodesktop-using-keyboard-shortcuts"&gt;I cannot copy and paste text within Neurodesktop using keyboard shortcuts&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#copying-text-from-my-host-computer-and-pasting-it-inside-neurodesktop-doesnt-work-in-firefox"&gt;Copying text from my host computer and pasting it inside Neurodesktop doesn&amp;rsquo;t work in Firefox&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#copy-and-paste-between-my-host-computer-and-neurodesktop-or-vice-versa-doesnt-work-in-chrome-or-edge"&gt;Copy and paste between my host computer and Neurodesktop (or vice versa) doesn&amp;rsquo;t work in Chrome or Edge&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-fixed-my-internet-browser-clipboard-but-copy-or-paste-still-do-not-work-in-the-terminal"&gt;I fixed my internet browser clipboard, but copy or paste still do not work in the terminal&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-fixed-my-internet-browser-clipboard-but-copy-or-paste-still-do-not-work-in-the-file-browser"&gt;I fixed my internet browser clipboard, but copy or paste still do not work in the file browser&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-fixed-my-internet-browser-clipboard-but-copy-or-paste-still-do-not-work-in-a-specificall-applications"&gt;I fixed my internet browser clipboard, but copy or paste still do not work in a specific/all applications&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#docker-wsl-memory"&gt;&lt;strong&gt;Docker, WSL, Memory&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#docker"&gt;Docker&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#docker-neurodesktop-image-doesnt-start-and-fails-with-out-of-memory-or-cvmfs-exceptions"&gt;Docker: Neurodesktop image doesn&amp;rsquo;t start and fails with out of memory or CVMFS exceptions&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#docker-shows-an-error-that-unprivileged-user-namespaces-are-not-enabled"&gt;Docker: Shows an error that unprivileged user namespaces are not enabled.&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#docker-cannot-connect-to-the-docker-daemon-at-unixvarrundockersock-is-the-docker-daemon-running"&gt;Docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#windows"&gt;Windows&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#windows-users-wsl-not-installed-properly"&gt;Windows users: WSL not installed properly&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#windows-users-not-enough-free-space-on-the-partition-in-windows-and-wsl2"&gt;Windows users: Not enough free space on the partition in Windows and WSL2&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#windows-users-windows-security-alert-for-docker-desktop-do-you-want-to-allow-public-private-and-domain-networks-to-access-this-app"&gt;Windows users: Windows Security Alert for Docker Desktop &amp;ldquo;Do you want to allow public, private, and domain networks to access this app&amp;rdquo;&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#windows-users-failure-to-connect-to-neurodesktop-in-firefox"&gt;Windows users: Failure to connect to Neurodesktop in Firefox&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#macos"&gt;MacOS&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#if-you-are-using-docker-on-macos"&gt;If you are using Docker on MacOS&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#vscode"&gt;&lt;strong&gt;VScode&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#vscode-is-not-starting-up-or-starts-many-many-copies-of-itself-"&gt;Vscode is not starting up (or starts many many copies of itself &amp;hellip;)&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#contributing--support"&gt;&lt;strong&gt;Contributing &amp;amp; Support&lt;/strong&gt;&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#how-can-i-contribute-new-containers"&gt;How can I contribute new containers?&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#i-couldnt-find-the-information-i-was-looking-for-where-can-i-get-additional-assistance"&gt;I couldn&amp;rsquo;t find the information I was looking for. Where can I get additional assistance?&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="general-overview"&gt;&lt;strong&gt;General Overview&lt;/strong&gt;&lt;/h2&gt;
+&lt;h3 id="what-is-neurodesk"&gt;What is Neurodesk?&lt;/h3&gt;
+&lt;p&gt;Neurodesk provides a containerised data analysis environment to facilitate reproducible analysis of neuroimaging data. Analysis pipelines for neuroimaging data typically rely on specific versions of packages and software, and are dependent on their native operating system. These dependencies mean that a working analysis pipeline may fail or produce different results on a new computer, or even on the same computer after a software update. Neurodesk provides a platform in which anyone, anywhere, using any computer can reproduce your original research findings given the original data and analysis code.&lt;/p&gt;</description></item><item><title>Notebook Intelligence</title><link>https://neurodesk.github.io/pr-769/getting-started/agents/notebook_intelligence/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/agents/notebook_intelligence/</guid><description>&lt;p&gt;Start Notebook Intelligence from the side panel:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/nbi_start.png" alt="Start Notebook Intelligence"/&gt;
+&lt;/p&gt;
+&lt;p&gt;Then connect Github Copilot (or Change the model provider)&lt;/p&gt;
+&lt;p&gt;Switch to agent, select all tools (via the settings button next to the Agent Selector) and give it a task:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/nbi_tools.png" alt="NBI tools"/&gt;
+&lt;/p&gt;
+&lt;p&gt;You can also ask it to fill in code in specific cells:&lt;/p&gt;
+&lt;p&gt;For a more capable model you can also switch to Claude in the settings:
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/agents/nbi_claude.png" alt="claude"/&gt;
+&lt;/p&gt;
+&lt;p&gt;You can also self-host a model in Ollama on your computer. For this install Ollama on your system and start the neurodesktop container with these additional docker parameters:&lt;/p&gt;</description></item><item><title>PyNeurodesk</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocommand/pyneurodesk/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocommand/pyneurodesk/</guid><description>&lt;p&gt;PyNeurodesk is the Python interface to Neurodesk containers. It lets you search for containers, start a local container runtime, run commands from Python, and load Neurodesk tools into an interactive shell.&lt;/p&gt;
+&lt;p&gt;Use PyNeurodesk when you want to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;call Neurodesk tools from a Python script or notebook&lt;/li&gt;
+&lt;li&gt;avoid managing container paths by hand&lt;/li&gt;
+&lt;li&gt;load tools such as &lt;code&gt;niimath&lt;/code&gt; into your terminal with &lt;code&gt;nd load&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;connect to an existing Neurodesk container daemon&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+PyNeurodesk is installed from the Python package named `neurodesk`. After installation, both `import neurodesk` and `import pyneurodesk` work.
+&lt;/div&gt;
+
+&lt;h2 id="requirements"&gt;Requirements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Python 3.9 or newer&lt;/li&gt;
+&lt;li&gt;a machine that can run the Neurodesk container daemon&lt;/li&gt;
+&lt;li&gt;internet access for the first download of a container, Linux kernel, and emulator files&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Live container execution depends on host virtualization support. On Linux systems this usually means KVM needs to be available. If you are on an HPC system, check with your system administrator before using PyNeurodesk on compute nodes.&lt;/p&gt;</description></item><item><title>Visual Studio Code</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocommand/visual-studio-code/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocommand/visual-studio-code/</guid><description>&lt;p&gt;The following guide is for connecting to Neurodesktop using a VS Code installation running on your host machine.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Please see additional instructions below if Neurodesktop is running remotely (i.e. Cloud, HPC, VM)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="pre-requisites"&gt;Pre-requisites&lt;/h2&gt;
+&lt;!-- markdown-link-check-disable --&gt;
+&lt;p&gt;Visual Studio Code &lt;em&gt;(&lt;a href="https://code.visualstudio.com" target="_blank" rel="noopener"&gt;https://code.visualstudio.com&lt;/a&gt;)&lt;/em&gt; installed on your host. Standalone version should work fine
+Install the following VS Code extension:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Dev Containers ms-vscode-remote.remote-containers from Microsoft&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!-- markdown-link-check-enable --&gt;
+&lt;h2 id="connecting-to-neurodesktop"&gt;Connecting to Neurodesktop&lt;/h2&gt;
+&lt;p&gt;Start Neurodesk through the Neurodeskapp or through a docker command.
+Open VS Code and open the Remote Explorer. Then Attach to the running Neurodesktop container.&lt;/p&gt;</description></item><item><title>Webapps</title><link>https://neurodesk.github.io/pr-769/getting-started/hosted/webapps/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/hosted/webapps/</guid><description>&lt;p&gt;Neurodesk offers a set of browser-native webapps for protocol comparison, QSM processing, medical image segmentation and many more tasks. They run directly in the browser, so there is no desktop installation step before you can start working.&lt;/p&gt;
+&lt;p&gt;Privacy and sensitive data: Files are processed locally in the browser and are NOT uploaded to a server or cloud service. In practice, your data stays on your machine while the app is running, which makes these tools well suited to sensitive patient data workflows.&lt;/p&gt;</description></item><item><title>Cloud</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/cloud/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/cloud/</guid><description>&lt;h2 id="options-for-running-neurodesk-on-cloud-computing-resources"&gt;Options for Running Neurodesk on cloud computing resources&lt;/h2&gt;
+&lt;p&gt;There are a couple of ways how Neurodesktop can be run on cloud computing resources:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The first and easiest option is to provision a virtual Linux machine and run docker on this machine similar to a local Linux setup: &lt;a href="https://neurodesk.org/docs/getting-started/neurodesktop/linux/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurodesktop/linux/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Another option is to use Windows VMs and some groups have had success with that. Here is a detailed instructions on this setup: &lt;a href="https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;This group runs jupyterhub with a neurodesk image through Docker Compose: &lt;a href="https://github.com/wieluk/jupyterhub-neurodesk/" target="_blank" rel="noopener"&gt;https://github.com/wieluk/jupyterhub-neurodesk/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The most scalable solution is to run Neurodesk via Kubernetes. This setup is a bit more complex, but can handle many simultaneous users and is ideal for research groups and workshops. The easiest way to deploy Neurodesk on Kubernetes is to use Zero to Jupyterhub (&lt;a href="https://z2jh.jupyter.org/en/stable/" target="_blank" rel="noopener"&gt;https://z2jh.jupyter.org/en/stable/&lt;/a&gt;) - then you can use the Neurodesk image like any other jupyterhub image. If you do not want to run a privileged container you need to deploy the cvmfs setup on Kubernetes as well: &lt;a href="https://github.com/cvmfs-contrib/cvmfs-csi/" target="_blank" rel="noopener"&gt;https://github.com/cvmfs-contrib/cvmfs-csi/&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Discussion Forum</title><link>https://neurodesk.github.io/pr-769/overview/discussion-forum/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/discussion-forum/</guid><description>&lt;p&gt;Our main discussion forum is hosted on GitHub Discussions&lt;/p&gt;
+&lt;p&gt;Please use the link below to ask questions, share ideas, and connect with the neurodesk community.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/orgs/neurodesk/discussions" target="_blank" rel="noopener noreferrer"&gt;Go to the neurodesk Discussion Forum on GitHub →&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>Transparent Singularity</title><link>https://neurodesk.github.io/pr-769/developers/architecture/transparent_singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/transparent_singularity/</guid><description>&lt;p&gt;Transparent singularity is here &lt;a href="https://github.com/neurodesk/transparent-singularity/" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/transparent-singularity/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This project allows to use singularity containers transparently on HPCs, so that an application inside the container can be used without adjusting any scripts or pipelines (e.g. nipype).&lt;/p&gt;
+&lt;h2 id="important-add-bind-points-to-bashrc-before-executing-this-script"&gt;Important: add bind points to .bashrc before executing this script&lt;/h2&gt;
+&lt;p&gt;This script expects that you have adjusted the Singularity Bindpoints in your .bashrc, e.g.:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-gdscript3" data-lang="gdscript3"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#cf222e"&gt;export&lt;/span&gt; SINGULARITY_BINDPATH&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;/gpfs1/,/QRISdata,/data&amp;#34;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="this-gives-you-a-list-of-all-tested-images-available-in-neurodesk"&gt;This gives you a list of all tested images available in neurodesk:&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Data Storage</title><link>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/storage/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurodesktop/storage/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#storage-overview"&gt;Storage overview&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#transferring-files"&gt;Transferring files&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#drag-and-drop"&gt;Drag and Drop&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#local-storage"&gt;Local storage&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#mounting-external-storage-on-your-host-computer"&gt;Mounting external storage on your host-computer&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#cloud-storage"&gt;Cloud storage&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#nextcloud-and-owncloud-desktop-clients"&gt;Nextcloud and Owncloud desktop clients&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#mounting-webdav-storage-using-davfs2"&gt;Mounting webdav storage using davfs2&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#rclone"&gt;Rclone&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#globus"&gt;Globus&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#mount-volume-using-sshfs"&gt;Mount volume using SSHFS&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="storage-overview"&gt;Storage overview&lt;/h2&gt;
+&lt;p&gt;How your data is stored in Neurodesk depends on where you are running it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Local (Neurodesk App on your own machine):&lt;/strong&gt; Storage is directly linked to your host computer through the &lt;code&gt;/neurodesktop-storage&lt;/code&gt; directory. Your data persists for as long as you keep it — nothing is automatically deleted. The amount of available space depends on your local disk setup.&lt;/p&gt;</description></item><item><title>Metrics</title><link>https://neurodesk.github.io/pr-769/overview/metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/metrics/</guid><description>&lt;h2 id="docker-metrics"&gt;Docker metrics&lt;/h2&gt;
+&lt;p&gt;Total Neurodesktop container pulls: &lt;img src="https://img.shields.io/docker/pulls/vnmd/neurodesktop" alt="Docker Pulls"/&gt;
+&lt;/p&gt;
+&lt;h2 id="github-metrics"&gt;Github metrics&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Repository&lt;/th&gt;
+ &lt;th&gt;Stars&lt;/th&gt;
+ &lt;th&gt;Open issues&lt;/th&gt;
+ &lt;th&gt;Last Commit&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurodesktop" target="_blank" rel="noopener"&gt;neurodesktop&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurodesktop" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurodesktop" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurodesktop" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurocommand" target="_blank" rel="noopener"&gt;neurocommand&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurocommand" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurocommand" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurocommand" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurocontainers" target="_blank" rel="noopener"&gt;neurocontainers&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurocontainers" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurocontainers" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurocontainers" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/transparent-singularity" target="_blank" rel="noopener"&gt;transparent-singularity&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/transparent-singularity" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/transparent-singularity" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/transparent-singularity" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurodeskedu" target="_blank" rel="noopener"&gt;neurodeskEDU&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurodeskedu" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurodeskedu" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurodeskedu" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurodesk.github.io" target="_blank" rel="noopener"&gt;neurodesk.github.io&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurodesk.github.io" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurodesk.github.io" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurodesk.github.io" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;a href="https://github.com/neurodesk/neurodesk-app" target="_blank" rel="noopener"&gt;neurodesk-app&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/stars/neurodesk/neurodesk-app" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/issues-raw/neurodesk/neurodesk-app" alt=""/&gt;
+&lt;/td&gt;
+ &lt;td&gt;&lt;img src="https://img.shields.io/github/last-commit/neurodesk/neurodesk-app" alt=""/&gt;
+&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="neurodesk-app-download-metrics"&gt;Neurodesk App download metrics&lt;/h2&gt;
+&lt;img src="https://neurodesk.github.io/pr-769/static/docs/overview/neurodeskapp_metrics.png" width="95%"&gt;
+&lt;h2 id="user-metrics"&gt;User metrics&lt;/h2&gt;
+&lt;iframe src="https://lookerstudio.google.com/embed/reporting/1b5d3da0-7a67-4440-bc3c-95bd6fd94f18/page/2VKTD" frameborder="0" style="border:0"&gt;&lt;/iframe&gt;
+&lt;h2 id="uptime-metrics"&gt;Uptime metrics&lt;/h2&gt;
+&lt;div class="alert alert-info" role="alert"&gt;&lt;div class="h4 alert-heading" role="heading"&gt;For service uptimes, use this link&lt;/div&gt;
+&lt;p&gt;&lt;a href="https://stats.uptimerobot.com/NBE38IZWZM" target="_blank" rel="noopener"&gt;https://stats.uptimerobot.com/NBE38IZWZM&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description></item><item><title>Release History</title><link>https://neurodesk.github.io/pr-769/overview/release-history/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/release-history/</guid><description>&lt;dl&gt;
+&lt;dt&gt;Latest Version&lt;/dt&gt;
+&lt;dd&gt;2026-04-28&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;Please consult &lt;a href="https://github.com/neurodesk/neurodesk.github.io/blob/main/.github/content-templates/release-history-template.md" target="_blank" rel="noopener"&gt;this page&lt;/a&gt; for the template for new releases.&lt;/p&gt;
+&lt;h2 id="2026-04-28"&gt;2026-04-28&lt;/h2&gt;
+&lt;h3 id="new-features"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;added slurm&lt;/li&gt;
+&lt;li&gt;added opencode, codex, claude agent apps&lt;/li&gt;
+&lt;li&gt;vscode server&lt;/li&gt;
+&lt;li&gt;added webapps&lt;/li&gt;
+&lt;li&gt;added donation banner&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;VNC and RDP desktops are now secured by random passwords&lt;/li&gt;
+&lt;li&gt;added pytest testing under /opt/tests&lt;/li&gt;
+&lt;li&gt;startup time optimization&lt;/li&gt;
+&lt;li&gt;size optimiziation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;fixed NBI default model and instructions for notebooks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-12-20"&gt;2025-12-20&lt;/h2&gt;
+&lt;h3 id="new-features-1"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;added pydra&lt;/li&gt;
+&lt;li&gt;add jupyter-sshd-proxy to allow ssh and vscode connections&lt;/li&gt;
+&lt;li&gt;add nbdev&lt;/li&gt;
+&lt;li&gt;add nipoppy&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-1"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;update examples&lt;/li&gt;
+&lt;li&gt;update ipyniivue&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-1"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;pin ipywidgets version to 7.8.5 in Dockerfile to get niivue to work in rise slideshow&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-06-10"&gt;2025-06-10&lt;/h2&gt;
+&lt;h3 id="new-features-2"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;upgrade to jupyterhub 5.3.0&lt;/li&gt;
+&lt;li&gt;added nbgitpuller, tcsh&lt;/li&gt;
+&lt;li&gt;added neurodesk copilot: &lt;a href="https://neurodesk.org/developers/neurodesk-copilot/" target="_blank" rel="noopener"&gt;https://neurodesk.org/developers/neurodesk-copilot/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;added qsirecon&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-2"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;updated niivue (with breaking interface change!)&lt;/li&gt;
+&lt;li&gt;updated jupyter-lmod (with breaking interface change!)&lt;/li&gt;
+&lt;li&gt;moved cvmfs cache to home directory&lt;/li&gt;
+&lt;li&gt;updated background to new Neurodesk logo&lt;/li&gt;
+&lt;li&gt;updated ants to 2.6.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-2"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;split cvmfs in 3 different regions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-04-08"&gt;2025-04-08&lt;/h2&gt;
+&lt;h3 id="new-features-3"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added &lt;a href="https://github.com/UNFmontreal/Dcm2Bids" target="_blank" rel="noopener"&gt;dcm2bids&lt;/a&gt; support&lt;/li&gt;
+&lt;li&gt;Integrated &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; v8.0.2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-3"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Replaced &lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt; 4.6.0 with 4.6.1 to fix GUI bug&lt;/li&gt;
+&lt;li&gt;Updated &lt;a href="https://qsiprep.readthedocs.io/" target="_blank" rel="noopener"&gt;qsiprep&lt;/a&gt; to 1.0.1&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-3"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved internet test by using DNS lookup instead of ping&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-03-14"&gt;2025-03-14&lt;/h2&gt;
+&lt;h3 id="bug-fixes-4"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Startup process was setting variables in different places&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-03-12"&gt;2025-03-12&lt;/h2&gt;
+&lt;h3 id="new-features-4"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added neurodesk copilot dependencies&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-5"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Apptainer didn&amp;rsquo;t mount binfmt, which was resulting in simg files not working in offline mode on apple silicon&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-03-07"&gt;2025-03-07&lt;/h2&gt;
+&lt;h3 id="bug-fixes-6"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CVMFS_DISABLED=false also disabled it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-03-06"&gt;2025-03-06&lt;/h2&gt;
+&lt;h3 id="improvements-4"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add overlay directory on startup&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-7"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Only link from cvmfs if cvmfs is not disabled&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-03-05"&gt;2025-03-05&lt;/h2&gt;
+&lt;h3 id="new-features-5"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added support for downloading containers offline, can be activated by setting CVMFS_DISABLE=true&lt;/li&gt;
+&lt;li&gt;Add &lt;a href="https://surfer.nmr.mgh.harvard.edu/docs/synthstrip/" target="_blank" rel="noopener"&gt;synthstrip&lt;/a&gt; 7.4.1&lt;/li&gt;
+&lt;li&gt;Add &lt;a href="https://pypi.org/project/pydeface/" target="_blank" rel="noopener"&gt;pydeface&lt;/a&gt; 2.0.2&lt;/li&gt;
+&lt;li&gt;Add [&lt;a href="https://fmriprep.org/en/stable/" target="_blank" rel="noopener"&gt;fmriprep&lt;/a&gt;.org/en/stable/) 24.1.1 20250214&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-5"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;update [&lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt;](https://&lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt;.readthedocs.io/en/latest/) to 4.5.0&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://aslprep.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;aslprep&lt;/a&gt; to 0.7.5&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; to v7.3.1&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; to v7.3.2&lt;/li&gt;
+&lt;li&gt;changed from apptainer -w flag to overlay directory because it works with SIMG files&lt;/li&gt;
+&lt;li&gt;disable automatic GPU flag &amp;ndash;nv because it is causing problems on newer host OSs like Ubuntu 24.04&lt;/li&gt;
+&lt;li&gt;automate zenodo doi creation and update to applist.json&lt;/li&gt;
+&lt;li&gt;tweaks in chown of files in homedirectory (#268 #269)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-02-04"&gt;2025-02-04&lt;/h2&gt;
+&lt;h3 id="new-features-6"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add latency check for cvmfs direct vs CDN&lt;/li&gt;
+&lt;li&gt;Add &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; 6.0.7.16&lt;/li&gt;
+&lt;li&gt;Add &lt;a href="https://wfwiggins.github.io/dicomtools/" target="_blank" rel="noopener"&gt;dicomtools&lt;/a&gt; container&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-6"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;update &lt;a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank" rel="noopener"&gt;freesurfer&lt;/a&gt; 8.0.0 and nighres&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-01-29"&gt;2025-01-29&lt;/h2&gt;
+&lt;h3 id="new-features-7"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Add &lt;a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank" rel="noopener"&gt;freesurfer&lt;/a&gt; 8.0.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-8"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;In JVM - parameters only worked for arm64, not x86&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2025-01-24"&gt;2025-01-24&lt;/h2&gt;
+&lt;h3 id="new-features-8"&gt;New Features&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;add &lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; 2023b&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; 2022b&lt;/li&gt;
+&lt;li&gt;new Quay.io jupyter baseimage&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improvements-7"&gt;Improvements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;update version in neurodesk.yml&lt;/li&gt;
+&lt;li&gt;Change TinyRange share path to /data instead of /share&lt;/li&gt;
+&lt;li&gt;updated &lt;a href="https://github.com/Puckett-Lab/deepRetinotopy" target="_blank" rel="noopener"&gt;deepRetinotopy&lt;/a&gt; version by&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; 2024b&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="bug-fixes-9"&gt;Bug Fixes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Added workaround for JVM bug on Apple M4&lt;/li&gt;
+&lt;li&gt;added docker fix for MacOS to desktop&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-12-06"&gt;2024-12-06&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;updated &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt;: v7.2.2&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://heudiconv.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;heudiconv&lt;/a&gt; 1.3.1&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://mriqc.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;mriqc&lt;/a&gt; 24.0.2 20241108&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://github.com/samsrf/samsrf" target="_blank" rel="noopener"&gt;samsrfx&lt;/a&gt; v10.003&lt;/li&gt;
+&lt;li&gt;add palmettobug 0.0.1 20241119&lt;/li&gt;
+&lt;li&gt;add neurodock/pydesigner&lt;/li&gt;
+&lt;li&gt;Update &lt;a href="https://github.com/rordenlab/dcm2niix" target="_blank" rel="noopener"&gt;dcm2niix&lt;/a&gt; version to 20241125&lt;/li&gt;
+&lt;li&gt;changed CVMFS servers&lt;/li&gt;
+&lt;li&gt;added -w workaround for docker on apple silicon into dockerfile&lt;/li&gt;
+&lt;li&gt;add static strace to /opt for container debugging&lt;/li&gt;
+&lt;li&gt;enabled VNC again and fix RDP auto resizing&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-10-22"&gt;2024-10-22&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;use cloudfront distribution only&lt;/li&gt;
+&lt;li&gt;workaround for kernel bug on arm64&lt;/li&gt;
+&lt;li&gt;add ipywidgets ipyvolume jupyterlab_widgets&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; 6.0.7.14&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; v7.2.1&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-10-16"&gt;2024-10-16&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;add jupyter-resource-usage plugin&lt;/li&gt;
+&lt;li&gt;disable VNC&lt;/li&gt;
+&lt;li&gt;remove updating of example directory on startup&lt;/li&gt;
+&lt;li&gt;update jupyter-server-proxy&lt;/li&gt;
+&lt;li&gt;add more CVMFS servers&lt;/li&gt;
+&lt;li&gt;Added relion 4.0.1.sm61 20240528&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://aslprep.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;aslprep&lt;/a&gt; to 0.7.0&lt;/li&gt;
+&lt;li&gt;update deepretinotpy to 1.0.5&lt;/li&gt;
+&lt;li&gt;add quickshear&lt;/li&gt;
+&lt;li&gt;add nighres 1.5.1&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt; 4.3.3 and 4.4.0&lt;/li&gt;
+&lt;li&gt;Added bart 0.9.00&lt;/li&gt;
+&lt;li&gt;updated &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; to 7.1.0&lt;/li&gt;
+&lt;li&gt;Added mrtrix3src (latest version)&lt;/li&gt;
+&lt;li&gt;update VesselBoost to ver 1.0.0 by @KMarshallX in #301&lt;/li&gt;
+&lt;li&gt;add qmrlab&lt;/li&gt;
+&lt;li&gt;added niimath&lt;/li&gt;
+&lt;li&gt;updated &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; to 6.0.7.8&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://aslprep.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;aslprep&lt;/a&gt; to 0.7.2&lt;/li&gt;
+&lt;li&gt;update ants to 2.5.3&lt;/li&gt;
+&lt;li&gt;updated spinalcordtoolbox to 6.4&lt;/li&gt;
+&lt;li&gt;Update afni to 24.2.07&lt;/li&gt;
+&lt;li&gt;add &lt;a href="https://github.com/rordenlab/dcm2niix" target="_blank" rel="noopener"&gt;dcm2niix&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;add micapipe 0.2.3&lt;/li&gt;
+&lt;li&gt;added brainnetviewer&lt;/li&gt;
+&lt;li&gt;Added brainlifecli&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://fmriprep.org/en/stable/" target="_blank" rel="noopener"&gt;fmriprep&lt;/a&gt; to 24.1.0&lt;/li&gt;
+&lt;li&gt;Update dsistudio 2024.06.12&lt;/li&gt;
+&lt;li&gt;add vmtk 1.5.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-05-25"&gt;2024-05-25&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;add new CVMFS CDN servers&lt;/li&gt;
+&lt;li&gt;add jupyter_scheduler and ipycanvas&lt;/li&gt;
+&lt;li&gt;update guacamole version to 1.5.5 and tomcat to 9.0.87&lt;/li&gt;
+&lt;li&gt;add rise extension for presentations&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/neurodesk/neurocommand/releases/tag/2024-05-25" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/releases/tag/2024-05-25&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;fixed brkraw by @stebo85 in #268&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt;: v6.4.1 by @astewartau in #270&lt;/li&gt;
+&lt;li&gt;update mrtrix3 by @stebo85 in #271&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt;: v6.4.2 by @astewartau in #272&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt;: v6.4.3 by @astewartau in #274&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt; to 4.3.2 by @stebo85 in #275&lt;/li&gt;
+&lt;li&gt;update &lt;a href="https://fmriprep.org/en/stable/" target="_blank" rel="noopener"&gt;fmriprep&lt;/a&gt; by @stebo85 in #277&lt;/li&gt;
+&lt;li&gt;add julia 1.9.4 by @stebo85 in #280&lt;/li&gt;
+&lt;li&gt;update dsi_studio by @stebo85 in #283&lt;/li&gt;
+&lt;li&gt;add glmsingle by @stebo85 in #284&lt;/li&gt;
+&lt;li&gt;ants 2.5.1 20240429 by @stebo85 in #285&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt;: v6.4.4 by @astewartau in #287&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-03-27"&gt;2024-03-27&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Switched from singularity to apptainer&lt;/li&gt;
+&lt;li&gt;added (brkraw) and fixed multiple tools (mrtrix3, julia)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2024-01-12"&gt;2024-01-12&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fixed &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; GUI error, when starting &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; in VNC mode (the USER was not exported)&lt;/li&gt;
+&lt;li&gt;removed c.ServerApp.root_dir setting because it was causing an error when clicking on the Home button. Now it&amp;rsquo;s not possible to navigate outside of the homedirectory anymore in the side panel.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2023-11-28"&gt;2023-11-28&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fixed a bug where the /proc/cpuinfo file under ARM did not contain a MHz entry, which stopped &lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; from starting up&lt;/li&gt;
+&lt;li&gt;fixed a bug where the SINGULARITY_BINDPATH was not send in a jupyter notebook file&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2023-10-29"&gt;2023-10-29&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;bugfix: conda and mamba environments are now initialized correctly when neurodesktop starts up (not just in jupyter)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2023-09-20"&gt;2023-09-20&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;the neurodesktop image is now multi-arch and supports x86 and ARM64&lt;/li&gt;
+&lt;li&gt;fixed recursive link creation in /data&lt;/li&gt;
+&lt;li&gt;switched to new cvmfs server geolocation DNS steering policy system: cvmfs[1,2,3].neurodesk.org resolve to 3 servers per region which are compared for speed by the client on startup&lt;/li&gt;
+&lt;li&gt;fixed recursive execution of bash shell inside a singularity container&lt;/li&gt;
+&lt;li&gt;fixed empty username&lt;/li&gt;
+&lt;li&gt;switched release tag naming scheme to YYYY-MM-DD instead of YYYYMMDD for better readability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20230628"&gt;20230628&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;directories can now be deleted in jupyter interface even if they contain files&lt;/li&gt;
+&lt;li&gt;moved startup configurations out of .bashrc&lt;/li&gt;
+&lt;li&gt;removed redundant chown of homedirectory (e.g. affecting windows startup time)&lt;/li&gt;
+&lt;li&gt;added git extension to juputerlab&lt;/li&gt;
+&lt;li&gt;more robust handling of CVMFS edge cases&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20230531"&gt;20230531&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;included neurodesktop version in hostname&lt;/li&gt;
+&lt;li&gt;removed apt lists&lt;/li&gt;
+&lt;li&gt;triggered automount externally&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20230525"&gt;20230525&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;used jupyter based image&lt;/li&gt;
+&lt;li&gt;fixed environment variables for nipype&lt;/li&gt;
+&lt;li&gt;fixed RDP upload permission errors&lt;/li&gt;
+&lt;li&gt;added symlink on home if /data is mounted&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20221216"&gt;20221216&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added VNC connection back into docker container because RDP currently causes issues for european keyboards&lt;/li&gt;
+&lt;li&gt;added &lt;a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank" rel="noopener"&gt;freesurfer&lt;/a&gt; into AFNI container to get @SUMA_Make_Spec_FS to work (issue: &lt;a href="https://github.com/orgs/neurodesk/discussions/210#discussioncomment-4337927" target="_blank" rel="noopener"&gt;https://github.com/orgs/neurodesk/discussions/210#discussioncomment-4337927&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;added deepretinotopy tool in version 1.0.0 20221201 (contributed by Xincheng &amp;amp; Fernanda)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20221129"&gt;20221129&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;updated &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; to 1.1.13 (contributed by Ashley)&lt;/li&gt;
+&lt;li&gt;added nipype 1.8.3 (contributed by Steffen)&lt;/li&gt;
+&lt;li&gt;added mneextended 1.1.0 (contributed by David)&lt;/li&gt;
+&lt;li&gt;added new tool category &amp;ldquo;workflows&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;added new CVMFS mirror server in Phoenix&lt;/li&gt;
+&lt;li&gt;added mimetypes so that nii/minc files now open in the respective applications&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; licenses can now be saved from the activation GUI&lt;/li&gt;
+&lt;li&gt;update rstudio to 2022.07.2 (and R version to 4.1.2 with new additional packages, like brms)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220813"&gt;20220813&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;updated &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; to 1.1.12 (contributed by Ashley)&lt;/li&gt;
+&lt;li&gt;updated 3D Slicer to 5.0.3 and included MONAI Label (contributed by Xincheng)&lt;/li&gt;
+&lt;li&gt;added &lt;a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noopener"&gt;Matlab&lt;/a&gt; 2022a (contributed by Oren)&lt;/li&gt;
+&lt;li&gt;updated AFNI to 22.1.14 (contributed by Steffen)&lt;/li&gt;
+&lt;li&gt;updated Spinal Cord Toolbox to 5.7 (contributed by Steffen)&lt;/li&gt;
+&lt;li&gt;updated Oshyx to 0.4 (contributed by Jeryn)&lt;/li&gt;
+&lt;li&gt;updated &lt;a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank" rel="noopener"&gt;freesurfer&lt;/a&gt; to 7.3.2 (contributed by Steffen)&lt;/li&gt;
+&lt;li&gt;added CVMFS mirror server in Perth and cleaned up server list to account for DNS geo location steering (contributed by Steffen)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220701"&gt;20220701&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added laynii 2.2.1 - layer fMRI toolbox (contributed by Renzo Huber)&lt;/li&gt;
+&lt;li&gt;added fieldtrip 20220617 - eeg processing (contributed by David White)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220329"&gt;20220329&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added &lt;a href="https://bidscoin.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;BIDScoin&lt;/a&gt; 3.7.0 (converting data to bids) contributed by Oren&lt;/li&gt;
+&lt;li&gt;added sigviewer 0.6.4 (viewing electrophysiological data) contributed by Tom&lt;/li&gt;
+&lt;li&gt;added niftyreg 1.4.0 (image registration tool) contributed by Steffen&lt;/li&gt;
+&lt;li&gt;added mne 1.0.0 (EEG processing pipeline) contributed by David&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220302"&gt;20220302&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;update of ROMEO (phase unwrapping) to latest version 3.2.8&lt;/li&gt;
+&lt;li&gt;update of &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; (automated end-to-end QSM processing) to latest version 1.1.10&lt;/li&gt;
+&lt;li&gt;added mritools 3.3.0 (includes clearswi 1.0.1, mcpc3ds 0.1.0, romeo 3.2.8 as compiled binaries)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220222"&gt;20220222&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;update for PhysIO toolbox (physiological noise correction for fMRI) to r2021a including the latest SPM r8224&lt;/li&gt;
+&lt;li&gt;update of lcmodel to include basis sets for 1.5-9.4T&lt;/li&gt;
+&lt;li&gt;added a memory display plugin to illustrate how much memory is available to the container and how much is consumed&lt;/li&gt;
+&lt;li&gt;added a version checker to help with identifying if a new version is available&lt;/li&gt;
+&lt;li&gt;added file upload via guacamole (+ update of guacamole to 1.4) - users can now drag and drop their files onto guacamole and they get copied to the desktop&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220128"&gt;20220128&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;update of Spinalcordtoolbox to 5.5&lt;/li&gt;
+&lt;li&gt;update of CAT12 to r1933&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220121"&gt;20220121&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;MNE Python 0.23.4 container including VScode and extensions&lt;/li&gt;
+&lt;li&gt;VScode container including Python/Julia Extensions and singularity to test &amp;ldquo;Inception Mode&amp;rdquo; (Running singularity containers within singularity containers)&lt;/li&gt;
+&lt;li&gt;update of &lt;a href="https://fsl.fmrib.ox.ac.uk/fsl/docs/" target="_blank" rel="noopener"&gt;fsl&lt;/a&gt; to 6.0.5.1&lt;/li&gt;
+&lt;li&gt;added CAT12 (a software that allows estimation of tissue volumes (and additional surface parameters such as cortical thickness, gyrification or fractal dimension) for different volume and surface-based atlas maps)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20220111"&gt;20220111&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;a deep learning based vessel segmentation algorithm &amp;ldquo;vesselapp&amp;rdquo; was added in version 0.3.1&lt;/li&gt;
+&lt;li&gt;palm - Permutation Analysis of Linear Models - was added in version alpha119&lt;/li&gt;
+&lt;li&gt;niistat running in octave was added with version 1.0.20191216&lt;/li&gt;
+&lt;li&gt;MRIcroGL was updated to a version with included python support, so the scripting is now working&lt;/li&gt;
+&lt;li&gt;rabies - Rodent Automated Bold Improvement of EPI Sequences was added with version 0.3.5&lt;/li&gt;
+&lt;li&gt;oshyx was updated to 0.3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20211220"&gt;20211220&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;neurodesktop can now be accessed via native RDP client as well (e.g. for multi-monitor support): &lt;a href="https://neurodesk.org/docs/getting-started/neurodesktop/windows/#using-an-rdp-client" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurodesktop/windows/#using-an-rdp-client&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;there is a new Help button in the menu :)&lt;/li&gt;
+&lt;li&gt;updates of ants 2.3.4 (now includes Scripts as well, including antsCookTemplatePriors.sh) + newly added version 2.3.5&lt;/li&gt;
+&lt;li&gt;new version of &lt;a href="https://qsmxt.github.io/QSMxT/" target="_blank" rel="noopener"&gt;QSMxT&lt;/a&gt; 1.1.9 20211219&lt;/li&gt;
+&lt;li&gt;new version of Spinal Cord Toolbox 5.4&lt;/li&gt;
+&lt;li&gt;new tools: MRIcroGL and surfice - fantastic viewers for neuroimaging data&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20211207"&gt;20211207&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Physio toolbox compiled and added to SPM + update of SPM&lt;/li&gt;
+&lt;li&gt;added brainstorm&lt;/li&gt;
+&lt;li&gt;new neurodesktop container management scripts for Linux, Mac and Windows: &lt;a href="https://github.com/neurodesk/neurodesktop" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesktop&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;added fieldtrip&lt;/li&gt;
+&lt;li&gt;Datalad is now in the main image, so datalad run should work&lt;/li&gt;
+&lt;li&gt;added Oshy-X segmentation tool&lt;/li&gt;
+&lt;li&gt;updated &lt;a href="https://surfer.nmr.mgh.harvard.edu/" target="_blank" rel="noopener"&gt;freesurfer&lt;/a&gt; 7.2.0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20211028"&gt;20211028&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added EEGLAB&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20211018"&gt;20211018&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added Rstudio, R and multiple R packages (plotly, car, tidyverse, &amp;hellip;)&lt;/li&gt;
+&lt;li&gt;added ClearSWI and ROMEO for MRI phase processing&lt;/li&gt;
+&lt;li&gt;added more categories in applications menu (Body, Electrophysiology, Hippocampus, Phase Processing, Rodent Imaging, Shape Analysis, Spine, Statistics)&lt;/li&gt;
+&lt;li&gt;bugfix: improved startup time of the desktop container (miniconda in homedirectory was causing chmod slowdown)&lt;/li&gt;
+&lt;li&gt;bugfix: ssh, vnc and rdp servers are now restarted in case the container was stopped and started again (e.g. on Standby)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20210929"&gt;20210929&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;fixed naming of aidmri to aidamri and added new category &amp;ldquo;Rodent Imaging&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;updated all tool icons and updated neurodesk icon including background image&lt;/li&gt;
+&lt;li&gt;VScode now stores settings in persistent storage /neurodesktop-storage and with this keeps extensions and settings across different neurodesktop versions&lt;/li&gt;
+&lt;li&gt;docker layers are now cached, so updating the desktop to the next version is very fast and consumes less disk space locally&lt;/li&gt;
+&lt;li&gt;default theme of terminal changed from Solarized to Tango as the old theme was hiding information in tools like htop (same font colour on same background&amp;hellip;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20210923"&gt;20210923&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;removed faulty &lt;a href="https://mriqc.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;mriqc&lt;/a&gt; 0.15.2 container&lt;/li&gt;
+&lt;li&gt;neurodesk.github.io is now starting page in firefox browser&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20210918"&gt;20210918&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;added &lt;a href="https://mriqc.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;mriqc&lt;/a&gt; 0.16.1 and mrtrix 3.0.3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20210917"&gt;20210917&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;included more tools for connecting to cloud storage services (rclone, owncloud, nextcloud, davfs2, globus). For more info: &lt;a href="https://neurodesk.github.io/pr-769/docs/getting-started/neurodesktop/storage"&gt;Storage&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;styling of desktop interface, including background wallpaper and colour scheme in terminal window&lt;/li&gt;
+&lt;li&gt;new categories in menu system (visualization) and added more categories to tools&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="20210916"&gt;20210916&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;This is the first version of the newly renamed and rebuild neurodesktop (previously vnm and neuromachine)&lt;/li&gt;
+&lt;li&gt;containers are mounted by default from CVMFS, but this can be deactivated by adding &lt;code&gt;-e CVMFS_DISABLE=true&lt;/code&gt; to the docker call&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Contribute</title><link>https://neurodesk.github.io/pr-769/overview/contribute/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/contribute/</guid><description>&lt;h2 id="get-involved"&gt;Get Involved&lt;/h2&gt;
+&lt;p&gt;Neurodesk is a community-driven project. We welcome contributions from people with diverse skill sets and backgrounds. Here are some of the ways you can get involved:&lt;/p&gt;
+&lt;h3 id="contribute-code"&gt;Contribute Code&lt;/h3&gt;
+&lt;p&gt;Help us build better neuroimaging infrastructure by writing code, improving our containers, or developing new features.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://neurodesk.github.io/pr-769/developers/new_tools/"&gt;Add or update tools&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/neurodesk/neurocontainers/issues" target="_blank" rel="noopener"&gt;Help solve issues&lt;/a&gt; - visit our Github page and pick something out&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="improve-documentation"&gt;Improve Documentation&lt;/h3&gt;
+&lt;p&gt;Good documentation makes tools accessible. Help improve our docs or developer guides.&lt;/p&gt;</description></item><item><title>Donate</title><link>https://neurodesk.github.io/pr-769/overview/donate/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/donate/</guid><description>&lt;p&gt;Neurodesk relies on your support to cover our infrastructure costs. Support Neurodesk by choosing the donation option that matches your location:&lt;/p&gt;
+&lt;h2 id="for-users-outside-the-united-states"&gt;For users outside the United States&lt;/h2&gt;
+&lt;div style="max-width: 760px; margin: 1rem 0 2rem; padding: 1.25rem 1.5rem; border: 1px solid #d8e3ea; border-radius: 12px; background: linear-gradient(135deg, #f7fbff 0%, #eef6ff 100%);"&gt;
+ &lt;p style="margin: 0 0 0.9rem 0;"&gt;&lt;strong&gt;Donate securely through UQ Giving.&lt;/strong&gt; This opens in a new tab.&lt;/p&gt;
+ &lt;a href="https://donations.uq.edu.au/EAINNEUR" target="_blank" rel="noopener noreferrer" style="display: inline-block; background-color: #005b96; color: #ffffff; padding: 0.7rem 1.15rem; border-radius: 999px; font-weight: 600; text-decoration: none;"&gt;Donate&lt;/a&gt;
+&lt;/div&gt;
+&lt;h2 id="for-users-in-the-united-states"&gt;For users in the United States&lt;/h2&gt;
+&lt;p&gt;This option is tax-deductible in the United States:&lt;/p&gt;</description></item><item><title>Nectar Virtual Desktop Service</title><link>https://neurodesk.github.io/pr-769/getting-started/installations/nectar/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/installations/nectar/</guid><description>&lt;p&gt;&lt;div class="alert alert-info" role="alert"&gt;&lt;div class="h4 alert-heading" role="heading"&gt;Note&lt;/div&gt;
+
+
+Link to Nectar Virtual Desktop Service: **https://desktop.rc.nectar.org.au**
+
+
+&lt;/div&gt;
+
+&lt;div class="alert alert-warning" role="alert"&gt;
+
+
+This option is only available to Australian researchers. See [here](https://desktop.rc.nectar.org.au/about/) for more information
+
+&lt;/div&gt;
+&lt;/p&gt;
+&lt;p&gt;There are a few differences between the open-source version of Neurodesk and what&amp;rsquo;s hosted on Nectar VDI:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;There is no &lt;code&gt;/neurodesktop-storage&lt;/code&gt; folder (the folder on the Desktop does not lead anywhere).&lt;/li&gt;
+&lt;li&gt;Files uploaded via drag and drop do not get stored on the desktop but in &lt;code&gt;/home/vdiuser/thinclient_drives/GUACFS&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="instructions-for-use"&gt;Instructions for use&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Go to &lt;a href="https://desktop.rc.nectar.org.au/" target="_blank" rel="noopener"&gt;https://desktop.rc.nectar.org.au/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Project Roadmap</title><link>https://neurodesk.github.io/pr-769/developers/architecture/roadmap/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/developers/architecture/roadmap/</guid><description>&lt;p&gt;Detailed task tracking lives on the &lt;a href="https://github.com/orgs/neurodesk/projects/9/views/4" target="_blank" rel="noopener"&gt;Neurodesk Project Board&lt;/a&gt;.
+This page highlights the larger themes guiding development.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="expanding-platform-capabilities"&gt;Expanding platform capabilities&lt;/h2&gt;
+&lt;h3 id="ai-agent-integration"&gt;AI agent integration&lt;/h3&gt;
+&lt;p&gt;We have started integrating agentic workflows into Neurodesk through the
+&lt;a href="https://neurodesk.org/getting-started/agents/" target="_blank" rel="noopener"&gt;Neurodesk agents guide&lt;/a&gt;. We are now seeking
+funding to expand this work.&lt;/p&gt;
+&lt;p&gt;Our goal is to give researchers powerful AI-assisted workflows for analysing large datasets while
+keeping them in control and supporting fully reproducible analyses.&lt;/p&gt;
+&lt;h3 id="container-and-application-improvements"&gt;Container and application improvements&lt;/h3&gt;
+&lt;p&gt;To support Apple Silicon well, Neurodesk needs arm64 container builds that run natively. We are
+reengineering the build system so it can build arm64 containers alongside the existing x86_64 builds.&lt;/p&gt;</description></item><item><title>Applications</title><link>https://neurodesk.github.io/pr-769/overview/applications/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/overview/applications/</guid><description>&lt;p&gt;Below is a list of the neurocontainer applications included in the most recent Neurodesk release.&lt;/p&gt;
+&lt;p&gt;To use these applications through the Neurodesk platform, find the correct instructions for getting started by selecting your computing environment details in the widget on our &lt;a href="https://neurodesk.org#startup" target="_blank" rel="noopener"&gt;home page&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Neurodesktop comes packaged with:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;programming software (e.g., Visual Studio Code, python, git)&lt;/li&gt;
+&lt;li&gt;workflow systems (Nipype)&lt;/li&gt;
+&lt;li&gt;data synchronization utilities (Rsync, Rclone, Nextcloud, Owncloud)&lt;/li&gt;
+&lt;li&gt;system management tools (Lmod, Singularity, Htop)&lt;/li&gt;
+&lt;li&gt;additional resources (Imagemagic, Firefox, OpenSSH client)&lt;/li&gt;
+&lt;li&gt;access to Neurocontainers via the Neurodesk menu (see list below)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+If you can't find an application in Neurodesktop's menu, you may need to [update Neurodesktop](/docs/getting-started/neurodesktop)&lt;br&gt;
+If you can't find an application on the Nectar Desktop Service, visit our [discussion forum](https://github.com/orgs/neurodesk/discussions) to create a request&lt;br&gt;
+For more information on data synchronization, visit our [Storage section](/docs/getting-started/neurodesktop/storage)&lt;br&gt;
+For guides and tutorials, refer to the respective [tutorial and examples](https://neurodesk.org/edu/)&lt;br&gt;
+&lt;/div&gt;</description></item><item><title>CVMFS</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/cvmfs/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/cvmfs/</guid><description>&lt;h2 id="install-the-cernvm-file-system-cvmfs"&gt;Install the CernVM File System (CVMFS)&lt;/h2&gt;
+&lt;p&gt;To begin, install CVMFS. Follow the official instructions here: &lt;a href="https://cvmfs.readthedocs.io/en/stable/cpt-quickstart.html#getting-the-software" target="_blank" rel="noopener"&gt;https://cvmfs.readthedocs.io/en/stable/cpt-quickstart.html#getting-the-software&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;An example installation for Ubuntu in Windows Subsystem for Linux (WSL) would look like this:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt-get install lsb-release
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;wget https://ecsft.cern.ch/dist/cvmfs/cvmfs-release/cvmfs-release-latest_all.deb
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo dpkg -i cvmfs-release-latest_all.deb
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;rm -f cvmfs-release-latest_all.deb
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt-get update
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt-get install build-essential
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt-get install cvmfs&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Ubuntu 24.04 might have an issue with this, so try installing dependies manually:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt install libattr1=1:2.5.2-1build1 libuuid1=2.39.3-9ubuntu6&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="configure-cvmfs"&gt;Configure CVMFS&lt;/h2&gt;
+&lt;p&gt;Once installed create the keys and configure the servers used:&lt;/p&gt;</description></item><item><title>DataLad</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/datalad/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/datalad/</guid><description>&lt;h1 id="using-neurodesk-containers-with-datalad"&gt;Using Neurodesk Containers with DataLad&lt;/h1&gt;
+&lt;p&gt;This page explains how to use &lt;a href="https://www.datalad.org/" target="_blank" rel="noopener"&gt;DataLad&lt;/a&gt; and the &lt;a href="https://github.com/ReproNim/containers" target="_blank" rel="noopener"&gt;ReproNim containers&lt;/a&gt; with Neurodesk tools.&lt;/p&gt;
+&lt;h2 id="install-datalad-datalad-container-and-the-repronim-containers-repository"&gt;Install DataLad, datalad-container, and the ReproNim containers repository&lt;/h2&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;conda install datalad
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;pip install datalad_container
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;datalad install https://github.com/ReproNim/containers.git
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; containers&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="list-all-default-available-containers"&gt;List all default available containers&lt;/h2&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;datalad containers-list&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="download-and-run-the-latest-container-version"&gt;Download and run the latest container version&lt;/h2&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;datalad containers-run -n neurodesk-romeo&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="change-version-of-container"&gt;Change version of container&lt;/h2&gt;
+&lt;p&gt;You can change which version of a container is used in two ways:&lt;/p&gt;</description></item><item><title>Docker</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/docker/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/docker/</guid><description>&lt;p&gt;Our containers are automatically built in &lt;a href="https://github.com/neurodesk/neurocontainers/" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocontainers/&lt;/a&gt; and hosted on &lt;a href="https://hub.docker.com/u/vnmd" target="_blank" rel="noopener"&gt;dockerhub&lt;/a&gt; and on &lt;a href="https://github.com/orgs/neurodesk/packages?repo_name=neurocontainers" target="_blank" rel="noopener"&gt;github&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="pull-docker-containers"&gt;Pull Docker containers&lt;/h2&gt;
+&lt;p&gt;e.g. for a julia container
+docker&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;docker pull vnmd/julia_1.6.1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;You an also build singularity images from dockerhub&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;singularity build julia_1.6.1.simg docker://vnmd/julia_1.6.1&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Replace &lt;code&gt;julia_1.6.1&lt;/code&gt; with your selected application. You can find the available containers here: &lt;a href="https://neurodesk.org/applications/" target="_blank" rel="noopener"&gt;https://neurodesk.org/applications/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenRecon</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/openrecon/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/openrecon/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#building-an-openrecon-container"&gt;Building an OpenRecon Container&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#1-add-the-python-mrd-server-to-a-neurocontainers-recipe"&gt;1. Add the Python MRD server to a Neurocontainers recipe&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#2-test-the-tool-inside-the-container-and-then-through-the-mrd-server"&gt;2. Test the tool inside the container and then through the MRD server&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#convert-data-to-mrd-test-data"&gt;Convert data to MRD test data&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#3-submit-the-container-recipe-to-neurocontainers"&gt;3. Submit the container recipe to Neurocontainers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#4-submit-the-container-to-openrecon"&gt;4. Submit the container to OpenRecon&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#detailed-instructions-for-building-on-github-directly"&gt;Detailed instructions for building on GitHub directly&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#prerequisites"&gt;Prerequisites&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#process"&gt;Process&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#tips-tricks-and-troubleshooting-for-openrecon"&gt;Tips, tricks, and troubleshooting for OpenRecon&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#installing-and-testing-a-new-openrecon-package"&gt;Installing and testing a new OpenRecon package&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#sent-image-values-must-fit-within-a-4096-value-range"&gt;Sent image values must fit within a 4096-value range&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#choice-parameters-need-a-non-empty-default"&gt;Choice parameters need a non-empty default&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#do-not-use-prio-recon-with-openrecon"&gt;Do not use Prio Recon with OpenRecon&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#cuda-version"&gt;CUDA version&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#versioning-of-containers"&gt;Versioning of containers&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#high-performance-computing-license-side-effects"&gt;High-performance computing license side effects&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#cleaning-up-package-on-the-scanner"&gt;Cleaning up package on the scanner&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="building-an-openrecon-container"&gt;Building an OpenRecon Container&lt;/h2&gt;
+&lt;p&gt;These instructions were tested on GitHub Codespaces, and we recommend Codespaces as a starting point.&lt;/p&gt;</description></item><item><title>Search Results</title><link>https://neurodesk.github.io/pr-769/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/search/</guid><description/></item><item><title>Singularity/Apptainer</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/singularity/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/singularity/</guid><description>&lt;p&gt;Our docker containers are converted to singularity/apptainer containers and stored on Object storage.&lt;/p&gt;
+&lt;h2 id="download-singularity-containers"&gt;Download Singularity Containers&lt;/h2&gt;
+&lt;p&gt;First get an overview of which containers are available as Singularity containers:
+&lt;a href="https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurocommand/blob/main/cvmfs/log.txt&lt;/a&gt;&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl -s https://raw.githubusercontent.com/neurodesk/neurocommand/main/cvmfs/log.txt&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;assign the container name to a variable:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;container&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;itksnap_3.8.0_20201208&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Then download the containers. One way is to use CURL:&lt;/p&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-shell" data-lang="shell"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;curl -X GET https://neurocontainers.neurodesk.workers.dev/&lt;span style="color:#953800"&gt;$container&lt;/span&gt;.simg -O&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="singularity-containers-and-gpus"&gt;Singularity Containers and GPUs&lt;/h2&gt;
+&lt;p&gt;Some of our containers contain GPU-accelerated applications. Here is an example that tests the GPU accelerated program eddy in FSL:&lt;/p&gt;</description></item><item><title>Windows 11 and Windows Subsystem for Linux</title><link>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/windows11-wsl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-769/getting-started/neurocontainers/windows11-wsl/</guid><description>&lt;h2 id="1-install-wsl"&gt;1. Install WSL&lt;/h2&gt;
+&lt;p&gt;Follow the instructions to enable Windows Subsystem for Linux 2 in Windows 11: &lt;a href="https://docs.microsoft.com/en-us/windows/wsl/install" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl/install&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="2-configure-cvmfs-singularity-and-lmod-only-needs-to-be-done-once"&gt;2. Configure CVMFS, Singularity and LMOD (only needs to be done once)&lt;/h2&gt;
+&lt;h3 id="install-build-tools"&gt;Install build tools&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt update
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo apt install make gcc&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="install-singularity"&gt;Install singularity&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;3.9.3 &lt;span style="color:#953800"&gt;VERSION&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;1.17.2 &lt;span style="color:#953800"&gt;OS&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;linux &lt;span style="color:#953800"&gt;ARCH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;amd64
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;wget -q https://dl.google.com/go/go&lt;span style="color:#953800"&gt;$VERSION&lt;/span&gt;.&lt;span style="color:#953800"&gt;$OS&lt;/span&gt;-&lt;span style="color:#953800"&gt;$ARCH&lt;/span&gt;.tar.gz 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo tar -C /usr/local -xzvf go&lt;span style="color:#953800"&gt;$VERSION&lt;/span&gt;.&lt;span style="color:#953800"&gt;$OS&lt;/span&gt;-&lt;span style="color:#953800"&gt;$ARCH&lt;/span&gt;.tar.gz 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;rm go&lt;span style="color:#953800"&gt;$VERSION&lt;/span&gt;.&lt;span style="color:#953800"&gt;$OS&lt;/span&gt;-&lt;span style="color:#953800"&gt;$ARCH&lt;/span&gt;.tar.gz 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;GOPATH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;HOME&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;/go 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;PATH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/usr/local/go/bin:&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;PATH&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;:&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;GOPATH&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;/bin 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;mkdir -p &lt;span style="color:#953800"&gt;$GOPATH&lt;/span&gt;/src/github.com/sylabs 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; &lt;span style="color:#953800"&gt;$GOPATH&lt;/span&gt;/src/github.com/sylabs 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;wget -q https://github.com/sylabs/singularity/releases/download/v&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;/singularity-ce-&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;.tar.gz 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;tar -xzvf singularity-ce-&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;.tar.gz 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; singularity-ce-&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;./mconfig --prefix&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;/usr/local/singularity 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;make -C builddir 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo make -C builddir install 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;cd&lt;/span&gt; .. 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo rm -rf singularity-ce-&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;SINGULARITY_VERSION&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo rm -rf /usr/local/go &lt;span style="color:#953800"&gt;$GOPATH&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="setup-bindpaths-for-singularity-eg-in-bashrc"&gt;Setup Bindpaths for Singularity (e.g. in .bashrc)&lt;/h3&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;PATH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;/usr/local/singularity/bin:&lt;/span&gt;&lt;span style="color:#0a3069"&gt;${&lt;/span&gt;&lt;span style="color:#953800"&gt;PATH&lt;/span&gt;&lt;span style="color:#0a3069"&gt;}&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#6639ba"&gt;export&lt;/span&gt; &lt;span style="color:#953800"&gt;SINGULARITY_BINDPATH&lt;/span&gt;&lt;span style="color:#0550ae"&gt;=&lt;/span&gt;&lt;span style="color:#0a3069"&gt;&amp;#39;/cvmfs,/mnt,/home&amp;#39;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id="cvmfs"&gt;CVMFS&lt;/h3&gt;
+&lt;p&gt;Follow the instructions here: &lt;a href="https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-30T00:25:14Z",
+  "generatedAt": "2026-06-30T18:31:03Z",
   "periodDays": 30,
   "apps": [
     {
@@ -185,9 +185,9 @@
       "id": "dicompare",
       "name": "dicompare",
       "host": "dicompare.neurodesk.org",
-      "users": 100,
-      "visits": 80,
-      "pageViews": 100,
+      "users": 240,
+      "visits": 90,
+      "pageViews": 240,
       "daily": [
         {
           "date": "2026-06-08",
@@ -224,20 +224,26 @@
           "users": 10,
           "visits": 0,
           "pageViews": 10
+        },
+        {
+          "date": "2026-06-30",
+          "users": 140,
+          "visits": 10,
+          "pageViews": 140
         }
       ],
       "countries": [
+        {
+          "countryName": "US",
+          "users": 170,
+          "visits": 20,
+          "pageViews": 170
+        },
         {
           "countryName": "AU",
           "users": 40,
           "visits": 40,
           "pageViews": 40
-        },
-        {
-          "countryName": "US",
-          "users": 30,
-          "visits": 10,
-          "pageViews": 30
         },
         {
           "countryName": "FR",
@@ -261,17 +267,17 @@
       "deviceTypes": [
         {
           "deviceType": "desktop",
-          "users": 100,
-          "visits": 80,
-          "pageViews": 100
+          "users": 240,
+          "visits": 90,
+          "pageViews": 240
         }
       ],
       "browsers": [
         {
           "userAgentBrowser": "Chrome",
-          "users": 50,
-          "visits": 30,
-          "pageViews": 50
+          "users": 190,
+          "visits": 40,
+          "pageViews": 190
         },
         {
           "userAgentBrowser": "ChromeHeadless",
@@ -302,12 +308,6 @@
       "visits": 190,
       "pageViews": 340,
       "daily": [
-        {
-          "date": "2026-05-31",
-          "users": 10,
-          "visits": 10,
-          "pageViews": 10
-        },
         {
           "date": "2026-06-02",
           "users": 20,
@@ -403,14 +403,20 @@
           "users": 20,
           "visits": 20,
           "pageViews": 20
+        },
+        {
+          "date": "2026-06-30",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
         }
       ],
       "countries": [
         {
           "countryName": "AU",
-          "users": 80,
-          "visits": 50,
-          "pageViews": 80
+          "users": 70,
+          "visits": 40,
+          "pageViews": 70
         },
         {
           "countryName": "CN",
@@ -437,6 +443,12 @@
           "pageViews": 30
         },
         {
+          "countryName": "DE",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
           "countryName": "AT",
           "users": 10,
           "visits": 0,
@@ -444,12 +456,6 @@
         },
         {
           "countryName": "CH",
-          "users": 10,
-          "visits": 0,
-          "pageViews": 10
-        },
-        {
-          "countryName": "DE",
           "users": 10,
           "visits": 0,
           "pageViews": 10
@@ -502,9 +508,9 @@
         },
         {
           "userAgentBrowser": "ChromeHeadless",
-          "users": 70,
-          "visits": 40,
-          "pageViews": 70
+          "users": 60,
+          "visits": 30,
+          "pageViews": 60
         },
         {
           "userAgentBrowser": "Unknown",
@@ -514,9 +520,9 @@
         },
         {
           "userAgentBrowser": "Edge",
-          "users": 20,
-          "visits": 10,
-          "pageViews": 20
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
         },
         {
           "userAgentBrowser": "Firefox",
@@ -555,9 +561,9 @@
       "id": "qsmbly",
       "name": "QSMbly",
       "host": "qsmbly.neurodesk.org",
-      "users": 130,
-      "visits": 130,
-      "pageViews": 130,
+      "users": 150,
+      "visits": 150,
+      "pageViews": 150,
       "daily": [
         {
           "date": "2026-06-07",
@@ -624,6 +630,12 @@
           "users": 10,
           "visits": 10,
           "pageViews": 10
+        },
+        {
+          "date": "2026-06-30",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
         }
       ],
       "countries": [
@@ -641,9 +653,9 @@
         },
         {
           "countryName": "US",
-          "users": 20,
-          "visits": 20,
-          "pageViews": 20
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
         },
         {
           "countryName": "AT",
@@ -653,6 +665,12 @@
         },
         {
           "countryName": "FR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "HK",
           "users": 10,
           "visits": 10,
           "pageViews": 10
@@ -673,9 +691,9 @@
       "deviceTypes": [
         {
           "deviceType": "desktop",
-          "users": 90,
-          "visits": 90,
-          "pageViews": 90
+          "users": 110,
+          "visits": 110,
+          "pageViews": 110
         },
         {
           "deviceType": "mobile",
@@ -687,9 +705,9 @@
       "browsers": [
         {
           "userAgentBrowser": "Chrome",
-          "users": 30,
-          "visits": 30,
-          "pageViews": 30
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
         },
         {
           "userAgentBrowser": "ChromeHeadless",
@@ -717,6 +735,12 @@
         },
         {
           "userAgentBrowser": "Edge",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "userAgentBrowser": "Safari",
           "users": 10,
           "visits": 10,
           "pageViews": 10
@@ -1044,16 +1068,10 @@
       "id": "vesselboost",
       "name": "VesselBoost",
       "host": "vesselboost.neurodesk.org",
-      "users": 210,
+      "users": 200,
       "visits": 110,
-      "pageViews": 210,
+      "pageViews": 200,
       "daily": [
-        {
-          "date": "2026-05-31",
-          "users": 10,
-          "visits": 0,
-          "pageViews": 10
-        },
         {
           "date": "2026-06-01",
           "users": 20,
@@ -1130,9 +1148,9 @@
       "countries": [
         {
           "countryName": "CN",
-          "users": 90,
+          "users": 80,
           "visits": 60,
-          "pageViews": 90
+          "pageViews": 80
         },
         {
           "countryName": "AU",
@@ -1168,9 +1186,9 @@
       "deviceTypes": [
         {
           "deviceType": "desktop",
-          "users": 140,
+          "users": 130,
           "visits": 50,
-          "pageViews": 140
+          "pageViews": 130
         },
         {
           "deviceType": "mobile",
@@ -1182,9 +1200,9 @@
       "browsers": [
         {
           "userAgentBrowser": "Chrome",
-          "users": 70,
+          "users": 60,
           "visits": 20,
-          "pageViews": 70
+          "pageViews": 60
         },
         {
           "userAgentBrowser": "Unknown",

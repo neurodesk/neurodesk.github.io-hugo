@@ -1047,7 +1047,7 @@ Open VS Code and open the Remote Explorer. Then Attach to the running Neurodeskt
 &lt;h2 id="neurodesk-app-download-metrics"&gt;Neurodesk App download metrics&lt;/h2&gt;
 &lt;img src="https://neurodesk.github.io/pr-784/static/docs/overview/neurodeskapp_metrics.png" width="95%"&gt;
 &lt;h2 id="user-metrics"&gt;User metrics&lt;/h2&gt;
-&lt;p&gt;The chart shows the cumulative number of Neurodesk users over time, and the table below lists the number of new users acquired each month. The data comes from Google Analytics and is refreshed automatically with every site build.&lt;/p&gt;</description></item><item><title>Release History</title><link>https://neurodesk.github.io/pr-784/overview/release-history/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-784/overview/release-history/</guid><description>&lt;dl&gt;
+&lt;p&gt;The chart shows the cumulative number of Neurodesk users over time, the map shows where users are located, and the table below lists the number of new users acquired each month.&lt;/p&gt;</description></item><item><title>Release History</title><link>https://neurodesk.github.io/pr-784/overview/release-history/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-784/overview/release-history/</guid><description>&lt;dl&gt;
 &lt;dt&gt;Latest Version&lt;/dt&gt;
 &lt;dd&gt;2026-06-04&lt;/dd&gt;
 &lt;/dl&gt;

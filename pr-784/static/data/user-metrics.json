@@ -1,0 +1,202 @@
+{
+  "generatedAt": "2026-07-07T22:01:28Z",
+  "source": "Google Analytics 4",
+  "totalUsers": 60310,
+  "months": [
+    {
+      "month": "2023-05",
+      "newUsers": 239,
+      "cumulativeUsers": 239
+    },
+    {
+      "month": "2023-06",
+      "newUsers": 627,
+      "cumulativeUsers": 866
+    },
+    {
+      "month": "2023-07",
+      "newUsers": 503,
+      "cumulativeUsers": 1369
+    },
+    {
+      "month": "2023-08",
+      "newUsers": 547,
+      "cumulativeUsers": 1916
+    },
+    {
+      "month": "2023-09",
+      "newUsers": 622,
+      "cumulativeUsers": 2538
+    },
+    {
+      "month": "2023-10",
+      "newUsers": 1035,
+      "cumulativeUsers": 3573
+    },
+    {
+      "month": "2023-11",
+      "newUsers": 792,
+      "cumulativeUsers": 4365
+    },
+    {
+      "month": "2023-12",
+      "newUsers": 694,
+      "cumulativeUsers": 5059
+    },
+    {
+      "month": "2024-01",
+      "newUsers": 2093,
+      "cumulativeUsers": 7152
+    },
+    {
+      "month": "2024-02",
+      "newUsers": 1093,
+      "cumulativeUsers": 8245
+    },
+    {
+      "month": "2024-03",
+      "newUsers": 879,
+      "cumulativeUsers": 9124
+    },
+    {
+      "month": "2024-04",
+      "newUsers": 1032,
+      "cumulativeUsers": 10156
+    },
+    {
+      "month": "2024-05",
+      "newUsers": 1192,
+      "cumulativeUsers": 11348
+    },
+    {
+      "month": "2024-06",
+      "newUsers": 930,
+      "cumulativeUsers": 12278
+    },
+    {
+      "month": "2024-07",
+      "newUsers": 1470,
+      "cumulativeUsers": 13748
+    },
+    {
+      "month": "2024-08",
+      "newUsers": 745,
+      "cumulativeUsers": 14493
+    },
+    {
+      "month": "2024-09",
+      "newUsers": 1045,
+      "cumulativeUsers": 15538
+    },
+    {
+      "month": "2024-10",
+      "newUsers": 1092,
+      "cumulativeUsers": 16630
+    },
+    {
+      "month": "2024-11",
+      "newUsers": 1111,
+      "cumulativeUsers": 17741
+    },
+    {
+      "month": "2024-12",
+      "newUsers": 990,
+      "cumulativeUsers": 18731
+    },
+    {
+      "month": "2025-01",
+      "newUsers": 1024,
+      "cumulativeUsers": 19755
+    },
+    {
+      "month": "2025-02",
+      "newUsers": 1564,
+      "cumulativeUsers": 21319
+    },
+    {
+      "month": "2025-03",
+      "newUsers": 1235,
+      "cumulativeUsers": 22554
+    },
+    {
+      "month": "2025-04",
+      "newUsers": 1165,
+      "cumulativeUsers": 23719
+    },
+    {
+      "month": "2025-05",
+      "newUsers": 1434,
+      "cumulativeUsers": 25153
+    },
+    {
+      "month": "2025-06",
+      "newUsers": 1559,
+      "cumulativeUsers": 26712
+    },
+    {
+      "month": "2025-07",
+      "newUsers": 1273,
+      "cumulativeUsers": 27985
+    },
+    {
+      "month": "2025-08",
+      "newUsers": 1413,
+      "cumulativeUsers": 29398
+    },
+    {
+      "month": "2025-09",
+      "newUsers": 1681,
+      "cumulativeUsers": 31079
+    },
+    {
+      "month": "2025-10",
+      "newUsers": 2548,
+      "cumulativeUsers": 33627
+    },
+    {
+      "month": "2025-11",
+      "newUsers": 3729,
+      "cumulativeUsers": 37356
+    },
+    {
+      "month": "2025-12",
+      "newUsers": 2813,
+      "cumulativeUsers": 40169
+    },
+    {
+      "month": "2026-01",
+      "newUsers": 2884,
+      "cumulativeUsers": 43053
+    },
+    {
+      "month": "2026-02",
+      "newUsers": 3415,
+      "cumulativeUsers": 46468
+    },
+    {
+      "month": "2026-03",
+      "newUsers": 3665,
+      "cumulativeUsers": 50133
+    },
+    {
+      "month": "2026-04",
+      "newUsers": 2959,
+      "cumulativeUsers": 53092
+    },
+    {
+      "month": "2026-05",
+      "newUsers": 3171,
+      "cumulativeUsers": 56263
+    },
+    {
+      "month": "2026-06",
+      "newUsers": 3336,
+      "cumulativeUsers": 59599
+    },
+    {
+      "month": "2026-07",
+      "newUsers": 711,
+      "cumulativeUsers": 60310
+    }
+  ]
+}

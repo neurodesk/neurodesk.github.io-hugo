@@ -20010,6 +20010,57 @@ body {
     color: #6c757d;
     font-size: .875rem;
     line-height: 1.35; }
+  .td-content .uptime-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 58rem;
+    margin: .75rem 0 1.5rem; }
+  .td-content .uptime-metrics__summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    align-items: stretch; }
+  .td-content .uptime-metrics__metric {
+    display: inline-flex;
+    flex-direction: column;
+    min-width: 9rem;
+    padding: .75rem 1rem;
+    border: 1px solid #dee2e6;
+    border-radius: .5rem;
+    background: #f8f9fa;
+    color: #6c757d;
+    font-size: .875rem;
+    line-height: 1.35; }
+    .td-content .uptime-metrics__metric strong {
+      color: #212529;
+      font-size: 1.25rem;
+      line-height: 1.1; }
+  .td-content .uptime-metrics__table {
+    min-width: 44rem; }
+  .td-content .uptime-metrics__badge {
+    display: inline-flex;
+    align-items: center;
+    padding: .15rem .5rem;
+    border-radius: 999px;
+    background: #e9ecef;
+    color: #343a40;
+    font-size: .8125rem;
+    line-height: 1.25;
+    white-space: nowrap; }
+  .td-content .uptime-metrics__badge--success {
+    background: #d9f2dc;
+    color: #17672a; }
+  .td-content .uptime-metrics__badge--warning {
+    background: #fff0c2;
+    color: #6f5100; }
+  .td-content .uptime-metrics__badge--danger,
+  .td-content .uptime-metrics__badge--error {
+    background: #f8d7da;
+    color: #842029; }
+  .td-content .uptime-metrics__badge--muted {
+    background: #e9ecef;
+    color: #495057; }
   .td-content .user-metrics {
     --um-series: #2a78d6;
     --um-series-wash: rgba(42, 120, 214, .1);
@@ -20168,6 +20219,7 @@ body {
       background: #f0efec !important; }
   .td-content .user-metrics__table-wrapper {
     max-height: 26rem;
+    overflow-x: auto;
     overflow-y: auto;
     border: 1px solid #dee2e6;
     border-radius: .5rem; }

@@ -1,0 +1,1307 @@
+{
+  "generatedAt": "2026-07-09T18:20:41Z",
+  "periodDays": 30,
+  "apps": [
+    {
+      "id": "calmar",
+      "name": "CALMaR",
+      "host": "calmar.neurodesk.org",
+      "users": 150,
+      "visits": 40,
+      "pageViews": 150,
+      "daily": [
+        {
+          "date": "2026-06-11",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-12",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-15",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-16",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-18",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-21",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-22",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-25",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-26",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-29",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-07",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "AU",
+          "users": 40,
+          "visits": 10,
+          "pageViews": 40
+        },
+        {
+          "countryName": "CN",
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
+        },
+        {
+          "countryName": "US",
+          "users": 30,
+          "visits": 0,
+          "pageViews": 30
+        },
+        {
+          "countryName": "FR",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "countryName": "CH",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "CZ",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "TW",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 120,
+          "visits": 10,
+          "pageViews": 120
+        },
+        {
+          "deviceType": "mobile",
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 50,
+          "visits": 0,
+          "pageViews": 50
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 40,
+          "visits": 10,
+          "pageViews": 40
+        },
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 40,
+          "visits": 30,
+          "pageViews": 40
+        },
+        {
+          "userAgentBrowser": "BingBot",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "userAgentBrowser": "Safari",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "dicompare",
+      "name": "dicompare",
+      "host": "dicompare.neurodesk.org",
+      "users": 350,
+      "visits": 110,
+      "pageViews": 350,
+      "daily": [
+        {
+          "date": "2026-06-11",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-15",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-16",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-25",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-30",
+          "users": 140,
+          "visits": 10,
+          "pageViews": 140
+        },
+        {
+          "date": "2026-07-01",
+          "users": 30,
+          "visits": 0,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-07-02",
+          "users": 60,
+          "visits": 10,
+          "pageViews": 60
+        },
+        {
+          "date": "2026-07-03",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-04",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-05",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-06",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-07",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-09",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "US",
+          "users": 270,
+          "visits": 30,
+          "pageViews": 270
+        },
+        {
+          "countryName": "AU",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "countryName": "AT",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "CA",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "CN",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "FR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "GB",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "TW",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 340,
+          "visits": 100,
+          "pageViews": 340
+        },
+        {
+          "deviceType": "mobile",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 290,
+          "visits": 70,
+          "pageViews": 290
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Firefox",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "ChromeMobile",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "musclemap",
+      "name": "MuscleMap",
+      "host": "musclemap.neurodesk.org",
+      "users": 270,
+      "visits": 150,
+      "pageViews": 270,
+      "daily": [
+        {
+          "date": "2026-06-10",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-11",
+          "users": 30,
+          "visits": 10,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-16",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-18",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-19",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-20",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-21",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-23",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-24",
+          "users": 40,
+          "visits": 10,
+          "pageViews": 40
+        },
+        {
+          "date": "2026-06-25",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-30",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-02",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-04",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-07",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-08",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "CN",
+          "users": 60,
+          "visits": 40,
+          "pageViews": 60
+        },
+        {
+          "countryName": "AU",
+          "users": 50,
+          "visits": 20,
+          "pageViews": 50
+        },
+        {
+          "countryName": "US",
+          "users": 50,
+          "visits": 10,
+          "pageViews": 50
+        },
+        {
+          "countryName": "CA",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "countryName": "DE",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "countryName": "AT",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "CH",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "FR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "GB",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "IN",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "NL",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "VN",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 210,
+          "visits": 110,
+          "pageViews": 210
+        },
+        {
+          "deviceType": "mobile",
+          "users": 60,
+          "visits": 40,
+          "pageViews": 60
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 80,
+          "visits": 40,
+          "pageViews": 80
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 40,
+          "visits": 10,
+          "pageViews": 40
+        },
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "userAgentBrowser": "ChromeMobile",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Edge",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Firefox",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "MobileSafari",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Safari",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "BingBot",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "userAgentBrowser": "Opera",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "qsmbly",
+      "name": "QSMbly",
+      "host": "qsmbly.neurodesk.org",
+      "users": 220,
+      "visits": 220,
+      "pageViews": 220,
+      "daily": [
+        {
+          "date": "2026-06-11",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-12",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-17",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-18",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-19",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-23",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-25",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-26",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-29",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-30",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-01",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-03",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-04",
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
+        },
+        {
+          "date": "2026-07-06",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-07",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-09",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "CN",
+          "users": 50,
+          "visits": 50,
+          "pageViews": 50
+        },
+        {
+          "countryName": "AU",
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
+        },
+        {
+          "countryName": "US",
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
+        },
+        {
+          "countryName": "JP",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "countryName": "AT",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "FI",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "FR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "HK",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "KR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "NL",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "SK",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 170,
+          "visits": 170,
+          "pageViews": 170
+        },
+        {
+          "deviceType": "mobile",
+          "users": 50,
+          "visits": 50,
+          "pageViews": 50
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 70,
+          "visits": 70,
+          "pageViews": 70
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
+        },
+        {
+          "userAgentBrowser": "Edge",
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
+        },
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
+        },
+        {
+          "userAgentBrowser": "ChromeMobile",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Firefox",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "Safari",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "seedseg",
+      "name": "SeedSeg",
+      "host": "seedseg.neurodesk.org",
+      "users": 130,
+      "visits": 50,
+      "pageViews": 130,
+      "daily": [
+        {
+          "date": "2026-06-15",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-16",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-17",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-21",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-24",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-26",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-28",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-29",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-03",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-05",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-06",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-09",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "AU",
+          "users": 30,
+          "visits": 10,
+          "pageViews": 30
+        },
+        {
+          "countryName": "CN",
+          "users": 30,
+          "visits": 30,
+          "pageViews": 30
+        },
+        {
+          "countryName": "CA",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "DE",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "GR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "IN",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "PL",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "TR",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "US",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 90,
+          "visits": 10,
+          "pageViews": 90
+        },
+        {
+          "deviceType": "mobile",
+          "users": 40,
+          "visits": 40,
+          "pageViews": 40
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 60,
+          "visits": 40,
+          "pageViews": 60
+        },
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 40,
+          "visits": 0,
+          "pageViews": 40
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 30,
+          "visits": 10,
+          "pageViews": 30
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "sct",
+      "name": "Spinal Cord Toolbox",
+      "host": "sct.neurodesk.org",
+      "users": 80,
+      "visits": 20,
+      "pageViews": 80,
+      "daily": [
+        {
+          "date": "2026-06-11",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-17",
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-06-21",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-22",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-23",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-03",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-04",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "AU",
+          "users": 40,
+          "visits": 0,
+          "pageViews": 40
+        },
+        {
+          "countryName": "FR",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "GB",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "LT",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "countryName": "US",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 70,
+          "visits": 10,
+          "pageViews": 70
+        },
+        {
+          "deviceType": "mobile",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 60,
+          "visits": 0,
+          "pageViews": 60
+        },
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    },
+    {
+      "id": "vesselboost",
+      "name": "VesselBoost",
+      "host": "vesselboost.neurodesk.org",
+      "users": 250,
+      "visits": 140,
+      "pageViews": 250,
+      "daily": [
+        {
+          "date": "2026-06-11",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-12",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-15",
+          "users": 30,
+          "visits": 10,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-16",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "date": "2026-06-17",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-19",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-23",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-06-25",
+          "users": 20,
+          "visits": 0,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-01",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "date": "2026-07-02",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-03",
+          "users": 40,
+          "visits": 30,
+          "pageViews": 40
+        },
+        {
+          "date": "2026-07-06",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "date": "2026-07-08",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "countries": [
+        {
+          "countryName": "CN",
+          "users": 110,
+          "visits": 80,
+          "pageViews": 110
+        },
+        {
+          "countryName": "AU",
+          "users": 60,
+          "visits": 30,
+          "pageViews": 60
+        },
+        {
+          "countryName": "FR",
+          "users": 30,
+          "visits": 20,
+          "pageViews": 30
+        },
+        {
+          "countryName": "HK",
+          "users": 30,
+          "visits": 0,
+          "pageViews": 30
+        },
+        {
+          "countryName": "SG",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        },
+        {
+          "countryName": "US",
+          "users": 10,
+          "visits": 0,
+          "pageViews": 10
+        }
+      ],
+      "deviceTypes": [
+        {
+          "deviceType": "desktop",
+          "users": 160,
+          "visits": 60,
+          "pageViews": 160
+        },
+        {
+          "deviceType": "mobile",
+          "users": 90,
+          "visits": 80,
+          "pageViews": 90
+        }
+      ],
+      "browsers": [
+        {
+          "userAgentBrowser": "Unknown",
+          "users": 90,
+          "visits": 80,
+          "pageViews": 90
+        },
+        {
+          "userAgentBrowser": "ChromeHeadless",
+          "users": 70,
+          "visits": 30,
+          "pageViews": 70
+        },
+        {
+          "userAgentBrowser": "Chrome",
+          "users": 60,
+          "visits": 10,
+          "pageViews": 60
+        },
+        {
+          "userAgentBrowser": "Edge",
+          "users": 20,
+          "visits": 10,
+          "pageViews": 20
+        },
+        {
+          "userAgentBrowser": "MobileSafari",
+          "users": 10,
+          "visits": 10,
+          "pageViews": 10
+        }
+      ],
+      "groupLimitReached": false
+    }
+  ]
+}

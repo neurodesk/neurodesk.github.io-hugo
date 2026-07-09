@@ -1,0 +1,1054 @@
+{
+  "generatedAt": "2026-07-09T18:20:44Z",
+  "source": "Google Analytics 4",
+  "totalUsers": 60517,
+  "months": [
+    {
+      "month": "2023-05",
+      "newUsers": 239,
+      "cumulativeUsers": 239
+    },
+    {
+      "month": "2023-06",
+      "newUsers": 627,
+      "cumulativeUsers": 866
+    },
+    {
+      "month": "2023-07",
+      "newUsers": 503,
+      "cumulativeUsers": 1369
+    },
+    {
+      "month": "2023-08",
+      "newUsers": 547,
+      "cumulativeUsers": 1916
+    },
+    {
+      "month": "2023-09",
+      "newUsers": 622,
+      "cumulativeUsers": 2538
+    },
+    {
+      "month": "2023-10",
+      "newUsers": 1035,
+      "cumulativeUsers": 3573
+    },
+    {
+      "month": "2023-11",
+      "newUsers": 792,
+      "cumulativeUsers": 4365
+    },
+    {
+      "month": "2023-12",
+      "newUsers": 694,
+      "cumulativeUsers": 5059
+    },
+    {
+      "month": "2024-01",
+      "newUsers": 2093,
+      "cumulativeUsers": 7152
+    },
+    {
+      "month": "2024-02",
+      "newUsers": 1093,
+      "cumulativeUsers": 8245
+    },
+    {
+      "month": "2024-03",
+      "newUsers": 879,
+      "cumulativeUsers": 9124
+    },
+    {
+      "month": "2024-04",
+      "newUsers": 1032,
+      "cumulativeUsers": 10156
+    },
+    {
+      "month": "2024-05",
+      "newUsers": 1192,
+      "cumulativeUsers": 11348
+    },
+    {
+      "month": "2024-06",
+      "newUsers": 930,
+      "cumulativeUsers": 12278
+    },
+    {
+      "month": "2024-07",
+      "newUsers": 1470,
+      "cumulativeUsers": 13748
+    },
+    {
+      "month": "2024-08",
+      "newUsers": 745,
+      "cumulativeUsers": 14493
+    },
+    {
+      "month": "2024-09",
+      "newUsers": 1045,
+      "cumulativeUsers": 15538
+    },
+    {
+      "month": "2024-10",
+      "newUsers": 1092,
+      "cumulativeUsers": 16630
+    },
+    {
+      "month": "2024-11",
+      "newUsers": 1111,
+      "cumulativeUsers": 17741
+    },
+    {
+      "month": "2024-12",
+      "newUsers": 990,
+      "cumulativeUsers": 18731
+    },
+    {
+      "month": "2025-01",
+      "newUsers": 1024,
+      "cumulativeUsers": 19755
+    },
+    {
+      "month": "2025-02",
+      "newUsers": 1564,
+      "cumulativeUsers": 21319
+    },
+    {
+      "month": "2025-03",
+      "newUsers": 1235,
+      "cumulativeUsers": 22554
+    },
+    {
+      "month": "2025-04",
+      "newUsers": 1165,
+      "cumulativeUsers": 23719
+    },
+    {
+      "month": "2025-05",
+      "newUsers": 1434,
+      "cumulativeUsers": 25153
+    },
+    {
+      "month": "2025-06",
+      "newUsers": 1559,
+      "cumulativeUsers": 26712
+    },
+    {
+      "month": "2025-07",
+      "newUsers": 1273,
+      "cumulativeUsers": 27985
+    },
+    {
+      "month": "2025-08",
+      "newUsers": 1413,
+      "cumulativeUsers": 29398
+    },
+    {
+      "month": "2025-09",
+      "newUsers": 1681,
+      "cumulativeUsers": 31079
+    },
+    {
+      "month": "2025-10",
+      "newUsers": 2548,
+      "cumulativeUsers": 33627
+    },
+    {
+      "month": "2025-11",
+      "newUsers": 3729,
+      "cumulativeUsers": 37356
+    },
+    {
+      "month": "2025-12",
+      "newUsers": 2813,
+      "cumulativeUsers": 40169
+    },
+    {
+      "month": "2026-01",
+      "newUsers": 2884,
+      "cumulativeUsers": 43053
+    },
+    {
+      "month": "2026-02",
+      "newUsers": 3415,
+      "cumulativeUsers": 46468
+    },
+    {
+      "month": "2026-03",
+      "newUsers": 3665,
+      "cumulativeUsers": 50133
+    },
+    {
+      "month": "2026-04",
+      "newUsers": 2959,
+      "cumulativeUsers": 53092
+    },
+    {
+      "month": "2026-05",
+      "newUsers": 3171,
+      "cumulativeUsers": 56263
+    },
+    {
+      "month": "2026-06",
+      "newUsers": 3336,
+      "cumulativeUsers": 59599
+    },
+    {
+      "month": "2026-07",
+      "newUsers": 918,
+      "cumulativeUsers": 60517
+    }
+  ],
+  "countries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "users": 13843
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "users": 9631
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "users": 5926
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "users": 5681
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "users": 3409
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "users": 1858
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "users": 1656
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "users": 1332
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "users": 1263
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "users": 1116
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "users": 1020
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "users": 1020
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "users": 945
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "users": 912
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "users": 826
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "users": 764
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "users": 629
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "users": 594
+    },
+    {
+      "code": "TR",
+      "name": "T\u00fcrkiye",
+      "users": 579
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "users": 578
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "users": 478
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "users": 475
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "users": 434
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "users": 433
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "users": 375
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "users": 363
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "users": 348
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "users": 329
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "users": 309
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "users": 271
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "users": 234
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "users": 229
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "users": 222
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "users": 217
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "users": 206
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "users": 196
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "users": 191
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "users": 156
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "users": 147
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "users": 144
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "users": 137
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "users": 130
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "users": 127
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "users": 126
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "users": 123
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "users": 117
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "users": 116
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "users": 108
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "users": 97
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "users": 94
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "users": 94
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "users": 92
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "users": 90
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "users": 74
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "users": 70
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "users": 68
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "users": 44
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "users": 43
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "users": 40
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "users": 39
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "users": 39
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "users": 37
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "users": 36
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "users": 33
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "users": 29
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "users": 28
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "users": 27
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "users": 24
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "users": 23
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "users": 22
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "users": 21
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "users": 21
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "users": 21
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "users": 21
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "users": 20
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "users": 20
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "users": 20
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "users": 19
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "users": 18
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "users": 18
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar (Burma)",
+      "users": 18
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "users": 17
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "users": 17
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "users": 15
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "users": 15
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "users": 15
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "users": 14
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "users": 14
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "users": 14
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "users": 13
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "users": 13
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "users": 13
+    },
+    {
+      "code": "MO",
+      "name": "Macao",
+      "users": 12
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "users": 12
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "users": 11
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "users": 10
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "users": 9
+    },
+    {
+      "code": "CI",
+      "name": "C\u00f4te d\u2019Ivoire",
+      "users": 9
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "users": 9
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "users": 9
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "users": 9
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "users": 9
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "users": 9
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "users": 9
+    },
+    {
+      "code": "PS",
+      "name": "Palestine",
+      "users": 9
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "users": 8
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "users": 8
+    },
+    {
+      "code": "CD",
+      "name": "Congo - Kinshasa",
+      "users": 7
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "users": 7
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "users": 7
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "users": 6
+    },
+    {
+      "code": "MH",
+      "name": "Marshall Islands",
+      "users": 6
+    },
+    {
+      "code": "MP",
+      "name": "Northern Mariana Islands",
+      "users": 6
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "users": 6
+    },
+    {
+      "code": "PW",
+      "name": "Palau",
+      "users": 6
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "users": 6
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "users": 5
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "users": 5
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "users": 5
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "users": 5
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "users": 5
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia & Herzegovina",
+      "users": 4
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "users": 4
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "users": 4
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "users": 4
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "users": 4
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "users": 4
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "users": 4
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "users": 3
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "users": 3
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "users": 3
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "users": 3
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "users": 3
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "users": 3
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "users": 3
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "users": 3
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad & Tobago",
+      "users": 3
+    },
+    {
+      "code": "VG",
+      "name": "British Virgin Islands",
+      "users": 3
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "users": 2
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "users": 2
+    },
+    {
+      "code": "CG",
+      "name": "Congo - Brazzaville",
+      "users": 2
+    },
+    {
+      "code": "FM",
+      "name": "Micronesia",
+      "users": 2
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "users": 2
+    },
+    {
+      "code": "GU",
+      "name": "Guam",
+      "users": 2
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "users": 2
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "users": 2
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "users": 2
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "users": 2
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "users": 2
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "users": 2
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "users": 2
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "users": 2
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "users": 2
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "users": 2
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "users": 2
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "users": 1
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "users": 1
+    },
+    {
+      "code": "BN",
+      "name": "Brunei",
+      "users": 1
+    },
+    {
+      "code": "CW",
+      "name": "Cura\u00e7ao",
+      "users": 1
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "users": 1
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "users": 1
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "users": 1
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "users": 1
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "users": 1
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "users": 1
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "users": 1
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "users": 1
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "users": 1
+    },
+    {
+      "code": "VC",
+      "name": "St. Vincent & Grenadines",
+      "users": 1
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "users": 1
+    }
+  ]
+}

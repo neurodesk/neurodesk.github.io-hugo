@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-07-09T18:39:58Z",
+  "generatedAt": "2026-07-09T22:08:04Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 60517,
-  "periodUsers": 3335,
-  "periodSessions": 4795,
-  "periodPageViews": 7376,
+  "totalUsers": 60528,
+  "periodUsers": 3346,
+  "periodSessions": 4807,
+  "periodPageViews": 7412,
   "months": [
     {
       "month": "2023-05",
@@ -199,8 +199,8 @@
     },
     {
       "month": "2026-07",
-      "newUsers": 918,
-      "cumulativeUsers": 60517
+      "newUsers": 929,
+      "cumulativeUsers": 60528
     }
   ],
   "countries": [
@@ -217,7 +217,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 5926
+      "users": 5930
     },
     {
       "code": "AU",
@@ -232,7 +232,7 @@
     {
       "code": "GB",
       "name": "United Kingdom",
-      "users": 1858
+      "users": 1859
     },
     {
       "code": "CA",
@@ -247,12 +247,12 @@
     {
       "code": "IN",
       "name": "India",
-      "users": 1263
+      "users": 1264
     },
     {
       "code": "IT",
       "name": "Italy",
-      "users": 1116
+      "users": 1117
     },
     {
       "code": "AT",
@@ -297,7 +297,7 @@
     {
       "code": "TR",
       "name": "T\u00fcrkiye",
-      "users": 579
+      "users": 580
     },
     {
       "code": "HK",
@@ -417,12 +417,12 @@
     {
       "code": "IE",
       "name": "Ireland",
-      "users": 127
+      "users": 128
     },
     {
       "code": "EG",
       "name": "Egypt",
-      "users": 126
+      "users": 127
     },
     {
       "code": "AR",
@@ -1067,10 +1067,10 @@
         ],
         "pagePathPrefix": "/edu"
       },
-      "totalUsers": 2138,
-      "periodUsers": 567,
-      "periodSessions": 1004,
-      "periodPageViews": 1754,
+      "totalUsers": 2139,
+      "periodUsers": 569,
+      "periodSessions": 1007,
+      "periodPageViews": 1759,
       "months": [
         {
           "month": "2025-12",
@@ -1109,8 +1109,8 @@
         },
         {
           "month": "2026-07",
-          "newUsers": 152,
-          "cumulativeUsers": 2138
+          "newUsers": 153,
+          "cumulativeUsers": 2139
         }
       ],
       "countries": [
@@ -1157,7 +1157,7 @@
         {
           "code": "IN",
           "name": "India",
-          "users": 75
+          "users": 76
         },
         {
           "code": "NL",
@@ -1220,14 +1220,14 @@
           "users": 24
         },
         {
-          "code": "VN",
-          "name": "Vietnam",
+          "code": "TR",
+          "name": "T\u00fcrkiye",
           "users": 24
         },
         {
-          "code": "TR",
-          "name": "T\u00fcrkiye",
-          "users": 23
+          "code": "VN",
+          "name": "Vietnam",
+          "users": 24
         },
         {
           "code": "PL",
@@ -1581,15 +1581,15 @@
           "play-america.neurodesk.org"
         ]
       },
-      "totalUsers": 13,
-      "periodUsers": 22,
-      "periodSessions": 24,
-      "periodPageViews": 51,
+      "totalUsers": 14,
+      "periodUsers": 23,
+      "periodSessions": 27,
+      "periodPageViews": 59,
       "months": [
         {
           "month": "2026-07",
-          "newUsers": 13,
-          "cumulativeUsers": 13
+          "newUsers": 14,
+          "cumulativeUsers": 14
         }
       ],
       "countries": [
@@ -1611,6 +1611,11 @@
         {
           "code": "BR",
           "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "EG",
+          "name": "Egypt",
           "users": 1
         },
         {

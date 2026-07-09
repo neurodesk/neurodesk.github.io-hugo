@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-09T18:39:55Z",
+  "generatedAt": "2026-07-09T22:07:55Z",
   "periodDays": 30,
   "apps": [
     {
@@ -609,9 +609,9 @@
       "id": "qsmbly",
       "name": "QSMbly",
       "host": "qsmbly.neurodesk.org",
-      "users": 220,
-      "visits": 220,
-      "pageViews": 220,
+      "users": 230,
+      "visits": 230,
+      "pageViews": 230,
       "daily": [
         {
           "date": "2026-06-11",
@@ -705,9 +705,9 @@
         },
         {
           "date": "2026-07-09",
-          "users": 10,
-          "visits": 10,
-          "pageViews": 10
+          "users": 20,
+          "visits": 20,
+          "pageViews": 20
         }
       ],
       "countries": [
@@ -718,13 +718,13 @@
           "pageViews": 50
         },
         {
-          "countryName": "AU",
-          "users": 40,
-          "visits": 40,
-          "pageViews": 40
+          "countryName": "US",
+          "users": 50,
+          "visits": 50,
+          "pageViews": 50
         },
         {
-          "countryName": "US",
+          "countryName": "AU",
           "users": 40,
           "visits": 40,
           "pageViews": 40
@@ -781,9 +781,9 @@
       "deviceTypes": [
         {
           "deviceType": "desktop",
-          "users": 170,
-          "visits": 170,
-          "pageViews": 170
+          "users": 180,
+          "visits": 180,
+          "pageViews": 180
         },
         {
           "deviceType": "mobile",
@@ -795,9 +795,9 @@
       "browsers": [
         {
           "userAgentBrowser": "Chrome",
-          "users": 70,
-          "visits": 70,
-          "pageViews": 70
+          "users": 80,
+          "visits": 80,
+          "pageViews": 80
         },
         {
           "userAgentBrowser": "ChromeHeadless",

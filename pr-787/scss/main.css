@@ -20211,9 +20211,10 @@ body {
     .td-content .user-metrics__table thead th {
       position: sticky;
       top: 0;
+      z-index: 1;
       border-top: 0;
       border-bottom: 2px solid #dee2e6;
-      background: var(--um-surface);
+      background: var(--um-surface, #fff);
       color: #495057; }
     .td-content .user-metrics__table tbody th {
       font-weight: 400;

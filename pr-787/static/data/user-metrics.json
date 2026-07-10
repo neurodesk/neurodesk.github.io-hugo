@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-07-10T21:05:50Z",
+  "generatedAt": "2026-07-10T21:41:59Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 60659,
-  "periodUsers": 3289,
-  "periodSessions": 4686,
-  "periodPageViews": 7249,
+  "totalUsers": 60663,
+  "periodUsers": 3293,
+  "periodSessions": 4693,
+  "periodPageViews": 7254,
   "months": [
     {
       "month": "2023-05",
@@ -199,8 +199,8 @@
     },
     {
       "month": "2026-07",
-      "newUsers": 1060,
-      "cumulativeUsers": 60659
+      "newUsers": 1064,
+      "cumulativeUsers": 60663
     }
   ],
   "countries": [
@@ -217,17 +217,17 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 5987
+      "users": 5988
     },
     {
       "code": "AU",
       "name": "Australia",
-      "users": 5683
+      "users": 5684
     },
     {
       "code": "DE",
       "name": "Germany",
-      "users": 3414
+      "users": 3415
     },
     {
       "code": "GB",
@@ -252,7 +252,7 @@
     {
       "code": "IT",
       "name": "Italy",
-      "users": 1119
+      "users": 1120
     },
     {
       "code": "JP",
@@ -1067,10 +1067,10 @@
         ],
         "pagePathPrefix": "/edu"
       },
-      "totalUsers": 2167,
-      "periodUsers": 578,
-      "periodSessions": 986,
-      "periodPageViews": 1715,
+      "totalUsers": 2168,
+      "periodUsers": 579,
+      "periodSessions": 987,
+      "periodPageViews": 1716,
       "months": [
         {
           "month": "2025-12",
@@ -1109,8 +1109,8 @@
         },
         {
           "month": "2026-07",
-          "newUsers": 181,
-          "cumulativeUsers": 2167
+          "newUsers": 182,
+          "cumulativeUsers": 2168
         }
       ],
       "countries": [
@@ -1132,7 +1132,7 @@
         {
           "code": "DE",
           "name": "Germany",
-          "users": 212
+          "users": 213
         },
         {
           "code": "AU",

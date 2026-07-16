@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Neurodesktop on Neurodesk</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/</link><description>Recent content in Neurodesktop on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-791/getting-started/neurodesktop/index.xml" rel="self" type="application/rss+xml"/><item><title>Neurodesk App</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/neurodeskapp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/neurodeskapp/</guid><description/></item><item><title>Linux</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/linux/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/linux/</guid><description>&lt;h2 id="minimum-system-requirements"&gt;Minimum System Requirements&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;At least 3GB free space for neurodesktop base image&lt;/li&gt;
+&lt;li&gt;Docker requirements. Details found under &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="0-install-docker-or-podman"&gt;0. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;. Additional information is available &lt;a href="#installing-docker"&gt;below&lt;/a&gt;.
+Alternatively, Neurodesk also works with Podman (&lt;a href="https://podman.io" target="_blank" rel="noopener"&gt;https://podman.io&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;To set up Neurodesk on Ubuntu, ensure both Podman client and server are installed. Follow the Podman installation instructions provided at &lt;a href="https://podman.io/docs/installation" target="_blank" rel="noopener"&gt;https://podman.io/docs/installation&lt;/a&gt; for server setup.&lt;/p&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+In Ubuntu 20.10 or newer versions, the packages to install Podman are included to download in the standard repository of the system. However, for Ubuntu 20.04, we manually have to add the repository of Podman. 
+```bash
+sudo apt update &amp;&amp; sudo apt upgrade -y
+sudo apt install curl
+echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/ /" | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
+curl -L "https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/Release.key" | sudo apt-key add -
+sudo apt update
+sudo apt-get -y install podman
+```
+&lt;/div&gt;
+
+&lt;h3 id="1-optional-only-for-arm64-hardware"&gt;1. Optional: only for ARM64 hardware&lt;/h3&gt;
+&lt;p&gt;Neurodesk supports ARM64 hardware through binfmt&lt;/p&gt;</description></item><item><title>MacOS</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/mac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/mac/</guid><description>&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="1-install-docker-or-podman"&gt;1. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;
+Alternatively, Neurodesk also works with Podman, follow the Podman installation instructions provided at &lt;a href="https://podman.io/docs/installation" target="_blank" rel="noopener"&gt;https://podman.io/docs/installation&lt;/a&gt;.&lt;/p&gt;
+&lt;div class="alert alert-warning" role="alert"&gt;
+
+
+Docker for MacOS by default runs with 2GB Memory. For actual workloads, 4GB Memory minimum for docker is highly recommended. You need to adjust this: 
+1. Open the Docker Desktop and Navigate to the Settings. Then navigate to the "Resources" section. 
+2. Increase the Memory slider from 2.00 GB to 4.00 GB (or greater)
+3. Increase Swap slider from 1GB to 2GB (or greater)
+&lt;/div&gt;
+
+&lt;h3 id="2-run-neurodesktop"&gt;2. Run Neurodesktop&lt;/h3&gt;
+&lt;p&gt;Use one of the following options to run Neurodesktop:&lt;/p&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/windows/</guid><description>&lt;h2 id="minimum-system-requirements"&gt;Minimum System Requirements&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;At least 3GB free space for neurodesktop base image&lt;/li&gt;
+&lt;li&gt;Docker requirements. Details found under &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;If installing docker using WSL, minimum 20GB space recommended for WSL with Ubuntu&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="quickstart"&gt;Quickstart&lt;/h2&gt;
+&lt;h3 id="1-install-docker-or-podman"&gt;1. Install Docker or Podman&lt;/h3&gt;
+&lt;p&gt;Install Docker from here: &lt;a href="https://docs.docker.com/get-docker/" target="_blank" rel="noopener"&gt;https://docs.docker.com/get-docker/&lt;/a&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+The docker installation will reboot your computer a few times. There might be warnings regarding WSL2 and this also might require a few more installation steps that unfortunately differ for every system. Please get in touch if you are stuck and have a look at our troubleshooting page. Here is a detailed instruction on how Neurodesk was installed on Windows VMs from the team at Technion: [Detailed Docker &amp; Neurodesk installation instruction Windows
+](https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf)&lt;/div&gt;
+&lt;/p&gt;</description></item><item><title>Cloud</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/cloud/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/cloud/</guid><description>&lt;h2 id="options-for-running-neurodesk-on-cloud-computing-resources"&gt;Options for Running Neurodesk on cloud computing resources&lt;/h2&gt;
+&lt;p&gt;There are a couple of ways how Neurodesktop can be run on cloud computing resources:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The first and easiest option is to provision a virtual Linux machine and run docker on this machine similar to a local Linux setup: &lt;a href="https://neurodesk.org/docs/getting-started/neurodesktop/linux/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurodesktop/linux/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Another option is to use Windows VMs and some groups have had success with that. Here is a detailed instructions on this setup: &lt;a href="https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf" target="_blank" rel="noopener"&gt;https://github.com/neurodesk/neurodesk.github.io/blob/main/static/docs/getting-started/neurodesktop/Neurodesk_Windows_Technion.pdf&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;This group runs jupyterhub with a neurodesk image through Docker Compose: &lt;a href="https://github.com/wieluk/jupyterhub-neurodesk/" target="_blank" rel="noopener"&gt;https://github.com/wieluk/jupyterhub-neurodesk/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The most scalable solution is to run Neurodesk via Kubernetes. This setup is a bit more complex, but can handle many simultaneous users and is ideal for research groups and workshops. The easiest way to deploy Neurodesk on Kubernetes is to use Zero to Jupyterhub (&lt;a href="https://z2jh.jupyter.org/en/stable/" target="_blank" rel="noopener"&gt;https://z2jh.jupyter.org/en/stable/&lt;/a&gt;) - then you can use the Neurodesk image like any other jupyterhub image. If you do not want to run a privileged container you need to deploy the cvmfs setup on Kubernetes as well: &lt;a href="https://github.com/cvmfs-contrib/cvmfs-csi/" target="_blank" rel="noopener"&gt;https://github.com/cvmfs-contrib/cvmfs-csi/&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Data Storage</title><link>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/storage/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-791/getting-started/neurodesktop/storage/</guid><description>&lt;div&gt;
+ &lt;nav id="TableOfContents"&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#storage-overview"&gt;Storage overview&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#transferring-files"&gt;Transferring files&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#drag-and-drop"&gt;Drag and Drop&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#local-storage"&gt;Local storage&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#mounting-external-storage-on-your-host-computer"&gt;Mounting external storage on your host-computer&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;li&gt;&lt;a href="#cloud-storage"&gt;Cloud storage&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#nextcloud-and-owncloud-desktop-clients"&gt;Nextcloud and Owncloud desktop clients&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#mounting-webdav-storage-using-davfs2"&gt;Mounting webdav storage using davfs2&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#rclone"&gt;Rclone&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#globus"&gt;Globus&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#mount-volume-using-sshfs"&gt;Mount volume using SSHFS&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
+ &lt;/ul&gt;
+&lt;/nav&gt;
+&lt;/div&gt;
+&lt;h2 id="storage-overview"&gt;Storage overview&lt;/h2&gt;
+&lt;p&gt;How your data is stored in Neurodesk depends on where you are running it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Local (Neurodesk App on your own machine):&lt;/strong&gt; Storage is directly linked to your host computer through the &lt;code&gt;/neurodesktop-storage&lt;/code&gt; directory. Your data persists for as long as you keep it — nothing is automatically deleted. The amount of available space depends on your local disk setup.&lt;/p&gt;</description></item></channel></rss>

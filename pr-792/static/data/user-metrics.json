@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-07-17T03:34:43Z",
+  "generatedAt": "2026-07-17T04:05:51Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
   "totalUsers": 60740,
   "periodUsers": 3531,
   "periodSessions": 4865,
-  "periodPageViews": 8617,
+  "periodPageViews": 8620,
   "months": [
     {
       "month": "2023-05",
@@ -1585,8 +1585,8 @@
       "trackingStartDate": "2026-07-08",
       "totalUsers": 60,
       "periodUsers": 60,
-      "periodSessions": 105,
-      "periodPageViews": 253,
+      "periodSessions": 106,
+      "periodPageViews": 256,
       "months": [
         {
           "month": "2026-07",

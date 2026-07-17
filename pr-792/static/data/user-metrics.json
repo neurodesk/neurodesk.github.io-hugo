@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-07-16T21:13:10Z",
+  "generatedAt": "2026-07-17T03:34:43Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 61477,
-  "periodUsers": 3481,
-  "periodSessions": 4794,
-  "periodPageViews": 8512,
+  "totalUsers": 60740,
+  "periodUsers": 3531,
+  "periodSessions": 4865,
+  "periodPageViews": 8617,
   "months": [
     {
       "month": "2023-05",
@@ -199,25 +199,25 @@
     },
     {
       "month": "2026-07",
-      "newUsers": 1878,
-      "cumulativeUsers": 61477
+      "newUsers": 1925,
+      "cumulativeUsers": 61524
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "users": 14033
+      "users": 14056
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 9701
+      "users": 9703
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 6276
+      "users": 6287
     },
     {
       "code": "AU",
@@ -227,22 +227,22 @@
     {
       "code": "DE",
       "name": "Germany",
-      "users": 3434
+      "users": 3435
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "users": 1877
+      "users": 1879
     },
     {
       "code": "CA",
       "name": "Canada",
-      "users": 1679
+      "users": 1681
     },
     {
       "code": "FR",
       "name": "France",
-      "users": 1340
+      "users": 1342
     },
     {
       "code": "IN",
@@ -302,7 +302,7 @@
     {
       "code": "HK",
       "name": "Hong Kong",
-      "users": 581
+      "users": 582
     },
     {
       "code": "TW",
@@ -317,7 +317,7 @@
     {
       "code": "VN",
       "name": "Vietnam",
-      "users": 448
+      "users": 449
     },
     {
       "code": "RU",
@@ -327,7 +327,7 @@
     {
       "code": "SE",
       "name": "Sweden",
-      "users": 376
+      "users": 377
     },
     {
       "code": "IR",
@@ -427,7 +427,7 @@
     {
       "code": "AR",
       "name": "Argentina",
-      "users": 125
+      "users": 126
     },
     {
       "code": "GR",
@@ -447,7 +447,7 @@
     {
       "code": "HU",
       "name": "Hungary",
-      "users": 100
+      "users": 101
     },
     {
       "code": "MY",
@@ -1068,10 +1068,10 @@
         "pagePathPrefix": "/edu"
       },
       "trackingStartDate": "2025-12-18",
-      "totalUsers": 2294,
+      "totalUsers": 2815,
       "periodUsers": 617,
-      "periodSessions": 1007,
-      "periodPageViews": 1701,
+      "periodSessions": 1010,
+      "periodPageViews": 1710,
       "months": [
         {
           "month": "2025-12",
@@ -1583,10 +1583,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 35,
+      "totalUsers": 60,
       "periodUsers": 60,
-      "periodSessions": 103,
-      "periodPageViews": 250,
+      "periodSessions": 105,
+      "periodPageViews": 253,
       "months": [
         {
           "month": "2026-07",
@@ -1723,10 +1723,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 2,
-      "periodUsers": 19,
-      "periodSessions": 27,
-      "periodPageViews": 59,
+      "totalUsers": 20,
+      "periodUsers": 20,
+      "periodSessions": 28,
+      "periodPageViews": 63,
       "months": [
         {
           "month": "2026-07",
@@ -1758,6 +1758,11 @@
         {
           "code": "CH",
           "name": "Switzerland",
+          "users": 1
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
           "users": 1
         },
         {
@@ -1820,7 +1825,7 @@
       "trackingStartDate": "2026-07-08",
       "totalUsers": 13,
       "periodUsers": 13,
-      "periodSessions": 18,
+      "periodSessions": 17,
       "periodPageViews": 36,
       "months": [
         {
@@ -1863,7 +1868,7 @@
         ]
       },
       "trackingStartDate": "2026-07-11",
-      "totalUsers": 2,
+      "totalUsers": 6,
       "periodUsers": 6,
       "periodSessions": 9,
       "periodPageViews": 14,
@@ -1916,10 +1921,10 @@
         ]
       },
       "trackingStartDate": "2026-07-12",
-      "totalUsers": 8,
+      "totalUsers": 14,
       "periodUsers": 14,
-      "periodSessions": 17,
-      "periodPageViews": 20,
+      "periodSessions": 18,
+      "periodPageViews": 21,
       "months": [
         {
           "month": "2026-07",
@@ -2002,7 +2007,7 @@
         ]
       },
       "trackingStartDate": "2026-07-13",
-      "totalUsers": 0,
+      "totalUsers": 3,
       "periodUsers": 3,
       "periodSessions": 6,
       "periodPageViews": 8,
@@ -2031,7 +2036,7 @@
         ]
       },
       "trackingStartDate": "2026-07-12",
-      "totalUsers": 2,
+      "totalUsers": 5,
       "periodUsers": 5,
       "periodSessions": 9,
       "periodPageViews": 13,

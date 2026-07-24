@@ -1,0 +1,213 @@
+{
+  "generatedAt": "2026-07-24T20:05:13Z",
+  "source": "Google Analytics 4",
+  "periodDays": 30,
+  "totalUsers": 0,
+  "periodUsers": 0,
+  "periodSessions": 0,
+  "periodPageViews": 0,
+  "months": [],
+  "countries": [],
+  "segments": [
+    {
+      "id": "neurodeskedu",
+      "name": "NeurodeskEDU",
+      "url": "https://neurodesk.org/edu/",
+      "description": "Learning resources hosted under neurodesk.org/edu.",
+      "filters": {
+        "hostNames": [
+          "neurodesk.org"
+        ],
+        "pagePathPrefix": "/edu"
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "play-america",
+      "name": "Play US",
+      "url": "https://play-america.neurodesk.org",
+      "description": "Neurodesk Play server in the US.",
+      "filters": {
+        "hostNames": [
+          "play-america.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "play-europe",
+      "name": "Play Europe",
+      "url": "https://play-europe.neurodesk.org",
+      "description": "Neurodesk Play server in Europe.",
+      "filters": {
+        "hostNames": [
+          "play-europe.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "play-australia",
+      "name": "Play Australia",
+      "url": "https://play.neurodesk.cloud.edu.au",
+      "description": "Neurodesk Play server in Australia.",
+      "filters": {
+        "hostNames": [
+          "play.neurodesk.cloud.edu.au"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-calmar",
+      "name": "CALMaR",
+      "url": "https://calmar.neurodesk.org/",
+      "description": "CALMaR lesion mapping and reporting webapp.",
+      "filters": {
+        "hostNames": [
+          "calmar.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-dicompare",
+      "name": "dicompare",
+      "url": "https://dicompare.neurodesk.org",
+      "description": "dicompare DICOM protocol comparison webapp.",
+      "filters": {
+        "hostNames": [
+          "dicompare.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-musclemap",
+      "name": "MuscleMap",
+      "url": "https://musclemap.neurodesk.org",
+      "description": "MuscleMap muscle segmentation webapp.",
+      "filters": {
+        "hostNames": [
+          "musclemap.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-qsmbly",
+      "name": "QSMbly",
+      "url": "https://qsmbly.neurodesk.org",
+      "description": "QSMbly quantitative susceptibility mapping webapp.",
+      "filters": {
+        "hostNames": [
+          "qsmbly.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-seedseg",
+      "name": "SeedSeg",
+      "url": "https://seedseg.neurodesk.org/",
+      "description": "SeedSeg fiducial marker segmentation webapp.",
+      "filters": {
+        "hostNames": [
+          "seedseg.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-sct",
+      "name": "Spinal Cord Toolbox",
+      "url": "https://sct.neurodesk.org",
+      "description": "Spinal Cord Toolbox segmentation webapp.",
+      "filters": {
+        "hostNames": [
+          "sct.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    },
+    {
+      "id": "webapp-vesselboost",
+      "name": "VesselBoost",
+      "url": "https://vesselboost.neurodesk.org",
+      "description": "VesselBoost blood vessel segmentation webapp.",
+      "filters": {
+        "hostNames": [
+          "vesselboost.neurodesk.org"
+        ]
+      },
+      "trackingStartDate": null,
+      "totalUsers": 0,
+      "periodUsers": 0,
+      "periodSessions": 0,
+      "periodPageViews": 0,
+      "months": [],
+      "countries": []
+    }
+  ],
+  "unavailable": true
+}

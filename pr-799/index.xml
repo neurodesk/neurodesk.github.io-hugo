@@ -583,35 +583,26 @@ Docker for MacOS by default runs with 2GB Memory. For actual workloads, 4GB Memo
 &lt;h3 id="2-run-neurodesktop"&gt;2. Run Neurodesktop&lt;/h3&gt;
 &lt;p&gt;Use one of the following options to run Neurodesktop:&lt;/p&gt;</description></item><item><title>Neurocontainer Copilot using OpenAI Codex agent</title><link>https://neurodesk.github.io/pr-799/developers/neurocontainer-copilot/openai-codex/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-799/developers/neurocontainer-copilot/openai-codex/</guid><description>&lt;p&gt;While Neurodesk significantly reduces the friction associated with portability and reproducibility, incorporating new neuroimaging tools remains challenging. Incorporating new neuroimaging tools into Neurodesk is challenging due setting the correct environment variables, finding specific versions of the software dependencies, version requirements or specific build steps. However, writing accurate and efficient container recipes requires expertise in containerization technologies and knowledge of software dependencies. Neurocontainer Copilot can help identify these details from provided documentation (README or installation documentation) and code samples. The development involves the following steps: 1) We use existing Neurocontainer recipes to generate the recipes for new tools using LLM agents. 2) We use OpenAI Codex agent to automate the process of generating Neurocontainer recipes. 3) We use the generated recipes to create pull requests in the Neurocontainers repository, which can be reviewed and merged by the Neurocontainers team or user can use it to test the recipe locally.&lt;/p&gt;</description></item><item><title>Troubleshooting</title><link>https://neurodesk.github.io/pr-799/getting-started/app/troubleshooting/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-799/getting-started/app/troubleshooting/</guid><description>&lt;h2 id="docker-permission-denied"&gt;Docker permission denied&lt;/h2&gt;
 &lt;p&gt;If you see &lt;code&gt;/var/run/docker.sock: connect: permission denied&lt;/code&gt;:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Add your user to the &lt;code&gt;docker&lt;/code&gt; group&lt;/strong&gt; (creates the group first if it doesn&amp;rsquo;t exist):&lt;/p&gt;
 
 
 
 &lt;div class="highlight"&gt;
  &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo groupadd docker
 &lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo usermod -aG docker &lt;span style="color:#953800"&gt;$USER&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;newgrp docker
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chown root:docker /var/run/docker.sock
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chmod &lt;span style="color:#0550ae"&gt;666&lt;/span&gt; /var/run/docker.sock&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;/div&gt;&lt;h2 id="apparmor-sandbox-error-ubuntu-2404"&gt;AppArmor sandbox error (Ubuntu 24.04)&lt;/h2&gt;
-&lt;p&gt;If you see &lt;code&gt;FATAL:setuid_sandbox_host.cc(158)] The SUID sandbox helper binary was found, but is not configured correctly&lt;/code&gt;, create the file &lt;code&gt;/etc/apparmor.d/neurodeskapp&lt;/code&gt; with this content:&lt;/p&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;newgrp docker&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Set the socket permissions&lt;/strong&gt; so only &lt;code&gt;root&lt;/code&gt; and members of the &lt;code&gt;docker&lt;/code&gt; group can access it:&lt;/p&gt;
 
 
 
 &lt;div class="highlight"&gt;
- &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-fallback" data-lang="fallback"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;# This profile allows everything and only exists to give the
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;# application a name instead of having the label &amp;#34;unconfined&amp;#34;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;abi &amp;lt;abi/4.0&amp;gt;,
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;include &amp;lt;tunables/global&amp;gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;profile neurodeskapp &amp;#34;/opt/NeurodeskApp/neurodeskapp&amp;#34; flags=(unconfined) {
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; userns,
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; # Site-specific additions and overrides. See local/README for details.
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; include if exists &amp;lt;local/neurodeskapp&amp;gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;Then restart your computer and launch the app again.&lt;/p&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-799/getting-started/neurocommand/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-799/getting-started/neurocommand/windows/</guid><description>&lt;h2 id="wsl-w-ubuntu--lxde"&gt;WSL (w/ Ubuntu + LXDE)&lt;/h2&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chown root:docker /var/run/docker.sock
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;sudo chmod &lt;span style="color:#0550ae"&gt;660&lt;/span&gt; /var/run/docker.sock&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;This sets the socket to &lt;code&gt;rw-rw----&lt;/code&gt;, removing access for all other users. You must be in the &lt;code&gt;docker&lt;/code&gt; group (step 1) for this to work.&lt;/p&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-799/getting-started/neurocommand/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-799/getting-started/neurocommand/windows/</guid><description>&lt;h2 id="wsl-w-ubuntu--lxde"&gt;WSL (w/ Ubuntu + LXDE)&lt;/h2&gt;
 &lt;p&gt;For more information on WSL: &lt;a href="https://docs.microsoft.com/en-us/windows/wsl" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id="setting-up"&gt;Setting up&lt;/h3&gt;
 &lt;ol&gt;

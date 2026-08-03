@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting"
 linkTitle: "Troubleshooting"
-weight: 2
+weight: 3
 description: >
   Solutions for common Neurodesk App issues
 ---

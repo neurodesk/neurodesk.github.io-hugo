@@ -99,7 +99,9 @@ The available options are:
 
 - **SSH access:** Adds a clearly marked, managed entry to your SSH configuration so you can connect with `ssh neurodesk` while NeurodeskAppX is running. Leave this off if you only plan to use the graphical desktop.
 - **System install:** Stores downloaded application data in your operating system's user cache. Leave this unchecked for portable mode. This is still a per-user installation and does not require admin/root access.
-- **Shared folder:** Selects the host folder made available inside Neurodesktop at `/vmsh-neurodesktop-storage`. The default host folder is `~/neurodesktop-storage`, matching the standard Neurodesk App so both apps can access the same datasets and results without copying them. See [Data Storage](/getting-started/neurodesktop/storage/#local-storage) for guidance on keeping files outside the downloaded desktop image.
+- **Shared folder:** Selects the host folder made available inside NeurodeskAppX. The default host folder is `~/neurodesktop-storage`, matching the standard Neurodesk App so both apps can access the same datasets and results without copying them.
+
+Although the host folder is shared, its in-app path is different: the standard App exposes it at `/neurodesktop-storage`, while NeurodeskAppX exposes it at `/vmsh-neurodesktop-storage`. The standard App's optional **Additional Directory**, mounted at `/home/jovyan/data`, is a separate setting. If your standard App uses a custom storage location, select that same host folder in NeurodeskAppX and ensure your account has read and write access. See [Data Storage](/getting-started/neurodesktop/storage/#local-storage) for more guidance.
 
 Once all required checks pass, the main button becomes available:
 

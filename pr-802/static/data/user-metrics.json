@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-03T12:09:25Z",
+  "generatedAt": "2026-08-03T12:14:27Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 62420,
-  "periodUsers": 3508,
-  "periodSessions": 4609,
-  "periodPageViews": 8454,
+  "totalUsers": 62425,
+  "periodUsers": 3509,
+  "periodSessions": 4610,
+  "periodPageViews": 8457,
   "months": [
     {
       "month": "2023-05",
@@ -204,8 +204,8 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 251,
-      "cumulativeUsers": 63280
+      "newUsers": 252,
+      "cumulativeUsers": 63281
     }
   ],
   "countries": [
@@ -267,7 +267,7 @@
     {
       "code": "AT",
       "name": "Austria",
-      "users": 1033
+      "users": 1034
     },
     {
       "code": "NL",

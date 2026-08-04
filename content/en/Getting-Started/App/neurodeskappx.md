@@ -1,7 +1,7 @@
 ---
 title: "NeurodeskAppX"
-linkTitle: "NeurodeskAppX (portable)"
-weight: 2
+linkTitle: "NeurodeskAppX"
+weight: 5
 aliases:
 - /getting-started/neurodesktop/portable/
 - /getting-started/neurodesktop/portable

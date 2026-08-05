@@ -997,7 +997,7 @@ Install the following VS Code extension:&lt;/p&gt;
 &lt;h2 id="connecting-to-neurodesktop"&gt;Connecting to Neurodesktop&lt;/h2&gt;
 &lt;p&gt;Start Neurodesk through the Neurodeskapp or through a docker command.
 Open VS Code and open the Remote Explorer. Then Attach to the running Neurodesktop container.&lt;/p&gt;</description></item><item><title>Webapps</title><link>https://neurodesk.github.io/pr-804/getting-started/hosted/webapps/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-804/getting-started/hosted/webapps/</guid><description>&lt;p&gt;Neurodesk offers a set of browser-native webapps for protocol comparison, QSM processing, medical image segmentation and many more tasks. They run directly in the browser, so there is no desktop installation step before you can start working.&lt;/p&gt;
-&lt;p&gt;Privacy and sensitive data: Files are processed locally in the browser and are NOT uploaded to a server or cloud service. In practice, your data stays on your machine while the app is running, which makes these tools well suited to sensitive patient data workflows.&lt;/p&gt;</description></item><item><title>XNAT at the Lucas Centre</title><link>https://neurodesk.github.io/pr-804/getting-started/installations/xnat-lucas/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-804/getting-started/installations/xnat-lucas/</guid><description>&lt;p&gt;The Stanford Lucas Centre XNAT is available at &lt;a href="https://xnat-lucas.neurodesk.org/" target="_blank" rel="noopener"&gt;xnat-lucas.neurodesk.org&lt;/a&gt;. This guide explains how to transfer scanner data and additional files to XNAT, then start Neurodesk for interactive processing.&lt;/p&gt;
+&lt;p&gt;Privacy and sensitive data: Files are processed locally in the browser and are NOT uploaded to a server or cloud service. In practice, your data stays on your machine while the app is running, which makes these tools well suited to sensitive patient data workflows.&lt;/p&gt;</description></item><item><title>XNAT at the Lucas Centre Stanford</title><link>https://neurodesk.github.io/pr-804/getting-started/installations/xnat-lucas/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-804/getting-started/installations/xnat-lucas/</guid><description>&lt;p&gt;The Stanford Lucas Centre XNAT is available at &lt;a href="https://xnat-lucas.neurodesk.org/" target="_blank" rel="noopener"&gt;xnat-lucas.neurodesk.org&lt;/a&gt;. This guide explains how to transfer scanner data and additional files to XNAT, then start Neurodesk for interactive processing.&lt;/p&gt;
 &lt;div&gt;
  &lt;nav id="TableOfContents"&gt;
  &lt;ul&gt;
@@ -1011,7 +1011,11 @@ Open VS Code and open the Remote Explorer. Then Attach to the running Neurodeskt
  &lt;li&gt;&lt;a href="#run-a-container-on-a-series"&gt;Run a container on a series&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
  &lt;/li&gt;
- &lt;li&gt;&lt;a href="#start-neurodesk-for-interactive-processing"&gt;Start Neurodesk for interactive processing&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#start-neurodesk-for-interactive-processing"&gt;Start Neurodesk for interactive processing&lt;/a&gt;
+ &lt;ul&gt;
+ &lt;li&gt;&lt;a href="#upload-processed-data-back-to-xnat"&gt;Upload processed data back to XNAT&lt;/a&gt;&lt;/li&gt;
+ &lt;/ul&gt;
+ &lt;/li&gt;
  &lt;li&gt;&lt;a href="#related-information"&gt;Related information&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
 &lt;/nav&gt;

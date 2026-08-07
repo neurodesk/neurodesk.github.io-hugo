@@ -96,12 +96,12 @@ Double-click the downloaded &lt;code&gt;.dmg&lt;/code&gt; file and drag Neurodes
  &lt;div class="tab-body tab-pane fade"
  id="tabs-00-01" role="tabpanel" aria-labelled-by="tabs-00-01-tab" tabindex="0"&gt;
  &lt;p&gt;Go to &lt;strong&gt;Start Menu &amp;gt; Settings &amp;gt; Apps&lt;/strong&gt; and uninstall Neurodesk App.&lt;/p&gt;
-&lt;p&gt;To remove application cache, delete &lt;code&gt;C:\Users\&amp;lt;username&amp;gt;\AppData\Roaming\neurodeskapp&lt;/code&gt;. The AppData directory is hidden &amp;ndash; enable hidden items in Windows Explorer under &lt;strong&gt;View &amp;gt; Show &amp;gt; Hidden Items&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>NeurodeskAppX</title><link>https://neurodesk.github.io/pr-802/getting-started/app/neurodeskappx/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-802/getting-started/app/neurodeskappx/</guid><description>&lt;p&gt;NeurodeskAppX runs Neurodesktop without Docker, Podman, or administrator privileges. Run it from any writable folder or keep it entirely within your user profile.&lt;/p&gt;
+&lt;p&gt;To remove application cache, delete &lt;code&gt;C:\Users\&amp;lt;username&amp;gt;\AppData\Roaming\neurodeskapp&lt;/code&gt;. The AppData directory is hidden &amp;ndash; enable hidden items in Windows Explorer under &lt;strong&gt;View &amp;gt; Show &amp;gt; Hidden Items&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>NeurodeskAppX</title><link>https://neurodesk.github.io/pr-802/getting-started/app/neurodeskappx/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-802/getting-started/app/neurodeskappx/</guid><description>&lt;p&gt;NeurodeskAppX runs Neurodesktop without Docker, Podman, or administrator privileges. It is a standalone application that can run from any writable folder.&lt;/p&gt;
 &lt;p&gt;It uses &lt;a href="https://github.com/tinyrange/vmsh" target="_blank" rel="noopener"&gt;vmsh and TinyRange&lt;/a&gt; internally; you do not need to install or configure them separately.&lt;/p&gt;
 &lt;div class="alert alert-info" role="alert"&gt;
 &lt;p&gt;If you have admin/root access and can install a container engine, use the &lt;a href="../neurodeskapp/"&gt;standard Neurodesk App&lt;/a&gt; instead.&lt;/p&gt;
 &lt;/div&gt;
-&lt;h2 id="system-requirements"&gt;System requirements&lt;/h2&gt;
+&lt;h2 id="before-you-begin"&gt;Before you begin&lt;/h2&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
@@ -128,4 +128,4 @@ Double-click the downloaded &lt;code&gt;.dmg&lt;/code&gt; file and drag Neurodes
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;NeurodeskAppX assigns 8 GB of memory to Neurodesktop, so the computer needs additional memory for its host operating system. The welcome screen checks virtualization and disk space before downloading anything.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;By default, NeurodeskAppX assigns 8 GB of memory to Neurodesktop. Your computer also needs enough memory for the host operating system. NeurodeskAppX checks virtualization support and available disk space before it downloads the desktop image.&lt;/p&gt;</description></item></channel></rss>

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-04T21:54:09Z",
+  "generatedAt": "2026-08-07T13:22:23Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 62551,
-  "periodUsers": 3523,
-  "periodSessions": 4684,
-  "periodPageViews": 8666,
+  "totalUsers": 62666,
+  "periodUsers": 3573,
+  "periodSessions": 4772,
+  "periodPageViews": 8891,
   "months": [
     {
       "month": "2023-05",
@@ -204,45 +204,45 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 408,
-      "cumulativeUsers": 63437
+      "newUsers": 646,
+      "cumulativeUsers": 63675
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "users": 14403
+      "users": 14468
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 9795
+      "users": 9815
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 6955
+      "users": 7020
     },
     {
       "code": "AU",
       "name": "Australia",
-      "users": 5838
+      "users": 5853
     },
     {
       "code": "DE",
       "name": "Germany",
-      "users": 3496
+      "users": 3506
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "users": 1905
+      "users": 1907
     },
     {
       "code": "CA",
       "name": "Canada",
-      "users": 1756
+      "users": 1766
     },
     {
       "code": "FR",
@@ -252,17 +252,17 @@
     {
       "code": "IN",
       "name": "India",
-      "users": 1315
+      "users": 1320
     },
     {
       "code": "IT",
       "name": "Italy",
-      "users": 1140
+      "users": 1142
     },
     {
       "code": "JP",
       "name": "Japan",
-      "users": 1053
+      "users": 1054
     },
     {
       "code": "AT",
@@ -272,12 +272,12 @@
     {
       "code": "NL",
       "name": "Netherlands",
-      "users": 975
+      "users": 981
     },
     {
       "code": "CH",
       "name": "Switzerland",
-      "users": 943
+      "users": 944
     },
     {
       "code": "ES",
@@ -287,22 +287,22 @@
     {
       "code": "BE",
       "name": "Belgium",
-      "users": 776
+      "users": 781
     },
     {
       "code": "BR",
       "name": "Brazil",
-      "users": 642
+      "users": 645
     },
     {
       "code": "KR",
       "name": "South Korea",
-      "users": 641
+      "users": 642
     },
     {
       "code": "TR",
       "name": "T\u00fcrkiye",
-      "users": 601
+      "users": 604
     },
     {
       "code": "HK",
@@ -312,7 +312,7 @@
     {
       "code": "TW",
       "name": "Taiwan",
-      "users": 488
+      "users": 489
     },
     {
       "code": "PL",
@@ -322,12 +322,12 @@
     {
       "code": "VN",
       "name": "Vietnam",
-      "users": 483
+      "users": 484
     },
     {
       "code": "RU",
       "name": "Russia",
-      "users": 444
+      "users": 447
     },
     {
       "code": "SE",
@@ -337,12 +337,12 @@
     {
       "code": "IR",
       "name": "Iran",
-      "users": 383
+      "users": 384
     },
     {
       "code": "PH",
       "name": "Philippines",
-      "users": 354
+      "users": 360
     },
     {
       "code": "IL",
@@ -377,7 +377,7 @@
     {
       "code": "DK",
       "name": "Denmark",
-      "users": 218
+      "users": 219
     },
     {
       "code": "CO",
@@ -392,7 +392,7 @@
     {
       "code": "FI",
       "name": "Finland",
-      "users": 192
+      "users": 193
     },
     {
       "code": "NO",
@@ -402,7 +402,7 @@
     {
       "code": "PK",
       "name": "Pakistan",
-      "users": 153
+      "users": 155
     },
     {
       "code": "ZA",
@@ -412,7 +412,7 @@
     {
       "code": "CL",
       "name": "Chile",
-      "users": 141
+      "users": 143
     },
     {
       "code": "SA",
@@ -422,12 +422,12 @@
     {
       "code": "IE",
       "name": "Ireland",
-      "users": 135
+      "users": 136
     },
     {
       "code": "AR",
       "name": "Argentina",
-      "users": 133
+      "users": 135
     },
     {
       "code": "EG",
@@ -477,7 +477,7 @@
     {
       "code": "MA",
       "name": "Morocco",
-      "users": 81
+      "users": 82
     },
     {
       "code": "RO",
@@ -487,7 +487,7 @@
     {
       "code": "UA",
       "name": "Ukraine",
-      "users": 72
+      "users": 73
     },
     {
       "code": "DZ",
@@ -502,16 +502,16 @@
     {
       "code": "VE",
       "name": "Venezuela",
+      "users": 44
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
       "users": 43
     },
     {
       "code": "KE",
       "name": "Kenya",
-      "users": 42
-    },
-    {
-      "code": "PE",
-      "name": "Peru",
       "users": 42
     },
     {
@@ -532,7 +532,7 @@
     {
       "code": "UZ",
       "name": "Uzbekistan",
-      "users": 32
+      "users": 33
     },
     {
       "code": "GH",
@@ -640,6 +640,11 @@
       "users": 16
     },
     {
+      "code": "UY",
+      "name": "Uruguay",
+      "users": 16
+    },
+    {
       "code": "BY",
       "name": "Belarus",
       "users": 15
@@ -652,11 +657,6 @@
     {
       "code": "SY",
       "name": "Syria",
-      "users": 15
-    },
-    {
-      "code": "UY",
-      "name": "Uruguay",
       "users": 15
     },
     {
@@ -865,6 +865,11 @@
       "users": 3
     },
     {
+      "code": "GA",
+      "name": "Gabon",
+      "users": 3
+    },
+    {
       "code": "IS",
       "name": "Iceland",
       "users": 3
@@ -917,11 +922,6 @@
     {
       "code": "FM",
       "name": "Micronesia",
-      "users": 2
-    },
-    {
-      "code": "GA",
-      "name": "Gabon",
       "users": 2
     },
     {
@@ -1074,9 +1074,9 @@
       },
       "trackingStartDate": "2025-12-18",
       "totalUsers": 2912,
-      "periodUsers": 387,
-      "periodSessions": 582,
-      "periodPageViews": 1008,
+      "periodUsers": 353,
+      "periodSessions": 512,
+      "periodPageViews": 881,
       "months": [
         {
           "month": "2025-12",
@@ -1593,10 +1593,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 122,
-      "periodUsers": 122,
-      "periodSessions": 280,
-      "periodPageViews": 670,
+      "totalUsers": 132,
+      "periodUsers": 132,
+      "periodSessions": 302,
+      "periodPageViews": 751,
       "months": [
         {
           "month": "2026-07",
@@ -1605,20 +1605,20 @@
         },
         {
           "month": "2026-08",
-          "newUsers": 12,
-          "cumulativeUsers": 80
+          "newUsers": 19,
+          "cumulativeUsers": 87
         }
       ],
       "countries": [
         {
           "code": "US",
           "name": "United States",
-          "users": 49
+          "users": 55
         },
         {
           "code": "IN",
           "name": "India",
-          "users": 9
+          "users": 10
         },
         {
           "code": "AU",
@@ -1628,7 +1628,7 @@
         {
           "code": "DE",
           "name": "Germany",
-          "users": 5
+          "users": 6
         },
         {
           "code": "TR",
@@ -1646,6 +1646,11 @@
           "users": 4
         },
         {
+          "code": "IT",
+          "name": "Italy",
+          "users": 4
+        },
+        {
           "code": "EG",
           "name": "Egypt",
           "users": 3
@@ -1653,11 +1658,6 @@
         {
           "code": "GB",
           "name": "United Kingdom",
-          "users": 3
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
           "users": 3
         },
         {
@@ -1721,6 +1721,11 @@
           "users": 1
         },
         {
+          "code": "CL",
+          "name": "Chile",
+          "users": 1
+        },
+        {
           "code": "CR",
           "name": "Costa Rica",
           "users": 1
@@ -1771,6 +1776,11 @@
           "users": 1
         },
         {
+          "code": "PK",
+          "name": "Pakistan",
+          "users": 1
+        },
+        {
           "code": "PL",
           "name": "Poland",
           "users": 1
@@ -1803,10 +1813,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 51,
-      "periodUsers": 51,
-      "periodSessions": 98,
-      "periodPageViews": 222,
+      "totalUsers": 52,
+      "periodUsers": 52,
+      "periodSessions": 104,
+      "periodPageViews": 236,
       "months": [
         {
           "month": "2026-07",
@@ -1815,8 +1825,8 @@
         },
         {
           "month": "2026-08",
-          "newUsers": 1,
-          "cumulativeUsers": 12
+          "newUsers": 2,
+          "cumulativeUsers": 13
         }
       ],
       "countries": [
@@ -1881,6 +1891,11 @@
           "users": 1
         },
         {
+          "code": "BE",
+          "name": "Belgium",
+          "users": 1
+        },
+        {
           "code": "ES",
           "name": "Spain",
           "users": 1
@@ -1928,10 +1943,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 40,
-      "periodUsers": 40,
-      "periodSessions": 54,
-      "periodPageViews": 127,
+      "totalUsers": 41,
+      "periodUsers": 41,
+      "periodSessions": 56,
+      "periodPageViews": 131,
       "months": [
         {
           "month": "2026-07",
@@ -1940,8 +1955,8 @@
         },
         {
           "month": "2026-08",
-          "newUsers": 3,
-          "cumulativeUsers": 40
+          "newUsers": 4,
+          "cumulativeUsers": 41
         }
       ],
       "countries": [
@@ -1956,6 +1971,11 @@
           "users": 3
         },
         {
+          "code": "US",
+          "name": "United States",
+          "users": 2
+        },
+        {
           "code": "JP",
           "name": "Japan",
           "users": 1
@@ -1968,11 +1988,6 @@
         {
           "code": "NL",
           "name": "Netherlands",
-          "users": 1
-        },
-        {
-          "code": "US",
-          "name": "United States",
           "users": 1
         },
         {
@@ -2081,10 +2096,10 @@
         ]
       },
       "trackingStartDate": "2026-07-12",
-      "totalUsers": 78,
-      "periodUsers": 78,
-      "periodSessions": 111,
-      "periodPageViews": 115,
+      "totalUsers": 88,
+      "periodUsers": 88,
+      "periodSessions": 136,
+      "periodPageViews": 152,
       "months": [
         {
           "month": "2026-07",
@@ -2093,30 +2108,30 @@
         },
         {
           "month": "2026-08",
-          "newUsers": 7,
-          "cumulativeUsers": 59
+          "newUsers": 17,
+          "cumulativeUsers": 69
         }
       ],
       "countries": [
         {
-          "code": "CN",
-          "name": "China",
-          "users": 16
-        },
-        {
           "code": "US",
           "name": "United States",
-          "users": 16
+          "users": 18
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 17
         },
         {
           "code": "AU",
           "name": "Australia",
-          "users": 13
+          "users": 14
         },
         {
           "code": "DE",
           "name": "Germany",
-          "users": 8
+          "users": 9
         },
         {
           "code": "SG",
@@ -2126,12 +2141,17 @@
         {
           "code": "NL",
           "name": "Netherlands",
-          "users": 5
+          "users": 6
         },
         {
           "code": "JP",
           "name": "Japan",
           "users": 3
+        },
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "users": 2
         },
         {
           "code": "CA",
@@ -2146,6 +2166,11 @@
         {
           "code": "IE",
           "name": "Ireland",
+          "users": 2
+        },
+        {
+          "code": "RU",
+          "name": "Russia",
           "users": 2
         },
         {
@@ -2287,18 +2312,28 @@
         ]
       },
       "trackingStartDate": "2026-07-12",
-      "totalUsers": 24,
-      "periodUsers": 24,
-      "periodSessions": 38,
-      "periodPageViews": 60,
+      "totalUsers": 26,
+      "periodUsers": 26,
+      "periodSessions": 42,
+      "periodPageViews": 66,
       "months": [
         {
           "month": "2026-07",
           "newUsers": 16,
           "cumulativeUsers": 16
+        },
+        {
+          "month": "2026-08",
+          "newUsers": 1,
+          "cumulativeUsers": 17
         }
       ],
       "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 4
+        },
         {
           "code": "AU",
           "name": "Australia",
@@ -2310,18 +2345,13 @@
           "users": 3
         },
         {
-          "code": "US",
-          "name": "United States",
+          "code": "DE",
+          "name": "Germany",
           "users": 3
         },
         {
           "code": "BR",
           "name": "Brazil",
-          "users": 2
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
           "users": 2
         },
         {

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-07T22:04:14Z",
+  "generatedAt": "2026-08-07T22:21:24Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
   "totalUsers": 62676,
-  "periodUsers": 3471,
-  "periodSessions": 4632,
-  "periodPageViews": 8670,
+  "periodUsers": 3474,
+  "periodSessions": 4635,
+  "periodPageViews": 8673,
   "months": [
     {
       "month": "2023-05",
@@ -204,8 +204,8 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 673,
-      "cumulativeUsers": 63702
+      "newUsers": 676,
+      "cumulativeUsers": 63705
     }
   ],
   "countries": [
@@ -222,7 +222,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 7031
+      "users": 7033
     },
     {
       "code": "AU",

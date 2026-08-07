@@ -85,7 +85,7 @@ docker&lt;/p&gt;
  &lt;li&gt;&lt;a href="#build-the-example-openrecon-and-fire-packages"&gt;Build the example OpenRecon and FIRE packages&lt;/a&gt;&lt;/li&gt;
  &lt;/ul&gt;
  &lt;/li&gt;
- &lt;li&gt;&lt;a href="#4-create-the-neurocontainer-recipe"&gt;4. Create the Neurocontainer recipe&lt;/a&gt;&lt;/li&gt;
+ &lt;li&gt;&lt;a href="#4-create-a-new-neurocontainer-recipe"&gt;4. Create a new Neurocontainer recipe&lt;/a&gt;&lt;/li&gt;
  &lt;li&gt;&lt;a href="#5-validate-build-and-test-locally"&gt;5. Validate, build, and test locally&lt;/a&gt;
  &lt;ul&gt;
  &lt;li&gt;&lt;a href="#test-the-application-through-the-mrd-server"&gt;Test the application through the MRD server&lt;/a&gt;&lt;/li&gt;

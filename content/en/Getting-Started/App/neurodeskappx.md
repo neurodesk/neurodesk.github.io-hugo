@@ -35,7 +35,7 @@ NeurodeskAppX does not require admin access. An administrator may still need to 
 
 ## Download NeurodeskAppX
 
-The latest release is **v0.8.0**. These links resolve through GitHub's latest release.
+Use the links below to download the latest release for your platform.
 
 {{< tabpane text=true >}}
 {{% tab header="macOS" %}}
@@ -113,9 +113,9 @@ To use JupyterLab:
 
 JupyterLab runs as a systemd service inside Neurodesktop. You can close the progress terminal after the browser opens. The service continues running until NeurodeskAppX shuts down, and clicking the icon again reopens the same session.
 
-## Performance and updates in v0.8.0
+## Downloads and image updates
 
-Version 0.8.0 makes Neurodesktop downloads and updates faster and more reliable:
+NeurodeskAppX is designed to make large Neurodesktop downloads and updates faster and more reliable:
 
 - The desktop image is stored compressed, reducing the disk space it uses.
 - Updates reuse unchanged data from the installed image, so large layers do not need to be downloaded again in full.
@@ -124,7 +124,7 @@ Version 0.8.0 makes Neurodesktop downloads and updates faster and more reliable:
 - Disk-space checks include the image, indexes, temporary update data, and required working space.
 - NeurodeskAppX selects a responsive CVMFS mirror automatically and keeps a host-side cache of up to 5 GiB, improving subsequent tool launches.
 
-These optimizations use standard OCI images and registries. See the [v0.8.0 release notes](https://github.com/tinyrange/vmsh/releases/tag/v0.8.0) for the complete list of changes.
+These optimizations use standard OCI images and registries. See the [latest release notes](https://github.com/tinyrange/vmsh/releases/latest) for recent changes.
 
 ## Data and installation modes
 

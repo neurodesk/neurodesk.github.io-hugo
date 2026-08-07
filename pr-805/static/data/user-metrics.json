@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-07T21:48:08Z",
+  "generatedAt": "2026-08-07T22:04:14Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
   "totalUsers": 62676,
-  "periodUsers": 3470,
+  "periodUsers": 3471,
   "periodSessions": 4632,
-  "periodPageViews": 8669,
+  "periodPageViews": 8670,
   "months": [
     {
       "month": "2023-05",
@@ -204,8 +204,8 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 672,
-      "cumulativeUsers": 63701
+      "newUsers": 673,
+      "cumulativeUsers": 63702
     }
   ],
   "countries": [

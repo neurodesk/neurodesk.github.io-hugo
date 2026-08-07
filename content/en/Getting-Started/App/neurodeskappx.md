@@ -11,7 +11,7 @@ description: >
   Run Neurodesktop without admin access, Docker, or Podman
 ---
 
-NeurodeskAppX runs Neurodesktop without Docker, Podman, or administrator privileges. Run it from any writable folder or keep it entirely within your user profile.
+NeurodeskAppX runs Neurodesktop without Docker, Podman, or administrator privileges. It is a standalone application that can run from any writable folder.
 
 It uses [vmsh and TinyRange](https://github.com/tinyrange/vmsh) internally; you do not need to install or configure them separately.
 
@@ -19,7 +19,7 @@ It uses [vmsh and TinyRange](https://github.com/tinyrange/vmsh) internally; you 
 If you have admin/root access and can install a container engine, use the [standard Neurodesk App](../neurodeskapp/) instead.
 {{% /alert %}}
 
-## System requirements
+## Before you begin
 
 | Operating system | Supported hardware | Virtualization requirement |
 |---|---|---|
@@ -27,31 +27,31 @@ If you have admin/root access and can install a container engine, use the [stand
 | Windows | x86-64 (Intel or AMD) | Windows Hypervisor Platform enabled |
 | Linux | x86-64 (Intel or AMD) | KVM with user access to `/dev/kvm` |
 
-NeurodeskAppX assigns 8 GB of memory to Neurodesktop, so the computer needs additional memory for its host operating system. The welcome screen checks virtualization and disk space before downloading anything.
+By default, NeurodeskAppX assigns 8 GB of memory to Neurodesktop. Your computer also needs enough memory for the host operating system. NeurodeskAppX checks virtualization support and available disk space before it downloads the desktop image.
 
 {{% alert color="warning" %}}
 NeurodeskAppX does not require admin access. An administrator may still need to enable Windows Hypervisor Platform or grant your Linux account access to `/dev/kvm`.
 {{% /alert %}}
 
-## Download and run
+## Download NeurodeskAppX
 
-Download the latest NeurodeskAppX release (currently v0.8.0) for your platform.
+The latest release is **v0.8.0**. These links resolve through GitHub's latest release.
 
 {{< tabpane text=true >}}
 {{% tab header="macOS" %}}
 
-1. [Download NeurodeskAppX for Apple Silicon macOS](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_darwin_arm64.zip).
+1. [Download NeurodeskAppX for Apple Silicon](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_darwin_arm64.zip).
 2. Double-click the ZIP file to extract `NeurodeskAppX.app`.
-3. For a user-profile installation, move the app to `~/Applications`. Otherwise, leave it in any folder you control.
-4. Open `NeurodeskAppX.app`.
+3. Move the app to `~/Applications`, or leave it in another folder you can write to.
+4. Double-click `NeurodeskAppX.app` to open it.
 
 The macOS app is signed and notarized. It requires macOS 15 or newer and does not support Intel Macs.
 
 {{% /tab %}}
 {{% tab header="Windows" %}}
 
-1. [Download NeurodeskAppX for x86-64 Windows](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_windows_amd64.exe).
-2. Before the first run, optionally move the `.exe` to a folder in your user profile, such as `C:\Users\<username>\Applications\NeurodeskAppX`.
+1. [Download NeurodeskAppX for Windows](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_windows_amd64.exe).
+2. Optionally move the `.exe` to a folder in your user profile, such as `C:\Users\<username>\Applications\NeurodeskAppX`.
 3. Double-click the `.exe` to start it.
 
 NeurodeskAppX does not currently support Windows on ARM.
@@ -59,15 +59,15 @@ NeurodeskAppX does not currently support Windows on ARM.
 {{% /tab %}}
 {{% tab header="Linux" %}}
 
-1. [Download NeurodeskAppX for x86-64 Linux](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_linux_amd64).
-2. Make it executable and run it from the download folder:
+1. [Download NeurodeskAppX for Linux](https://github.com/tinyrange/vmsh/releases/latest/download/NeurodeskAppX_v0.8.0_linux_amd64).
+2. Make the downloaded file executable, then run it:
 
    ```bash
    chmod +x NeurodeskAppX_v0.8.0_linux_amd64
    ./NeurodeskAppX_v0.8.0_linux_amd64
    ```
 
-Alternatively, move it to your user profile:
+To make the command available from your user profile instead:
 
 ```bash
 mkdir -p ~/.local/bin
@@ -79,54 +79,60 @@ chmod +x ~/.local/bin/neurodeskappx
 {{% /tab %}}
 {{< /tabpane >}}
 
-Download the [latest checksums](https://github.com/tinyrange/vmsh/releases/latest/download/checksums.txt), or see the [latest vmsh release](https://github.com/tinyrange/vmsh/releases/latest) for release notes and every available artifact.
+You can verify the download using the [latest checksums](https://github.com/tinyrange/vmsh/releases/latest/download/checksums.txt). See the [latest release page](https://github.com/tinyrange/vmsh/releases/latest) for release notes and all available downloads.
 
-## What's new in v0.8.0
+## Start NeurodeskAppX
 
-NeurodeskAppX v0.8.0 reduces both startup time and the amount of data needed for image updates:
+When NeurodeskAppX opens, the welcome screen checks:
 
-- Neurodesk tools are served through a persistent host-side CVMFS cache. NeurodeskAppX tests the configured mirrors before boot, selects a responsive mirror automatically, and keeps the cache bounded to 5 GiB.
-- The Neurodesktop image remains compatible with standard OCI registries, but is stored compressed on disk. Updates reuse unchanged compressed ranges from the existing image instead of downloading complete large layers again.
-- While the current desktop is running, a new image can be downloaded and verified in the background, then activated atomically on the next start. The existing working image remains available until the replacement is ready.
-- Downloads run concurrently and display continuous transfer progress. Disk-space checks account for the compressed download, image indexes, temporary update data, and working headroom.
-- The **Advanced** section lets you adjust memory and vCPU settings within the resources available on the host, and keeps those choices for later launches.
+- **Virtualization:** Confirms that the computer can run a hardware-accelerated virtual machine. If this check fails, Windows Hypervisor Platform may be disabled, or your Linux account may not have access to `/dev/kvm`.
+- **Disk space:** Confirms that the selected data location has enough space for the compressed image, indexes, update data, and working space.
+- **Desktop image:** Checks whether the Neurodesktop image is installed and up to date. Before the first launch, this check shows the download size and estimated time.
+- **Virtual machine manager:** Checks for a newer NeurodeskAppX release. If this online check is unavailable, you can still start an installed desktop.
 
-The full release also improves persistent-home recovery and filesystem performance used by SSH and VS Code Remote SSH. See the [v0.8.0 release notes](https://github.com/tinyrange/vmsh/releases/tag/v0.8.0) for the complete list.
+Before starting, you can change the following options:
 
-## Welcome screen and first run
-
-The welcome screen runs four checks before Neurodesktop starts:
-
-1. **Virtualization** verifies that the system can start a hardware-accelerated virtual machine. A failure usually means Windows Hypervisor Platform is disabled or the Linux user cannot access `/dev/kvm`.
-2. **Disk space** verifies that the application-data location has room for the compressed image, its indexes, temporary update data, and working headroom. Selecting **System install** changes the location being used.
-3. **Desktop image** checks whether the Neurodesktop image is installed and current. Before the first launch, it shows the download size and estimated time.
-4. **Virtual machine manager** checks for a newer NeurodeskAppX release. If this online check is unavailable, an installed desktop can still start.
-
-The available options are:
-
-- **SSH access:** Adds a managed SSH entry. While NeurodeskAppX is running, connect with `ssh neurodesk`.
-- **System install:** Stores application data in your user cache. Leave it unchecked for portable mode. Neither choice requires admin access.
-- **Shared folder:** Chooses the host folder available inside Neurodesktop. It defaults to `~/neurodesktop-storage`, the same folder used by the standard Neurodesk App.
+- **SSH access:** Adds a managed SSH entry so you can run `ssh neurodesk` while NeurodeskAppX is open.
+- **System install:** Stores application data in your user cache. Leave this off to keep the data beside the application in portable mode. Neither option requires administrator access.
+- **Shared folder:** Selects the host folder available inside Neurodesktop. The default is `~/neurodesktop-storage`, which is also used by the standard Neurodesk App.
+- **Advanced:** Lets you change the memory and vCPU allocation. NeurodeskAppX remembers these settings for later launches.
 
 Once the required checks pass, select **Download & start**, **Start NeurodeskAppX**, or **Update & start**, depending on the displayed state. Select **Skip** to start without applying an available update.
 
-The initial download and image preparation take longer than subsequent launches. Closing the NeurodeskAppX window shuts down the virtual machine.
+The first launch takes longer because NeurodeskAppX must download and prepare the desktop image. Later launches reuse the local image. Closing the NeurodeskAppX window shuts down the virtual machine.
 
 ## Start JupyterLab
 
-NeurodeskAppX starts directly in the native Neurodesktop environment. JupyterLab does not run in the background unless you request it.
+NeurodeskAppX opens directly into the Neurodesktop graphical environment. JupyterLab does not start automatically.
 
-To start it, double-click the **JupyterLab** icon on the Neurodesktop. A terminal displays startup progress while the systemd service starts. Once JupyterLab is ready, NeurodeskAppX forwards its port and opens it in your host web browser automatically.
+To use JupyterLab:
 
-You can close the progress terminal after the browser opens; JupyterLab continues to run inside Neurodesktop until the virtual machine shuts down. Clicking the icon again reopens the already-running JupyterLab session.
+1. Double-click the **JupyterLab** icon on the desktop.
+2. Keep the progress terminal open while JupyterLab starts.
+3. When JupyterLab is ready, NeurodeskAppX opens it in your host web browser.
+
+JupyterLab runs as a systemd service inside Neurodesktop. You can close the progress terminal after the browser opens. The service continues running until NeurodeskAppX shuts down, and clicking the icon again reopens the same session.
+
+## Performance and updates in v0.8.0
+
+Version 0.8.0 makes Neurodesktop downloads and updates faster and more reliable:
+
+- The desktop image is stored compressed, reducing the disk space it uses.
+- Updates reuse unchanged data from the installed image, so large layers do not need to be downloaded again in full.
+- NeurodeskAppX can download and verify a new image in the background while you continue using the current desktop. On a later start, you can apply the verified image without waiting for it to download.
+- Multiple downloads run at the same time, with continuous progress and transfer-rate information.
+- Disk-space checks include the image, indexes, temporary update data, and required working space.
+- NeurodeskAppX selects a responsive CVMFS mirror automatically and keeps a host-side cache of up to 5 GiB, improving subsequent tool launches.
+
+These optimizations use standard OCI images and registries. See the [v0.8.0 release notes](https://github.com/tinyrange/vmsh/releases/tag/v0.8.0) for the complete list of changes.
 
 ## Data and installation modes
 
 ### Shared data
 
-Inside NeurodeskAppX, the shared host folder is available at `/neurodesktop-storage` and through the home-directory link `/home/jovyan/neurodesktop-storage`. The runtime mounts it at `/vmsh-neurodesktop-storage`, and the image provides the two standard links.
+Inside NeurodeskAppX, the shared host folder is available at `/neurodesktop-storage` and `/home/jovyan/neurodesktop-storage`. The underlying mount is `/vmsh-neurodesktop-storage`.
 
-No extra configuration is needed to share the default folder with the standard Neurodesk App. If that app uses a custom storage location, select the same host folder in NeurodeskAppX and ensure your account can read and write it. The standard App's optional **Additional Directory** at `/home/jovyan/data` is separate.
+No extra configuration is needed to share the default folder with the standard Neurodesk App. If the standard App uses a custom storage location, select the same folder in NeurodeskAppX and make sure your account can read and write it. The standard App's optional **Additional Directory**, mounted at `/home/jovyan/data`, is separate.
 
 Save important datasets and results in the shared folder so they remain independent of the app and its downloaded desktop image. See [Data Storage](/getting-started/neurodesktop/storage/#local-storage) for more guidance.
 
@@ -134,6 +140,6 @@ Save important datasets and results in the shared folder so they remain independ
 
 Both modes run without admin/root access:
 
-- **Portable mode (default):** On Windows and Linux, downloaded data is stored in a `NeurodeskAppX-data` directory beside the app. Keep that directory with the executable when moving the portable installation.
-- **System install:** Downloaded data is stored in your user cache instead of beside the executable. The app remains a standalone file that you can place anywhere within your user profile.
-- **macOS:** Application data is stored in a user cache in both modes because an app bundle or its containing folder may not be writable.
+- **Portable mode (default):** On Windows and Linux, downloaded data is stored in a `NeurodeskAppX-data` folder beside the application. Move this folder with the executable if you relocate NeurodeskAppX.
+- **System install:** Downloaded data is stored in your user cache. The application itself remains a standalone file and can be placed anywhere in your user profile.
+- **macOS:** Application data is always stored in your user cache because the app bundle or its containing folder may not be writable.

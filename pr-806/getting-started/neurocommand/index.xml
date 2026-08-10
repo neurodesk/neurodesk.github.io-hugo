@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Neurocommand on Neurodesk</title><link>https://neurodesk.github.io/pr-806/getting-started/neurocommand/</link><description>Recent content in Neurocommand on Neurodesk</description><generator>Hugo</generator><language>en</language><atom:link href="https://neurodesk.github.io/pr-806/getting-started/neurocommand/index.xml" rel="self" type="application/rss+xml"/><item><title>Linux and HPC</title><link>https://neurodesk.github.io/pr-806/getting-started/neurocommand/linux-and-hpc/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-806/getting-started/neurocommand/linux-and-hpc/</guid><description>&lt;h2 id="ways-of-using-neurocommand-in-linux-and-hpc"&gt;Ways of using Neurocommand in Linux and HPC:&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;You can use the module files for Neurocontainers directly via CVMFS: &lt;a href="https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/" target="_blank" rel="noopener"&gt;https://neurodesk.org/docs/getting-started/neurocontainers/cvmfs/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;or you can install Neurocommand as described here:&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="requirements"&gt;Requirements:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;python 3.6+ &lt;a href="https://www.anaconda.com/docs/getting-started/miniconda/install#linux-terminal-installer" target="_blank" rel="noopener"&gt;https://www.anaconda.com/docs/getting-started/miniconda/install#linux-terminal-installer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;singularity &lt;a href="https://docs.sylabs.io/guides/3.5/user-guide/quick_start.html" target="_blank" rel="noopener"&gt;https://docs.sylabs.io/guides/3.5/user-guide/quick_start.html&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;git&lt;/li&gt;
+&lt;li&gt;lmod &lt;a href="https://lmod.readthedocs.io/en/latest/" target="_blank" rel="noopener"&gt;https://lmod.readthedocs.io/en/latest/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+**On HPC**, you will likely have lmod and Singularity already installed - check with your sysadmin
+&lt;/div&gt;
+
+&lt;h2 id="setup-instructions"&gt;Setup Instructions:&lt;/h2&gt;
+&lt;h3 id="install-command-line-eg-running-on-linux-or-hpc"&gt;&lt;strong&gt;Install command line&lt;/strong&gt; (e.g. running on Linux or HPC)&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Load singularity
+For optimal performance, ensure you are using Singularity version 3.x:&lt;/li&gt;
+&lt;/ol&gt;
+
+
+
+&lt;div class="highlight"&gt;
+ &lt;div class="highlight"&gt;&lt;pre tabindex="0" style="background-color:#f7f7f7;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load singularity/3.5.0
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#or&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load singularity
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#57606a"&gt;#or &lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;module load apptainer&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;If this doens&amp;rsquo;t work it might already be loaded. Just run &lt;code&gt;singularity&lt;/code&gt; and check.&lt;/p&gt;</description></item><item><title>Windows</title><link>https://neurodesk.github.io/pr-806/getting-started/neurocommand/windows/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-806/getting-started/neurocommand/windows/</guid><description>&lt;h2 id="wsl-w-ubuntu--lxde"&gt;WSL (w/ Ubuntu + LXDE)&lt;/h2&gt;
+&lt;p&gt;For more information on WSL: &lt;a href="https://docs.microsoft.com/en-us/windows/wsl" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="setting-up"&gt;Setting up&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Setup WSL2 using the following instructions &lt;em&gt;(Ubuntu 18.04 recommended)&lt;/em&gt;&lt;br&gt;
+&lt;a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank" rel="noopener"&gt;https://docs.microsoft.com/en-us/windows/wsl/install-win10&lt;/a&gt;
+&lt;em&gt;Proceed until a Ubuntu bash shell is available from the Windows Host&lt;/em&gt;&lt;br&gt;
+&lt;em&gt;Run the remaining commands in the Bash shell&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;sudo apt-get install lxde&lt;/code&gt; to install LXDE desktop in WSL&lt;/li&gt;
+&lt;li&gt;Reboot&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;sudo apt-get install xrdp&lt;/code&gt; to install XRDP in WSL&lt;/li&gt;
+&lt;li&gt;Open &lt;code&gt;/etc/xrdp/xrdp.ini&lt;/code&gt;
+Change &lt;code&gt;port=3389&lt;/code&gt; to &lt;code&gt;port=3390&lt;/code&gt; and save&lt;/li&gt;
+&lt;li&gt;Run &lt;code&gt;echo startlxde &amp;gt; ~/.xsession&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id="running"&gt;Running&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;code&gt;sudo service xrdp start&lt;/code&gt; to start xrdp server&lt;/li&gt;
+&lt;li&gt;Open Microsoft Remote Desktop Connection in Windows host&lt;/li&gt;
+&lt;li&gt;Connect to &lt;code&gt;localhost:3390&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;In the next login page, leave Session as &lt;code&gt;Xorg&lt;/code&gt;. Enter your WSL username and password and click &lt;code&gt;OK&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;This should open an LXDE Linux Desktop environment. Follow &lt;a href="https://neurodesk.github.io/pr-806/docs/getting-started/neurocommand/linux"&gt;Linux guide&lt;/a&gt; from here on&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>PyNeurodesk</title><link>https://neurodesk.github.io/pr-806/getting-started/neurocommand/pyneurodesk/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-806/getting-started/neurocommand/pyneurodesk/</guid><description>&lt;p&gt;PyNeurodesk is the Python interface to Neurodesk containers. It lets you search for containers, start a local container runtime, run commands from Python, and load Neurodesk tools into an interactive shell.&lt;/p&gt;
+&lt;p&gt;Use PyNeurodesk when you want to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;call Neurodesk tools from a Python script or notebook&lt;/li&gt;
+&lt;li&gt;avoid managing container paths by hand&lt;/li&gt;
+&lt;li&gt;load tools such as &lt;code&gt;niimath&lt;/code&gt; into your terminal with &lt;code&gt;nd load&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;connect to an existing Neurodesk container daemon&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class="alert alert-info" role="alert"&gt;
+
+
+PyNeurodesk is installed from the Python package named `neurodesk`. After installation, both `import neurodesk` and `import pyneurodesk` work.
+&lt;/div&gt;
+
+&lt;h2 id="requirements"&gt;Requirements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Python 3.9 or newer&lt;/li&gt;
+&lt;li&gt;a machine that can run the Neurodesk container daemon&lt;/li&gt;
+&lt;li&gt;internet access for the first download of a container, Linux kernel, and emulator files&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Live container execution depends on host virtualization support. On Linux systems this usually means KVM needs to be available. If you are on an HPC system, check with your system administrator before using PyNeurodesk on compute nodes.&lt;/p&gt;</description></item><item><title>Visual Studio Code</title><link>https://neurodesk.github.io/pr-806/getting-started/neurocommand/visual-studio-code/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-806/getting-started/neurocommand/visual-studio-code/</guid><description>&lt;p&gt;The following guide is for connecting to Neurodesktop using a VS Code installation running on your host machine.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Please see additional instructions below if Neurodesktop is running remotely (i.e. Cloud, HPC, VM)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="pre-requisites"&gt;Pre-requisites&lt;/h2&gt;
+&lt;!-- markdown-link-check-disable --&gt;
+&lt;p&gt;Visual Studio Code &lt;em&gt;(&lt;a href="https://code.visualstudio.com" target="_blank" rel="noopener"&gt;https://code.visualstudio.com&lt;/a&gt;)&lt;/em&gt; installed on your host. Standalone version should work fine
+Install the following VS Code extension:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Dev Containers ms-vscode-remote.remote-containers from Microsoft&lt;/li&gt;
+&lt;/ul&gt;
+&lt;!-- markdown-link-check-enable --&gt;
+&lt;h2 id="connecting-to-neurodesktop"&gt;Connecting to Neurodesktop&lt;/h2&gt;
+&lt;p&gt;Start Neurodesk through the Neurodeskapp or through a docker command.
+Open VS Code and open the Remote Explorer. Then Attach to the running Neurodesktop container.&lt;/p&gt;</description></item></channel></rss>

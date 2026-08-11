@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-11T17:15:09Z",
+  "generatedAt": "2026-08-11T19:42:49Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 62945,
-  "periodUsers": 3234,
-  "periodSessions": 4393,
-  "periodPageViews": 7250,
+  "totalUsers": 62954,
+  "periodUsers": 3237,
+  "periodSessions": 4397,
+  "periodPageViews": 7263,
   "months": [
     {
       "month": "2023-05",
@@ -204,8 +204,8 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 970,
-      "cumulativeUsers": 63999
+      "newUsers": 973,
+      "cumulativeUsers": 64002
     }
   ],
   "countries": [
@@ -222,7 +222,7 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 7136
+      "users": 7138
     },
     {
       "code": "AU",
@@ -317,7 +317,7 @@
     {
       "code": "VN",
       "name": "Vietnam",
-      "users": 488
+      "users": 489
     },
     {
       "code": "PL",
@@ -407,7 +407,7 @@
     {
       "code": "ZA",
       "name": "South Africa",
-      "users": 152
+      "users": 153
     },
     {
       "code": "CL",

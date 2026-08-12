@@ -836,7 +836,7 @@ The docker installation will reboot your computer a few times. There might be wa
  id="tabs-00-01" role="tabpanel" aria-labelled-by="tabs-00-01-tab" tabindex="0"&gt;
  &lt;p&gt;Go to &lt;strong&gt;Start Menu &amp;gt; Settings &amp;gt; Apps&lt;/strong&gt; and uninstall Neurodesk App.&lt;/p&gt;
 &lt;p&gt;To remove application cache, delete &lt;code&gt;C:\Users\&amp;lt;username&amp;gt;\AppData\Roaming\neurodeskapp&lt;/code&gt;. The AppData directory is hidden &amp;ndash; enable hidden items in Windows Explorer under &lt;strong&gt;View &amp;gt; Show &amp;gt; Hidden Items&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>Update tool in Neurodesk</title><link>https://neurodesk.github.io/pr-807/developers/new_tools/update_tool/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-807/developers/new_tools/update_tool/</guid><description>&lt;p&gt;Updating an existing container is quite easy with this new build system.&lt;/p&gt;
-&lt;p&gt;Here is a step-by-step on how to procede by modifying the .yaml file. It is also possible to edit the containers by using our newly released web browser UI : &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener"&gt;https://neurodesk.org/neurocontainers-ui/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Here is a step-by-step on how to procede by modifying the .yaml file. It is also possible to edit the containers by using our web browser UI: &lt;a href="https://neurodesk.org/neurocontainers-ui/" target="_blank" rel="noopener"&gt;https://neurodesk.org/neurocontainers-ui/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;There&amp;rsquo;s a &lt;a href="#detailled-version"&gt;detailled version&lt;/a&gt; below including screenshots and an example.&lt;/em&gt;
 &lt;br&gt;&lt;/br&gt;&lt;/p&gt;
 &lt;hr&gt;
@@ -844,7 +844,7 @@ The docker installation will reboot your computer a few times. There might be wa
 &lt;ol&gt;
 &lt;li&gt;Access the &lt;a href="https://github.com/neurodesk/neurocontainers" target="_blank" rel="noopener"&gt;Neurodesk Containers repository&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Fork the repository&lt;/li&gt;
-&lt;li&gt;Using your preferred development environment (such as VS Code locally or GitHub Codespaces), make changes to the desired container.&lt;/li&gt;
+&lt;li&gt;Set up Neurocontainers in your preferred development environment, such as VS Code locally or GitHub Codespaces, then make changes to the desired container.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;div style="margin-left: 2em;"&gt;
 &lt;p&gt;Each tool has its own folder inside the &lt;code&gt;recipes/&lt;/code&gt; directory, and inside that folder, you will find the corresponding &lt;code&gt;build.yaml&lt;/code&gt; file.&lt;/p&gt;</description></item><item><title>How to cite us</title><link>https://neurodesk.github.io/pr-807/overview/how-to-cite-us/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://neurodesk.github.io/pr-807/overview/how-to-cite-us/</guid><description>&lt;p&gt;If you used Neurodesk in your research or teaching, please cite our main paper and the relevant containerized tools to ensure reproducibility and proper attribution.&lt;/p&gt;

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-11T19:42:49Z",
+  "generatedAt": "2026-08-12T00:02:35Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 62954,
-  "periodUsers": 3237,
-  "periodSessions": 4397,
-  "periodPageViews": 7263,
+  "totalUsers": 62988,
+  "periodUsers": 3248,
+  "periodSessions": 4424,
+  "periodPageViews": 7286,
   "months": [
     {
       "month": "2023-05",
@@ -204,30 +204,30 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 973,
-      "cumulativeUsers": 64002
+      "newUsers": 984,
+      "cumulativeUsers": 64013
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "users": 14566
+      "users": 14568
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 9832
+      "users": 9834
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 7138
+      "users": 7142
     },
     {
       "code": "AU",
       "name": "Australia",
-      "users": 5868
+      "users": 5870
     },
     {
       "code": "DE",
@@ -1080,7 +1080,7 @@
       "trackingStartDate": "2025-12-18",
       "totalUsers": 2912,
       "periodUsers": 235,
-      "periodSessions": 345,
+      "periodSessions": 346,
       "periodPageViews": 609,
       "months": [
         {
@@ -1825,8 +1825,8 @@
       "trackingStartDate": "2026-07-08",
       "totalUsers": 56,
       "periodUsers": 49,
-      "periodSessions": 106,
-      "periodPageViews": 243,
+      "periodSessions": 107,
+      "periodPageViews": 245,
       "months": [
         {
           "month": "2026-07",
@@ -1953,10 +1953,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 46,
-      "periodUsers": 39,
-      "periodSessions": 51,
-      "periodPageViews": 121,
+      "totalUsers": 47,
+      "periodUsers": 40,
+      "periodSessions": 52,
+      "periodPageViews": 124,
       "months": [
         {
           "month": "2026-07",
@@ -1965,15 +1965,15 @@
         },
         {
           "month": "2026-08",
-          "newUsers": 9,
-          "cumulativeUsers": 46
+          "newUsers": 10,
+          "cumulativeUsers": 47
         }
       ],
       "countries": [
         {
           "code": "AU",
           "name": "Australia",
-          "users": 34
+          "users": 35
         },
         {
           "code": "IN",
@@ -2118,8 +2118,8 @@
       "trackingStartDate": "2026-07-12",
       "totalUsers": 102,
       "periodUsers": 100,
-      "periodSessions": 152,
-      "periodPageViews": 175,
+      "periodSessions": 153,
+      "periodPageViews": 177,
       "months": [
         {
           "month": "2026-07",

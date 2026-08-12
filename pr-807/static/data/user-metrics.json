@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-08-12T00:02:35Z",
+  "generatedAt": "2026-08-12T00:52:48Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
   "totalUsers": 62988,
-  "periodUsers": 3248,
-  "periodSessions": 4424,
-  "periodPageViews": 7286,
+  "periodUsers": 3256,
+  "periodSessions": 4446,
+  "periodPageViews": 7305,
   "months": [
     {
       "month": "2023-05",
@@ -204,20 +204,20 @@
     },
     {
       "month": "2026-08",
-      "newUsers": 984,
-      "cumulativeUsers": 64013
+      "newUsers": 992,
+      "cumulativeUsers": 64021
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "users": 14568
+      "users": 14577
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 9834
+      "users": 9835
     },
     {
       "code": "SG",
@@ -2028,10 +2028,10 @@
         ]
       },
       "trackingStartDate": "2026-07-11",
-      "totalUsers": 29,
-      "periodUsers": 27,
-      "periodSessions": 41,
-      "periodPageViews": 76,
+      "totalUsers": 30,
+      "periodUsers": 28,
+      "periodSessions": 42,
+      "periodPageViews": 77,
       "months": [
         {
           "month": "2026-07",
@@ -2061,14 +2061,14 @@
           "users": 3
         },
         {
-          "code": "BR",
-          "name": "Brazil",
+          "code": "AT",
+          "name": "Austria",
           "users": 2
         },
         {
-          "code": "AT",
-          "name": "Austria",
-          "users": 1
+          "code": "BR",
+          "name": "Brazil",
+          "users": 2
         },
         {
           "code": "NL",
@@ -2118,8 +2118,8 @@
       "trackingStartDate": "2026-07-12",
       "totalUsers": 102,
       "periodUsers": 100,
-      "periodSessions": 153,
-      "periodPageViews": 177,
+      "periodSessions": 154,
+      "periodPageViews": 179,
       "months": [
         {
           "month": "2026-07",
@@ -2292,10 +2292,10 @@
         ]
       },
       "trackingStartDate": "2026-07-13",
-      "totalUsers": 21,
-      "periodUsers": 21,
-      "periodSessions": 40,
-      "periodPageViews": 54,
+      "totalUsers": 22,
+      "periodUsers": 22,
+      "periodSessions": 41,
+      "periodPageViews": 56,
       "months": [
         {
           "month": "2026-07",
@@ -2333,6 +2333,11 @@
           "code": "DE",
           "name": "Germany",
           "users": 2
+        },
+        {
+          "code": "AT",
+          "name": "Austria",
+          "users": 1
         },
         {
           "code": "AU",

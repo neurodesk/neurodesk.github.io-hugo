@@ -8,5 +8,5 @@ aliases:
 - /docs/getting-started/local/
 - /docs/getting-started/local
 description: >
-  For installing and using the Neurodesk App
+  For installing and using the Neurodesk App or portable NeurodeskAppX
 ---

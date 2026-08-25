@@ -5,11 +5,7 @@ weight: 1
 aliases:
 - /getting-started/local/neurodeskapp/
 - /getting-started/local/neurodeskapp
-- /getting-started/neurodesktop/portable/
-- /getting-started/neurodesktop/portable
 - /docs/getting-started/neurodesktop/neurodeskapp/
-- /docs/getting-started/neurodesktop/portable/
-- /docs/getting-started/neurodesktop/portable
 - /docs/getting-started/local/neurodeskapp/
 - /docs/getting-started/local/neurodeskapp
 - /docs/Getting-Started/Local/neurodeskapp
@@ -20,6 +16,10 @@ description: >
 ## Step 1: Download and install
 
 Download the Neurodesk App for your operating system, then follow the install instructions below.
+
+{{% alert color="info" %}}
+**No admin/root access?** Use [NeurodeskAppX](../neurodeskappx/) to run Neurodesktop without installing Docker or Podman.
+{{% /alert %}}
 
 {{< tabpane text=true >}}
 {{% tab header="macOS" %}}
@@ -94,9 +94,7 @@ Search for `Neurodesk-app` to install directly -- works on all operating systems
 
 ## Step 2: Set up a container engine
 
-The Neurodesk App needs a container engine to run neuroimaging tools. Which engine you use depends on whether you have admin (root) privileges on your system.
-
-<img src="{{< relurl "/static/docs/getting-started/neurodeskapp/engine-options.png" >}}" width="400" style="filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));" alt="Engine selection screen showing Docker, Podman, and TinyRange options"></br>
+The Neurodesk App needs a container engine to run neuroimaging tools. Docker is recommended, and Podman is also supported. Both generally require admin/root access for installation.
 
 {{< tabpane text=true >}}
 {{% tab header="Docker (recommended)" %}}
@@ -125,24 +123,9 @@ docker run hello-world
 Podman is a drop-in replacement for Docker. Install it using your system's package manager or from [podman.io](https://podman.io/docs/installation).
 
 {{% /tab %}}
-{{% tab header="TinyRange (no admin needed)" %}}
-
-**Use this if you do NOT have admin/root access.**
-
-TinyRange is included with the Neurodesk App -- no separate install is needed on Windows and Linux.
-
-**macOS only:** You also need to install QEMU:
-```bash
-brew install qemu
-```
-
-Verify with:
-```bash
-qemu-system-aarch64 --version
-```
-
-{{% /tab %}}
 {{< /tabpane >}}
+
+If you cannot install a container engine, use [NeurodeskAppX](../neurodeskappx/), the portable option that does not require Docker, Podman, or admin/root access.
 
 ## Step 3: Launch the app
 

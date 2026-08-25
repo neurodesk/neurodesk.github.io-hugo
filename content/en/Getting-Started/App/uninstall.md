@@ -1,7 +1,7 @@
 ---
 title: "Uninstalling"
 linkTitle: "Uninstalling"
-weight: 3
+weight: 4
 description: >
   How to uninstall the Neurodesk App
 ---

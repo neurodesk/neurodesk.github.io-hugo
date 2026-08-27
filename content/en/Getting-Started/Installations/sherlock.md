@@ -309,8 +309,12 @@ This is an ideal setup for visualizing results on Sherlock and for running GUI a
 ### downloading startup script
 
 ```bash
-curl -J -O https://raw.githubusercontent.com/neurodesk/neurodesk.github.io/refs/heads/main/content/en/Getting-Started/Installations/connectSherlock.sh
+curl -J -O https://raw.githubusercontent.com/neurodesk/neurodesktop/refs/heads/main/scripts/connectSherlock.sh
 ```
+
+The script checks that URL each time it starts and restarts itself if a newer
+valid copy is available. Copies downloaded before the self-updater was added
+need this download command once to move onto the automatic update path.
 
 ### starting session
 

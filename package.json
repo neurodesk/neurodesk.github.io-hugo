@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/google/docsy-example#readme",
   "devDependencies": {
-    "autoprefixer": "^10.5.4",
+    "autoprefixer": "^10.7.1",
     "postcss": "^8.5.26",
     "postcss-cli": "^11.0.1"
   },
